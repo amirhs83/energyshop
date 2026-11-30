@@ -1,0 +1,322 @@
+{
+  "openPanels": [
+    {
+      "cls": "archive-sidebar",
+      "tag": "div",
+      "rect": {
+        "x": 1334.5,
+        "y": 210.7,
+        "w": 338.5,
+        "h": 764
+      },
+      "cs": {
+        "position": "static",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "display": "block",
+        "gridTemplateColumns": "none",
+        "padding": "0px",
+        "zIndex": "auto",
+        "columnCount": "auto",
+        "maxHeight": "none",
+        "overflowY": "visible"
+      },
+      "children": [
+        {
+          "cls": "mb-3",
+          "w": 338.5
+        },
+        {
+          "cls": "card shadow-1 mb-3",
+          "w": 338.5
+        },
+        {
+          "cls": "card shadow-1 mb-3",
+          "w": 338.5
+        },
+        {
+          "cls": "filter-card",
+          "w": 338.5
+        }
+      ],
+      "linkCount": 1,
+      "links": [
+        {
+          "text": "ویماشاپ",
+          "href": "https://car.vimascript.ir/",
+          "fontSize": "14px",
+          "color": "rgb(28, 28, 37)"
+        }
+      ]
+    },
+    {
+      "cls": "archive-products",
+      "tag": "div",
+      "rect": {
+        "x": 247,
+        "y": 265.7,
+        "w": 1063.5,
+        "h": 2268
+      },
+      "cs": {
+        "position": "static",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "display": "block",
+        "gridTemplateColumns": "none",
+        "padding": "0px",
+        "zIndex": "auto",
+        "columnCount": "auto",
+        "maxHeight": "none",
+        "overflowY": "visible"
+      },
+      "children": [
+        {
+          "cls": "row shadow-1 mx-0",
+          "w": 1063.5
+        }
+      ],
+      "linkCount": 84,
+      "links": [
+        {
+          "text": "",
+          "href": "https://car.vimascript.ir/product/%D9%BE%D9%85%D9%BE-%D9%87%DB%8C%D8%AF%D8%B1%D9%88%D9%84%DB%8C%DA%A9-%D9%81%D8%B1%D9%85%D8%A7%D9%86-%D8%AF%DB%8C%D9%86%D8%A7%D9%BE%D8%A7%D8%B1%D8%AA-%DA%A9%D8%AF-103011-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%DA%98%D9%88-405-%D9%88-%D8%B3%D9%85%D9%86%D8%AF",
+          "fontSize": "14px",
+          "color": "rgb(13, 110, 253)"
+        },
+        {
+          "text": "",
+          "href": "https://car.vimascript.ir/product/%D9%BE%D9%85%D9%BE-%D9%87%DB%8C%D8%AF%D8%B1%D9%88%D9%84%DB%8C%DA%A9-%D9%81%D8%B1%D9%85%D8%A7%D9%86-%D8%AF%DB%8C%D9%86%D8%A7%D9%BE%D8%A7%D8%B1%D8%AA-%DA%A9%D8%AF-103011-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%DA%98%D9%88-405-%D9%88-%D8%B3%D9%85%D9%86%D8%AF",
+          "fontSize": "14px",
+          "color": "rgb(13, 110, 253)"
+        },
+        {
+          "text": "پمپ هیدرولیک فرمان دیناپارت کد 103011 مناسب برای پ",
+          "href": "https://car.vimascript.ir/product/%D9%BE%D9%85%D9%BE-%D9%87%DB%8C%D8%AF%D8%B1%D9%88%D9%84%DB%8C%DA%A9-%D9%81%D8%B1%D9%85%D8%A7%D9%86-%D8%AF%DB%8C%D9%86%D8%A7%D9%BE%D8%A7%D8%B1%D8%AA-%DA%A9%D8%AF-103011-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%DA%98%D9%88-405-%D9%88-%D8%B3%D9%85%D9%86%D8%AF",
+          "fontSize": "14px",
+          "color": "rgb(33, 37, 41)"
+        },
+        {
+          "text": "",
+          "href": "https://car.vimascript.ir/product/%D8%A8%D9%84%D8%A8%D8%B1%DB%8C%D9%86%DA%AF-%DA%86%D8%B1%D8%AE-%D8%AC%D9%84%D9%88-%D8%AD%D8%A7%D9%85%D8%AF-%D9%85%D8%AF%D9%84-198-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-405-pars",
+          "fontSize": "14px",
+          "color": "rgb(13, 110, 253)"
+        },
+        {
+          "text": "",
+          "href": "https://car.vimascript.ir/product/%D8%A8%D9%84%D8%A8%D8%B1%DB%8C%D9%86%DA%AF-%DA%86%D8%B1%D8%AE-%D8%AC%D9%84%D9%88-%D8%AD%D8%A7%D9%85%D8%AF-%D9%85%D8%AF%D9%84-198-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-405-pars",
+          "fontSize": "14px",
+          "color": "rgb(13, 110, 253)"
+        },
+        {
+          "text": "بلبرینگ چرخ جلو حامد مدل 198 مناسب برای 405 , Pars",
+          "href": "https://car.vimascript.ir/product/%D8%A8%D9%84%D8%A8%D8%B1%DB%8C%D9%86%DA%AF-%DA%86%D8%B1%D8%AE-%D8%AC%D9%84%D9%88-%D8%AD%D8%A7%D9%85%D8%AF-%D9%85%D8%AF%D9%84-198-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-405-pars",
+          "fontSize": "14px",
+          "color": "rgb(33, 37, 41)"
+        },
+        {
+          "text": "",
+          "href": "https://car.vimascript.ir/product/%D8%A2%DA%86%D8%A7%D8%B1-%D8%A8%DA%A9%D8%B3-%D8%B4%D8%A7%D8%B1%DA%98%DB%8C-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-8800-%D9%85%D8%AF%D9%84-%D9%87%D9%85%D9%87-%DA%A9%D8%A7%D8%B1%D9%87",
+          "fontSize": "14px",
+          "color": "rgb(13, 110, 253)"
+        },
+        {
+          "text": "",
+          "href": "https://car.vimascript.ir/product/%D8%A2%DA%86%D8%A7%D8%B1-%D8%A8%DA%A9%D8%B3-%D8%B4%D8%A7%D8%B1%DA%98%DB%8C-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-8800-%D9%85%D8%AF%D9%84-%D9%87%D9%85%D9%87-%DA%A9%D8%A7%D8%B1%D9%87",
+          "fontSize": "14px",
+          "color": "rgb(13, 110, 253)"
+        },
+        {
+          "text": "آچار بکس شارژی کنزاکس مدل 8800 مدل همه کاره",
+          "href": "https://car.vimascript.ir/product/%D8%A2%DA%86%D8%A7%D8%B1-%D8%A8%DA%A9%D8%B3-%D8%B4%D8%A7%D8%B1%DA%98%DB%8C-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-8800-%D9%85%D8%AF%D9%84-%D9%87%D9%85%D9%87-%DA%A9%D8%A7%D8%B1%D9%87",
+          "fontSize": "14px",
+          "color": "rgb(33, 37, 41)"
+        },
+        {
+          "text": "",
+          "href": "https://car.vimascript.ir/product/%DA%A9%D9%85%D9%BE%D8%B1%D8%B3%D9%88%D8%B1-%D9%87%D9%88%D8%A7-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-kac-13-%D9%85%D8%AF%D9%84-%DA%86%D9%86%D8%AF%DA%A9%D8%A7%D8%B1%D9%87-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9",
+          "fontSize": "14px",
+          "color": "rgb(13, 110, 253)"
+        },
+        {
+          "text": "",
+          "href": "https://car.vimascript.ir/product/%DA%A9%D9%85%D9%BE%D8%B1%D8%B3%D9%88%D8%B1-%D9%87%D9%88%D8%A7-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-kac-13-%D9%85%D8%AF%D9%84-%DA%86%D9%86%D8%AF%DA%A9%D8%A7%D8%B1%D9%87-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9",
+          "fontSize": "14px",
+          "color": "rgb(13, 110, 253)"
+        },
+        {
+          "text": "کمپرسور هوا کنزاکس مدل KAC-13 مدل چندکاره اتوماتیک",
+          "href": "https://car.vimascript.ir/product/%DA%A9%D9%85%D9%BE%D8%B1%D8%B3%D9%88%D8%B1-%D9%87%D9%88%D8%A7-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-kac-13-%D9%85%D8%AF%D9%84-%DA%86%D9%86%D8%AF%DA%A9%D8%A7%D8%B1%D9%87-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9",
+          "fontSize": "14px",
+          "color": "rgb(33, 37, 41)"
+        },
+        {
+          "text": "",
+          "href": "https://car.vimascript.ir/product/%D8%B3%D9%85%D9%BE%D8%A7%D8%B4-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-kps-102-%D8%AD%D8%AC%D9%85-2-%D9%84%DB%8C%D8%AA%D8%B1",
+          "fontSize": "14px",
+          "color": "rgb(13, 110, 253)"
+        },
+        {
+          "text": "",
+          "href": "https://car.vimascript.ir/product/%D8%B3%D9%85%D9%BE%D8%A7%D8%B4-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-kps-102-%D8%AD%D8%AC%D9%85-2-%D9%84%DB%8C%D8%AA%D8%B1",
+          "fontSize": "14px",
+          "color": "rgb(13, 110, 253)"
+        },
+        {
+          "text": "سمپاش کنزاکس مدل KPS-102 حجم 2 لیتر",
+          "href": "https://car.vimascript.ir/product/%D8%B3%D9%85%D9%BE%D8%A7%D8%B4-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-kps-102-%D8%AD%D8%AC%D9%85-2-%D9%84%DB%8C%D8%AA%D8%B1",
+          "fontSize": "14px",
+          "color": "rgb(33, 37, 41)"
+        },
+        {
+          "text": "",
+          "href": "https://car.vimascript.ir/product/%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%A8%D8%B1%D9%82-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-kpg-13000",
+          "fontSize": "14px",
+          "color": "rgb(13, 110, 253)"
+        },
+        {
+          "text": "",
+          "href": "https://car.vimascript.ir/product/%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%A8%D8%B1%D9%82-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-kpg-13000",
+          "fontSize": "14px",
+          "color": "rgb(13, 110, 253)"
+        },
+        {
+          "text": "موتور برق کنزاکس مدل KPG-13000",
+          "href": "https://car.vimascript.ir/product/%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%A8%D8%B1%D9%82-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-kpg-13000",
+          "fontSize": "14px",
+          "color": "rgb(33, 37, 41)"
+        },
+        {
+          "text": "",
+          "href": "https://car.vimascript.ir/product/%D8%AF%D8%B1%DB%8C%D9%84-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-ked-150",
+          "fontSize": "14px",
+          "color": "rgb(13, 110, 253)"
+        },
+        {
+          "text": "",
+          "href": "https://car.vimascript.ir/product/%D8%AF%D8%B1%DB%8C%D9%84-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-ked-150",
+          "fontSize": "14px",
+          "color": "rgb(13, 110, 253)"
+        },
+        {
+          "text": "دریل کنزاکس مدل KED-150",
+          "href": "https://car.vimascript.ir/product/%D8%AF%D8%B1%DB%8C%D9%84-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-ked-150",
+          "fontSize": "14px",
+          "color": "rgb(33, 37, 41)"
+        },
+        {
+          "text": "",
+          "href": "https://car.vimascript.ir/product/%D9%84%D8%A7%D9%85%D9%BE-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B3%D8%A7%D9%85-%D9%85%D8%AF%D9%84-144-%D8%A8%D8%B3%D8%AA%D9%87-%D8%AF%D9%88-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%AA%DA%A9%D9%85%DB%8C%D9%84-%D8%B4%D8%AF%D9%87",
+          "fontSize": "14px",
+          "color": "rgb(13, 110, 253)"
+        },
+        {
+          "text": "",
+          "href": "https://car.vimascript.ir/product/%D9%84%D8%A7%D9%85%D9%BE-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B3%D8%A7%D9%85-%D9%85%D8%AF%D9%84-144-%D8%A8%D8%B3%D8%AA%D9%87-%D8%AF%D9%88-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%AA%DA%A9%D9%85%DB%8C%D9%84-%D8%B4%D8%AF%D9%87",
+          "fontSize": "14px",
+          "color": "rgb(13, 110, 253)"
+        },
+        {
+          "text": "لامپ خودرو سام مدل 144 بسته دو عددی تکمیل شده",
+          "href": "https://car.vimascript.ir/product/%D9%84%D8%A7%D9%85%D9%BE-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B3%D8%A7%D9%85-%D9%85%D8%AF%D9%84-144-%D8%A8%D8%B3%D8%AA%D9%87-%D8%AF%D9%88-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%AA%DA%A9%D9%85%DB%8C%D9%84-%D8%B4%D8%AF%D9%87",
+          "fontSize": "14px",
+          "color": "rgb(33, 37, 41)"
+        },
+        {
+          "text": "",
+          "href": "https://car.vimascript.ir/product/%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA-%D9%84%D8%A7%D9%85%D9%BE-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D8%B3%D9%85%D8%A7%D8%B1%D8%AA-%D9%85%D8%AF%D9%84-m10-pro-%D9%BE%D8%A7%DB%8C%D9%87-h7-%D8%A8%D8%B3%D8%AA%D9%87-%D8%AF%D9%88-%D8%B9%D8%AF%D8%AF%DB%8C",
+          "fontSize": "14px",
+          "color": "rgb(13, 110, 253)"
+        },
+        {
+          "text": "",
+          "href": "https://car.vimascript.ir/product/%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA-%D9%84%D8%A7%D9%85%D9%BE-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D8%B3%D9%85%D8%A7%D8%B1%D8%AA-%D9%85%D8%AF%D9%84-m10-pro-%D9%BE%D8%A7%DB%8C%D9%87-h7-%D8%A8%D8%B3%D8%AA%D9%87-%D8%AF%D9%88-%D8%B9%D8%AF%D8%AF%DB%8C",
+          "fontSize": "14px",
+          "color": "rgb(13, 110, 253)"
+        },
+        {
+          "text": "هدلایت لامپ خودرو اسمارت مدل M10 PRO پایه H7 بسته ",
+          "href": "https://car.vimascript.ir/product/%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA-%D9%84%D8%A7%D9%85%D9%BE-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D8%B3%D9%85%D8%A7%D8%B1%D8%AA-%D9%85%D8%AF%D9%84-m10-pro-%D9%BE%D8%A7%DB%8C%D9%87-h7-%D8%A8%D8%B3%D8%AA%D9%87-%D8%AF%D9%88-%D8%B9%D8%AF%D8%AF%DB%8C",
+          "fontSize": "14px",
+          "color": "rgb(33, 37, 41)"
+        },
+        {
+          "text": "",
+          "href": "https://car.vimascript.ir/product/%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA-%D9%84%D8%A7%D9%85%D9%BE-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B1%D9%88%D8%B4%D8%A7-%D9%85%D8%AF%D9%84-tp1-%D9%BE%D8%A7%DB%8C%D9%87-h3-%D8%A8%D8%B3%D8%AA%D9%87-%D8%AF%D9%88-%D8%B9%D8%AF%D8%AF%DB%8C",
+          "fontSize": "14px",
+          "color": "rgb(13, 110, 253)"
+        },
+        {
+          "text": "",
+          "href": "https://car.vimascript.ir/product/%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA-%D9%84%D8%A7%D9%85%D9%BE-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B1%D9%88%D8%B4%D8%A7-%D9%85%D8%AF%D9%84-tp1-%D9%BE%D8%A7%DB%8C%D9%87-h3-%D8%A8%D8%B3%D8%AA%D9%87-%D8%AF%D9%88-%D8%B9%D8%AF%D8%AF%DB%8C",
+          "fontSize": "14px",
+          "color": "rgb(13, 110, 253)"
+        },
+        {
+          "text": "هدلایت لامپ خودرو روشا مدل TP1 پایه H3 بسته دو عدد",
+          "href": "https://car.vimascript.ir/product/%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA-%D9%84%D8%A7%D9%85%D9%BE-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B1%D9%88%D8%B4%D8%A7-%D9%85%D8%AF%D9%84-tp1-%D9%BE%D8%A7%DB%8C%D9%87-h3-%D8%A8%D8%B3%D8%AA%D9%87-%D8%AF%D9%88-%D8%B9%D8%AF%D8%AF%DB%8C",
+          "fontSize": "14px",
+          "color": "rgb(33, 37, 41)"
+        }
+      ]
+    },
+    {
+      "cls": "product-archive-pagination col-12 d-flex align-items-center justify-content-center mt-4",
+      "tag": "div",
+      "rect": {
+        "x": 247,
+        "y": 2557.7,
+        "w": 1063.5,
+        "h": 48
+      },
+      "cs": {
+        "position": "static",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "display": "flex",
+        "gridTemplateColumns": "none",
+        "padding": "0px",
+        "zIndex": "auto",
+        "columnCount": "auto",
+        "maxHeight": "none",
+        "overflowY": "visible"
+      },
+      "children": [
+        {
+          "cls": "pagination-container",
+          "w": 1063.5
+        }
+      ],
+      "linkCount": 4,
+      "links": [
+        {
+          "text": "« قبلی",
+          "href": "javascript:void(0)",
+          "fontSize": "16px",
+          "color": "rgb(28, 28, 37)"
+        },
+        {
+          "text": "1",
+          "href": "https://car.vimascript.ir/products?page=1",
+          "fontSize": "16px",
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "2",
+          "href": "https://car.vimascript.ir/products?page=2",
+          "fontSize": "16px",
+          "color": "rgb(28, 28, 37)"
+        },
+        {
+          "text": "بعدی »",
+          "href": "https://car.vimascript.ir/products?page=2",
+          "fontSize": "16px",
+          "color": "rgb(28, 28, 37)"
+        }
+      ]
+    }
+  ]
+}

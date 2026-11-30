@@ -1,0 +1,9 @@
+{
+  "lazyImages": "loading=lazy روی اکثر تصاویر کارت‌ها",
+  "skeleton": "مشاهده نشد",
+  "spinner": "مشاهده نشد در بارگذاری عادی",
+  "challenge": "صفحه چالش کوکی _dgjsc → reload (~1s)",
+  "evidence": [
+    "performance/loading-analysis.md"
+  ]
+}

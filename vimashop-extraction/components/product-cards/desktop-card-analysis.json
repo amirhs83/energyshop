@@ -1,0 +1,540 @@
+{
+  "cards": {
+    "amazing": {
+      "selector": ".amazing-product--card",
+      "count": 3,
+      "variants": [
+        {
+          "classes": "card amazing-product--card shadow-1",
+          "rect": {
+            "x": 27.2,
+            "y": 877.1,
+            "w": 1225.6,
+            "h": 358
+          },
+          "computed": {
+            "display": "flex",
+            "flexDirection": "column",
+            "padding": "0px",
+            "borderRadius": "20px",
+            "border": "0px none rgb(33, 37, 41)",
+            "boxShadow": "rgba(0, 0, 0, 0) 0px 3px 5px 0px",
+            "backgroundColor": "rgb(232, 236, 240)",
+            "overflow": "visible",
+            "gap": "normal"
+          },
+          "image": {
+            "src": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736682474.76144.webp",
+            "natural": {
+              "w": 260,
+              "h": 140
+            },
+            "rendered": {
+              "w": 180,
+              "h": 96.9
+            },
+            "objectFit": "fill",
+            "borderRadius": "0px",
+            "loading": "lazy",
+            "classes": "d-md-block d-none mb-4"
+          },
+          "title": {
+            "text": "هدلایت لامپ خودرو D9 مدل H4 بسته 2 عددی",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "24px",
+            "color": "rgb(33, 37, 41)",
+            "maxHeight": "46px",
+            "webkitLineClamp": "none",
+            "overflow": "hidden",
+            "textAlign": "start"
+          },
+          "price": {
+            "text": "1,800,000",
+            "fontSize": "12px",
+            "fontWeight": "500",
+            "color": "rgb(196, 203, 214)"
+          },
+          "discount": {
+            "text": "3",
+            "backgroundColor": "rgb(248, 162, 3)",
+            "color": "rgb(255, 255, 255)",
+            "fontSize": "12px",
+            "borderRadius": "12px 12px 12px 4px"
+          }
+        }
+      ]
+    },
+    "smart": {
+      "selector": ".smart-product--card",
+      "count": 1,
+      "variants": [
+        {
+          "classes": "smart-product--card",
+          "rect": {
+            "x": 27.2,
+            "y": 1990.6,
+            "w": 1225.6,
+            "h": 549.7
+          },
+          "computed": {
+            "display": "block",
+            "flexDirection": "row",
+            "padding": "0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(33, 37, 41)",
+            "boxShadow": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "overflow": "visible",
+            "gap": "normal"
+          },
+          "image": {
+            "src": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736783807.85162.webp",
+            "natural": {
+              "w": 800,
+              "h": 800
+            },
+            "rendered": {
+              "w": 100,
+              "h": 100
+            },
+            "objectFit": "fill",
+            "borderRadius": "15px",
+            "loading": "lazy",
+            "classes": "product--img ms-0"
+          },
+          "title": {
+            "text": "هدلایت",
+            "fontSize": "15px",
+            "fontWeight": "700",
+            "lineHeight": "22.5px",
+            "color": "rgb(33, 37, 41)",
+            "maxHeight": "none",
+            "webkitLineClamp": "none",
+            "overflow": "visible",
+            "textAlign": "start"
+          },
+          "price": {
+            "text": "100,000",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "color": "rgb(28, 28, 37)"
+          },
+          "discount": {
+            "text": "9",
+            "backgroundColor": "rgb(248, 162, 3)",
+            "color": "rgb(255, 255, 255)",
+            "fontSize": "12px",
+            "borderRadius": "12px 12px 12px 4px"
+          }
+        }
+      ]
+    },
+    "related": {
+      "selector": ".related-product-container .card",
+      "count": 15,
+      "variants": [
+        {
+          "classes": "card product",
+          "rect": {
+            "x": 1225.8,
+            "y": 1535.7,
+            "w": 191.8,
+            "h": 292
+          },
+          "computed": {
+            "display": "flex",
+            "flexDirection": "column",
+            "padding": "0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(33, 37, 41)",
+            "boxShadow": "none",
+            "backgroundColor": "rgb(255, 255, 255)",
+            "overflow": "visible",
+            "gap": "normal"
+          },
+          "image": {
+            "src": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736708594.81208.webp",
+            "natural": {
+              "w": 800,
+              "h": 800
+            },
+            "rendered": {
+              "w": 130,
+              "h": 130
+            },
+            "objectFit": "fill",
+            "borderRadius": "15px",
+            "loading": "lazy",
+            "classes": ""
+          },
+          "title": {
+            "text": "روغن موتور مدل پاور پلاس سوپر 10w40 SJ حجم 4 لیتر",
+            "fontSize": "13px",
+            "fontWeight": "500",
+            "lineHeight": "21.6px",
+            "color": "rgb(33, 37, 41)",
+            "maxHeight": "46px",
+            "webkitLineClamp": "none",
+            "overflow": "hidden",
+            "textAlign": "start"
+          },
+          "price": {
+            "text": "680,000",
+            "fontSize": "12px",
+            "fontWeight": "500",
+            "color": "rgb(196, 203, 214)"
+          },
+          "discount": {
+            "text": "13",
+            "backgroundColor": "rgb(248, 162, 3)",
+            "color": "rgb(255, 255, 255)",
+            "fontSize": "12px",
+            "borderRadius": "12px 12px 12px 4px"
+          }
+        }
+      ]
+    },
+    "single-slider": {
+      "selector": ".single-product-slider .card",
+      "count": 9,
+      "variants": [
+        {
+          "classes": "card product",
+          "rect": {
+            "x": 1267.8,
+            "y": 3794.3,
+            "w": 233.2,
+            "h": 390
+          },
+          "computed": {
+            "display": "flex",
+            "flexDirection": "column",
+            "padding": "0px",
+            "borderRadius": "30px",
+            "border": "0px none rgb(33, 37, 41)",
+            "boxShadow": "none",
+            "backgroundColor": "rgb(255, 255, 255)",
+            "overflow": "visible",
+            "gap": "normal"
+          },
+          "image": {
+            "src": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736800627.32736.webp",
+            "natural": {
+              "w": 800,
+              "h": 800
+            },
+            "rendered": {
+              "w": 180,
+              "h": 180
+            },
+            "objectFit": "fill",
+            "borderRadius": "15px",
+            "loading": "lazy",
+            "classes": ""
+          },
+          "title": {
+            "text": "دریل کنزاکس مدل KED-150",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "24px",
+            "color": "rgb(33, 37, 41)",
+            "maxHeight": "55px",
+            "webkitLineClamp": "none",
+            "overflow": "hidden",
+            "textAlign": "center"
+          },
+          "price": {
+            "text": "6,900,000",
+            "fontSize": "13px",
+            "fontWeight": "300",
+            "color": "rgb(196, 203, 214)"
+          },
+          "discount": {
+            "text": "محصول ویژه",
+            "backgroundColor": "rgb(217, 220, 233)",
+            "color": "rgb(122, 125, 134)",
+            "fontSize": "11px",
+            "borderRadius": "0px 25px 25px"
+          }
+        }
+      ]
+    },
+    "story": {
+      "selector": ".story-product",
+      "count": 8,
+      "variants": [
+        {
+          "classes": "story-product card",
+          "rect": {
+            "x": 440,
+            "y": 576.5,
+            "w": 400,
+            "h": 72
+          },
+          "computed": {
+            "display": "flex",
+            "flexDirection": "column",
+            "padding": "0px",
+            "borderRadius": "10px",
+            "border": "0px none rgb(33, 37, 41)",
+            "boxShadow": "none",
+            "backgroundColor": "rgb(255, 255, 255)",
+            "overflow": "visible",
+            "gap": "normal"
+          },
+          "image": {
+            "src": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736763925.55473.webp",
+            "natural": {
+              "w": 600,
+              "h": 600
+            },
+            "rendered": {
+              "w": 60,
+              "h": 60
+            },
+            "objectFit": "cover",
+            "borderRadius": "10px",
+            "loading": "lazy",
+            "classes": ""
+          },
+          "title": {
+            "text": "چراغ خطر عقب چپ گروه پژوهش صنعت مدرن کد L1 مناسب برای دنا",
+            "fontSize": "13px",
+            "fontWeight": "400",
+            "lineHeight": "15px",
+            "color": "rgb(28, 28, 37)",
+            "maxHeight": "none",
+            "webkitLineClamp": "none",
+            "overflow": "hidden",
+            "textAlign": "start"
+          },
+          "price": {
+            "text": "700,000",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "color": "rgb(28, 28, 37)"
+          },
+          "discount": {
+            "text": "8",
+            "backgroundColor": "rgb(248, 162, 3)",
+            "color": "rgb(255, 255, 255)",
+            "fontSize": "11px",
+            "borderRadius": "12px 12px 12px 4px"
+          }
+        }
+      ]
+    },
+    "sm-product-list": {
+      "selector": ".sm-product-list-type-1",
+      "count": 1,
+      "variants": [
+        {
+          "classes": "col-lg-4 d-flex sm-product-list-type-1",
+          "rect": {
+            "x": 15.2,
+            "y": 330.9,
+            "w": 416.5,
+            "h": 301.7
+          },
+          "computed": {
+            "display": "flex",
+            "flexDirection": "column",
+            "padding": "0px 12px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(33, 37, 41)",
+            "boxShadow": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "overflow": "visible",
+            "gap": "normal"
+          },
+          "image": {
+            "src": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736711221.80403.webp",
+            "natural": {
+              "w": 800,
+              "h": 800
+            },
+            "rendered": {
+              "w": 70,
+              "h": 70
+            },
+            "objectFit": "fill",
+            "borderRadius": "20px",
+            "loading": "auto",
+            "classes": "product--img shadow-smooth-1"
+          },
+          "title": {
+            "text": "روغن موتور خودرو موتوسل مدل Kangaroo Plus SM 10W40 حجم 5 لیتر",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "16.8px",
+            "color": "rgb(33, 37, 41)",
+            "maxHeight": "none",
+            "webkitLineClamp": "none",
+            "overflow": "hidden",
+            "textAlign": "start"
+          },
+          "price": {
+            "text": "1,000,000",
+            "fontSize": "16px",
+            "fontWeight": "900",
+            "color": "rgb(0, 96, 255)"
+          },
+          "discount": null
+        }
+      ]
+    },
+    "column": {
+      "selector": ".column-product-container .card",
+      "count": 24,
+      "variants": [
+        {
+          "classes": "card product-horizontal",
+          "rect": {
+            "x": 946.9,
+            "y": 2926.8,
+            "w": 305.4,
+            "h": 132
+          },
+          "computed": {
+            "display": "flex",
+            "flexDirection": "column",
+            "padding": "0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(33, 37, 41)",
+            "boxShadow": "none",
+            "backgroundColor": "rgb(255, 255, 255)",
+            "overflow": "visible",
+            "gap": "normal"
+          },
+          "image": {
+            "src": "https://car.vimascript.ir/media/library/2025-01-14/3/file.1736850024.72548.webp",
+            "natural": {
+              "w": 800,
+              "h": 800
+            },
+            "rendered": {
+              "w": 65,
+              "h": 65
+            },
+            "objectFit": "fill",
+            "borderRadius": "15px",
+            "loading": "lazy",
+            "classes": ""
+          },
+          "title": {
+            "text": "بلبرینگ چرخ جلو حامد مدل 198 مناسب برای 405 , Pars",
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "lineHeight": "24px",
+            "color": "rgb(33, 37, 41)",
+            "maxHeight": "none",
+            "webkitLineClamp": "none",
+            "overflow": "hidden",
+            "textAlign": "start"
+          },
+          "price": {
+            "text": "115,000",
+            "fontSize": "15px",
+            "fontWeight": "700",
+            "color": "rgb(28, 28, 37)"
+          },
+          "discount": null
+        }
+      ]
+    }
+  },
+  "titles": [
+    {
+      "classes": "product-list-header d-flex justify-content-between align-items-center",
+      "text": "محبوب ترین محصولاتproduct listبیشتر",
+      "computed": {
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "display": "flex",
+        "justifyContent": "space-between",
+        "padding": "0px 0px 15px",
+        "borderRadius": "0px",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "classes": "d-inline-flex align-items-center product-list-header--title",
+      "text": "محبوب ترین محصولاتproduct list",
+      "computed": {
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "display": "flex",
+        "justifyContent": "normal",
+        "padding": "0px",
+        "borderRadius": "0px",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "classes": "product-list-header--more bg-primary badge text-white shadow-primary fs-8 lts-05",
+      "text": "بیشتر",
+      "computed": {
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "display": "flex",
+        "justifyContent": "center",
+        "padding": "4px 10px",
+        "borderRadius": "10px",
+        "background": "rgb(0, 96, 255)"
+      }
+    },
+    {
+      "classes": "product-list-header--more lts-05 fs-9",
+      "text": "بیشتر",
+      "computed": {
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "display": "block",
+        "justifyContent": "normal",
+        "padding": "0px",
+        "borderRadius": "0px",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "classes": "product-list-header d-flex justify-content-between align-items-center",
+      "text": "پربازدید ترین محصولاتproduct listبیشتر",
+      "computed": {
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "display": "flex",
+        "justifyContent": "space-between",
+        "padding": "0px 0px 15px",
+        "borderRadius": "0px",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "classes": "d-inline-flex align-items-center product-list-header--title",
+      "text": "پربازدید ترین محصولاتproduct list",
+      "computed": {
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "display": "flex",
+        "justifyContent": "normal",
+        "padding": "0px",
+        "borderRadius": "0px",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "classes": "product-list-header--more bg-primary badge text-white shadow-primary fs-8 lts-05",
+      "text": "بیشتر",
+      "computed": {
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "display": "flex",
+        "justifyContent": "center",
+        "padding": "4px 10px",
+        "borderRadius": "10px",
+        "background": "rgb(0, 96, 255)"
+      }
+    }
+  ]
+}

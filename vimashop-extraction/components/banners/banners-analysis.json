@@ -1,0 +1,134 @@
+[
+  {
+    "cls": "top-banner-section d-md-block d-none",
+    "rect": {
+      "w": 1280,
+      "h": 44.4
+    },
+    "children": [
+      {
+        "tag": "a",
+        "src": null,
+        "href": "/products",
+        "w": 1280,
+        "h": 0,
+        "natural": null,
+        "cls": "",
+        "alt": null
+      },
+      {
+        "tag": "img",
+        "src": "https://car.vimascript.ir/media/library/2026-01-21/1/file.1768966309.85371.webp",
+        "href": null,
+        "w": 1280,
+        "h": 44.4,
+        "natural": {
+          "w": 2880,
+          "h": 100
+        },
+        "cls": "w-100",
+        "alt": "تخفیف نوروزی"
+      }
+    ]
+  },
+  {
+    "cls": "container banner-middle-2th",
+    "rect": {
+      "w": 1280,
+      "h": 199.5
+    },
+    "children": [
+      {
+        "tag": "a",
+        "src": null,
+        "href": "/products?tag=دنا",
+        "w": 624.8,
+        "h": 199.5,
+        "natural": null,
+        "cls": "",
+        "alt": null
+      },
+      {
+        "tag": "img",
+        "src": "https://car.vimascript.ir/media/library/2025-01-14/1/file.1736852801.27717.webp",
+        "href": null,
+        "w": 600.8,
+        "h": 199.5,
+        "natural": {
+          "w": 1024,
+          "h": 340
+        },
+        "cls": "shadow-1",
+        "alt": "48676786786"
+      },
+      {
+        "tag": "a",
+        "src": null,
+        "href": "/products",
+        "w": 624.8,
+        "h": 199.5,
+        "natural": null,
+        "cls": "",
+        "alt": null
+      },
+      {
+        "tag": "img",
+        "src": "https://car.vimascript.ir/media/library/2025-01-14/1/file.1736853057.14332.webp",
+        "href": null,
+        "w": 600.8,
+        "h": 199.5,
+        "natural": {
+          "w": 1024,
+          "h": 340
+        },
+        "cls": "shadow-1",
+        "alt": "لوازم جلو بندی برلیانس h330"
+      }
+    ]
+  },
+  {
+    "cls": "container banner-middle-1th",
+    "rect": {
+      "w": 1280,
+      "h": 84.9
+    },
+    "children": [
+      {
+        "tag": "a",
+        "src": null,
+        "href": "/products?discount=1",
+        "w": 1249.6,
+        "h": 84.9,
+        "natural": null,
+        "cls": "",
+        "alt": null
+      },
+      {
+        "tag": "img",
+        "src": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736792469.35879.webp",
+        "href": null,
+        "w": 1233.6,
+        "h": 84.9,
+        "natural": {
+          "w": 2500,
+          "h": 172
+        },
+        "cls": "shadow-1 d-none d-sm-block",
+        "alt": "بنر 5485"
+      },
+      {
+        "tag": "img",
+        "src": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736799203.62414.webp",
+        "href": null,
+        "w": 0,
+        "h": 0,
+        "natural": {
+          "w": 0,
+          "h": 0
+        },
+        "cls": "shadow-1 d-block d-sm-none",
+        "alt": "بنر خرید یدکی از 548"
+      }
+    ]
+  }
+]

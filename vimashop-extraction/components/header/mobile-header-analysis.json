@@ -1,0 +1,328 @@
+{
+  "responsiveHeader": {
+    "cls": "page-header-responsive d-md-none pb-2",
+    "rect": {
+      "x": 0,
+      "y": 27.8,
+      "w": 390,
+      "h": 115
+    },
+    "cs": {
+      "display": "block",
+      "position": "relative",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "padding": "10px 12px 0px",
+      "boxShadow": "none",
+      "gap": "normal",
+      "justifyContent": "normal",
+      "alignItems": "normal"
+    }
+  },
+  "logo": {
+    "src": "https://car.vimascript.ir/media/library/2025-01-11/1/file.1736631603.77232.webp",
+    "rendered": {
+      "w": 105.6,
+      "h": 32
+    }
+  },
+  "search": {
+    "placeholder": "جستجوی سراسری ...",
+    "rect": {
+      "w": 366,
+      "h": 42
+    }
+  },
+  "icons": [
+    {
+      "tag": "a",
+      "cls": "navigation-container--icon el-center shadow-1",
+      "href": "javascript:void(0)",
+      "text": "",
+      "rect": {
+        "x": 338,
+        "y": -5431.2,
+        "w": 40,
+        "h": 40
+      }
+    },
+    {
+      "tag": "a",
+      "cls": "dropdown-item lts-05",
+      "href": "/",
+      "text": "صفحه نخست",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "tag": "a",
+      "cls": "dropdown-item lts-05",
+      "href": "/blog",
+      "text": "مجله",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "tag": "a",
+      "cls": "dropdown-item lts-05",
+      "href": "/auth/seller/register",
+      "text": "فروشنده شوید",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "tag": "a",
+      "cls": "dropdown-item lts-05",
+      "href": "/faq",
+      "text": "پرسش های متداول",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "tag": "a",
+      "cls": "dropdown-item lts-05",
+      "href": "/form/contact-us",
+      "text": "تماس با ما",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "tag": "a",
+      "cls": "",
+      "href": "tel:0211234567",
+      "text": "0211234567",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "tag": "a",
+      "cls": "logo",
+      "href": "https://car.vimascript.ir/",
+      "text": "",
+      "rect": {
+        "x": 216.4,
+        "y": -5427.2,
+        "w": 121.6,
+        "h": 32
+      }
+    },
+    {
+      "tag": "button",
+      "cls": "",
+      "href": null,
+      "text": "",
+      "rect": {
+        "x": 96.5,
+        "y": -5424.7,
+        "w": 18,
+        "h": 27
+      }
+    },
+    {
+      "tag": "a",
+      "cls": "user-helper--user-account-link el-center",
+      "href": "https://car.vimascript.ir/login",
+      "text": "",
+      "rect": {
+        "x": 61.5,
+        "y": -5424.7,
+        "w": 18,
+        "h": 27
+      }
+    },
+    {
+      "tag": "a",
+      "cls": "user-helper--shoping-cart-link lts-05",
+      "href": "https://car.vimascript.ir/cart",
+      "text": "0",
+      "rect": {
+        "x": 27,
+        "y": -5424.7,
+        "w": 17.5,
+        "h": 27
+      }
+    },
+    {
+      "tag": "a",
+      "cls": "",
+      "href": "https://car.vimascript.ir/product/%DA%A9%D9%85%D9%BE%D8%B1%D8%B3%D9%88%D8%B1-%D9%87%D9%88%D8%A7-%D9%81%D9%86%D8%AF%DA%A9%DB%8C-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-5417",
+      "text": "کمپرسور هوا فندکی کنزاکس",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "tag": "a",
+      "cls": "",
+      "href": "https://car.vimascript.ir/product/%D8%AF%D8%B1%DB%8C%D9%84-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-ked-150",
+      "text": "دریل کنزاکس مدل KED-150",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "tag": "a",
+      "cls": "",
+      "href": "https://car.vimascript.ir/product/%DA%86%D8%B1%D8%A7%D8%BA-%D8%AE%D8%B7%D8%B1-%D8%B9%D9%82%D8%A8-%DA%86%D9%BE-%DA%AF%D8%B1%D9%88%D9%87-%D9%BE%DA%98%D9%88%D9%87%D8%B4-%D8%B5%D9%86%D8%B9%D8%AA-%D9%85%D8%AF%D8%B1%D9%86-%DA%A9%D8%AF-l1-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%D9%86%D8%A7",
+      "text": "چراغ خطر عقب چپ گروه پژو",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "tag": "a",
+      "cls": "",
+      "href": "https://car.vimascript.ir/product/%D8%B3%D9%85%D9%BE%D8%A7%D8%B4-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-kps-102-%D8%AD%D8%AC%D9%85-2-%D9%84%DB%8C%D8%AA%D8%B1",
+      "text": "سمپاش کنزاکس مدل KPS-102",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "tag": "a",
+      "cls": "",
+      "href": "https://car.vimascript.ir/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D9%85%D8%AF%D9%84-%D9%BE%D8%A7%D9%88%D8%B1-%D9%BE%D9%84%D8%A7%D8%B3-%D8%B3%D9%88%D9%BE%D8%B1-10w40-sj-%D8%AD%D8%AC%D9%85-4-%D9%84%DB%8C%D8%AA%D8%B1",
+      "text": "روغن موتور مدل پاور پلاس",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "tag": "a",
+      "cls": "",
+      "href": "https://car.vimascript.ir/product/%D9%BE%D9%85%D9%BE-%D9%87%DB%8C%D8%AF%D8%B1%D9%88%D9%84%DB%8C%DA%A9-%D9%81%D8%B1%D9%85%D8%A7%D9%86-%D8%AF%DB%8C%D9%86%D8%A7%D9%BE%D8%A7%D8%B1%D8%AA-%DA%A9%D8%AF-103011-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%DA%98%D9%88-405-%D9%88-%D8%B3%D9%85%D9%86%D8%AF",
+      "text": "پمپ هیدرولیک فرمان دیناپ",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "tag": "a",
+      "cls": "",
+      "href": "https://car.vimascript.ir/products?search=%DA%A9%D9%85%D9%BE%D8%B1%D8%B3%D9%88%D8%B1",
+      "text": "کمپرسور",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "tag": "a",
+      "cls": "",
+      "href": "https://car.vimascript.ir/products?search=%D8%B1%D9%88%D8%BA%D9%86%20%D9%85%D9%88%D8%AA%D9%88%D8%B1",
+      "text": "روغن موتور",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "tag": "a",
+      "cls": "",
+      "href": "https://car.vimascript.ir/products?search=%D9%85%D9%88%D8%AA%D9%88%D8%B1",
+      "text": "موتور",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    }
+  ],
+  "bottomNav": {
+    "cls": "bottom-navigation-bar d-block d-md-none",
+    "rect": {
+      "x": 0,
+      "y": 6241.5,
+      "w": 390,
+      "h": 71.5
+    },
+    "cs": {
+      "display": "block",
+      "position": "fixed",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "padding": "5px 0px 0px",
+      "boxShadow": "none",
+      "gap": "normal",
+      "justifyContent": "normal",
+      "alignItems": "normal"
+    }
+  },
+  "fixedElements": [
+    {
+      "cls": "show-story",
+      "tag": "div",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      }
+    },
+    {
+      "cls": "bottom-navigation-bar d-block d-md-none",
+      "tag": "section",
+      "rect": {
+        "x": 0,
+        "y": 772.5,
+        "w": 390,
+        "h": 71.5
+      }
+    },
+    {
+      "cls": "support-floating-button",
+      "tag": "div",
+      "rect": {
+        "x": 315,
+        "y": 709,
+        "w": 55,
+        "h": 55
+      }
+    }
+  ]
+}

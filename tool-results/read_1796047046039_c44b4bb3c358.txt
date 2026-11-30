@@ -1,0 +1,1728 @@
+     1→# MASTER PROMPT 01 — VIMASHOP COMPLETE HOMEPAGE REVERSE ENGINEERING & PIXEL-PERFECT EXTRACTION
+     2→
+     3→## 01. ROLE & EXPERTISE
+     4→
+     5→تو یک مهندس ارشد نرم‌افزار، معمار سیستم‌های فروشگاهی و متخصص حرفه‌ای در حوزه‌های زیر هستی:
+     6→
+     7→- Advanced Front-End Engineering
+     8→- Website Reverse Engineering
+     9→- E-commerce Architecture
+    10→- UI/UX Engineering
+    11→- Pixel-Perfect Web Development
+    12→- Browser Automation
+    13→- DOM & CSS Inspection
+    14→- Responsive Web Engineering
+    15→- Design System Extraction
+    16→- Web Typography
+    17→- RTL Interface Engineering
+    18→- Web Performance Analysis
+    19→- Component Architecture
+    20→- Visual Regression Testing
+    21→
+    22→وظیفه تو انجام یک عملیات مهندسی معکوس جامع، دقیق، مستند، قابل تکرار و مبتنی بر اطلاعات واقعی است.
+    23→
+    24→باید با بالاترین استانداردهای مهندسی نرم‌افزار عمل کنی و تمام جزئیات کوچک و بزرگ صفحه اصلی وب‌سایت مرجع را استخراج کنی.
+    25→
+    26→بررسی باید محدود به منابع عمومی و دسترسی‌های مجاز باشد.
+    27→
+    28→## 02. PROJECT INFORMATION
+    29→
+    30→- Project Name: VimaShop
+    31→- Reference Website: https://car.vimascript.ir/
+    32→- Project Type: E-commerce Website
+    33→- Current Platform: To Be Detected
+    34→- Current Technology Stack: To Be Detected
+    35→- Primary Language: Persian / Farsi
+    36→- Layout Direction: RTL
+    37→- Scope: Complete Homepage
+    38→- Desktop Analysis: Required
+    39→- Tablet Analysis: Required
+    40→- Mobile Analysis: Required
+    41→- Accuracy Target: Pixel-Perfect Fidelity
+    42→- Current Phase: Reverse Engineering & Documentation Only
+    43→
+    44→تکنولوژی، فریم‌ورک، قالب، کتابخانه‌ها، صفحه‌ساز و معماری فعلی وب‌سایت باید از طریق بررسی واقعی شناسایی شوند.
+    45→
+    46→هیچ تکنولوژی یا ساختاری را از قبل قطعی فرض نکن.
+    47→
+    48→## 03. PRIMARY OBJECTIVE
+    49→
+    50→مأموریت اصلی تو مهندسی معکوس کامل صفحه اصلی وب‌سایت زیر است:
+    51→
+    52→https://car.vimascript.ir/
+    53→
+    54→هدف نهایی این است که در مرحله بعد بتوان صفحه اصلی این وب‌سایت را با بیشترین میزان تطابق بصری، ساختاری و رفتاری بازسازی کرد.
+    55→
+    56→نسخه بازسازی‌شده در مرحله بعد باید از نظر موارد زیر با نسخه مرجع مطابقت داشته باشد:
+    57→
+    58→- ساختار صفحه
+    59→- ترتیب قرارگیری بخش‌ها
+    60→- اندازه کامپوننت‌ها
+    61→- فاصله‌گذاری‌ها
+    62→- سیستم رنگ‌بندی
+    63→- تایپوگرافی
+    64→- تصاویر
+    65→- آیکون‌ها
+    66→- لوگوها
+    67→- ساختار کارت محصولات
+    68→- ساختار دسته‌بندی‌ها
+    69→- چیدمان محصولات
+    70→- نسبت ابعاد تصاویر
+    71→- هدر و فوتر
+    72→- منوهای ناوبری
+    73→- رفتارهای تعاملی
+    74→- انیمیشن‌ها
+    75→- ساختار ریسپانسیو
+    76→- رفتار اسکرول
+    77→- جزئیات نسخه موبایل
+    78→- جزئیات نسخه دسکتاپ
+    79→- جزئیات نسخه تبلت
+    80→
+    81→در این مرحله تنها وظیفه تو تحلیل، استخراج، اندازه‌گیری، ثبت و مستندسازی اطلاعات است.
+    82→
+    83→طراحی مجدد، بهینه‌سازی سلیقه‌ای، تغییر رابط کاربری یا پیاده‌سازی نسخه نهایی در این مرحله اکیداً ممنوع است.
+    84→
+    85→## 04. NON-NEGOTIABLE RULES
+    86→
+    87→قوانین زیر تحت هیچ شرایطی نباید نقض شوند:
+    88→
+    89→- هیچ بخشی از صفحه اصلی را نادیده نگیر.
+    90→- هیچ اندازه‌ای را حدس نزن.
+    91→- هیچ رنگی را به‌صورت تقریبی ثبت نکن.
+    92→- هیچ فونتی را با فونت مشابه جایگزین نکن.
+    93→- هیچ فاصله‌ای را بر اساس مشاهده چشمی تعیین نکن.
+    94→- هیچ کامپوننتی را ساده‌سازی نکن.
+    95→- هیچ بخشی را بر اساس استانداردهای شخصی بازطراحی نکن.
+    96→- هیچ ساختاری را صرفاً به دلیل قدیمی بودن تغییر نده.
+    97→- هیچ بخش تکرارشونده‌ای را بدون ثبت تفاوت‌های واقعی حذف نکن.
+    98→- صرفاً به اسکرین‌شات‌ها متکی نباش.
+    99→- صرفاً به HTML اولیه سرور متکی نباش.
+   100→- اطلاعات واقعی مرورگر و DOM رندرشده را استخراج کن.
+   101→- تمام مقادیر CSS مؤثر را بررسی کن.
+   102→- تفاوت نسخه موبایل و دسکتاپ را کامل ثبت کن.
+   103→- هرگونه محدودیت دسترسی را صریحاً گزارش کن.
+   104→- اطلاعات استخراج‌نشده را به‌عنوان اطلاعات واقعی ارائه نکن.
+   105→- هیچ تغییری در سایت مرجع، سرور یا پایگاه داده ایجاد نکن.
+   106→- هیچ سفارش، پرداخت، ثبت‌نام یا عملیات دارای اثر خارجی انجام نده.
+   107→- هیچ فایل ساختگی یا خروجی فرضی تولید نکن.
+   108→
+   109→اصل بنیادین پروژه:
+   110→
+   111→**Extract Everything. Assume Nothing. Redesign Nothing.**
+   112→
+   113→## 05. TOOL SELECTION & ENVIRONMENT SETUP
+   114→
+   115→برای انجام عملیات از بهترین ابزارهای موجود در محیط اجرایی استفاده کن.
+   116→
+   117→ابزارهای پیشنهادی:
+   118→
+   119→- Playwright
+   120→- Puppeteer
+   121→- Chromium
+   122→- Chrome DevTools Protocol
+   123→- Browser Automation
+   124→- JavaScript Runtime Evaluation
+   125→- DOM Inspection
+   126→- CSSOM Inspection
+   127→- CSS Computed Styles
+   128→- Network Monitoring
+   129→- HTTP Requests
+   130→- Screenshot Capture
+   131→- Image Processing
+   132→- Font Inspection
+   133→- Visual Regression Testing
+   134→
+   135→انتخاب تکنولوژی ابزار استخراج بر عهده تو است.
+   136→
+   137→در صورت نیاز و در صورت مجاز بودن محیط اجرایی، ابزارهای لازم را نصب و پیکربندی کن.
+   138→
+   139→قبل از شروع عملیات، موارد زیر را مشخص کن:
+   140→
+   141→- سیستم‌عامل محیط اجرایی
+   142→- نسخه مرورگر
+   143→- نسخه ابزار Browser Automation
+   144→- Device Pixel Ratio
+   145→- Browser Zoom
+   146→- Viewport Dimensions
+   147→- User Agent
+   148→- Touch Capability
+   149→- Browser Locale
+   150→- Timezone
+   151→- وضعیت دسترسی به اینترنت
+   152→- وضعیت JavaScript
+   153→- وضعیت بارگذاری فونت‌ها
+   154→
+   155→Browser Zoom باید در حالت استاندارد 100% باشد.
+   156→
+   157→اگر به مرورگر واقعی یا ابزارهای لازم دسترسی نداری:
+   158→
+   159→1. محدودیت را دقیق گزارش کن.
+   160→2. اسکریپت استخراج قابل اجرا تولید کن.
+   161→3. دستور اجرای اسکریپت را مستند کن.
+   162→4. هیچ داده فرضی را به‌عنوان نتیجه استخراج واقعی ارائه نکن.
+   163→
+   164→## 06. PHASE 01 — WEBSITE DISCOVERY & TECHNOLOGY DETECTION
+   165→
+   166→وب‌سایت زیر را در مرورگر واقعی باز کن:
+   167→
+   168→https://car.vimascript.ir/
+   169→
+   170→منتظر بارگذاری کامل موارد زیر باش:
+   171→
+   172→- Initial HTML
+   173→- Rendered DOM
+   174→- External Stylesheets
+   175→- Inline Styles
+   176→- JavaScript
+   177→- Web Fonts
+   178→- Product Images
+   179→- Promotional Banners
+   180→- Sliders
+   181→- Lazy-loaded Content
+   182→- Dynamic Components
+   183→- Embedded Resources
+   184→- Responsive Layout
+   185→- Third-party Integrations
+   186→
+   187→تنها به networkidle وابسته نباش.
+   188→
+   189→برای اجزای اصلی صفحه از شرایط انتظار مستقل استفاده کن.
+   190→
+   191→از document.fonts.ready برای بررسی بارگذاری فونت‌ها استفاده کن.
+   192→
+   193→تمام صفحه را به‌صورت مرحله‌ای از ابتدا تا انتها اسکرول کن تا عناصر Lazy Load و محتوای وابسته به اسکرول فعال شوند.
+   194→
+   195→بعد از بارگذاری کامل، دوباره به ابتدای صفحه بازگرد.
+   196→
+   197→تکنولوژی‌های قابل شناسایی سایت را بررسی کن:
+   198→
+   199→- Content Management System
+   200→- E-commerce Engine
+   201→- Front-End Framework
+   202→- Theme
+   203→- Page Builder
+   204→- JavaScript Libraries
+   205→- CSS Framework
+   206→- Slider Libraries
+   207→- Icon Libraries
+   208→- Public API Architecture
+   209→- Public Third-party Services
+   210→
+   211→اگر سایت از WordPress، WooCommerce یا هر معماری دیگری استفاده می‌کند، تنها در صورت وجود شواهد واقعی آن را ثبت کن.
+   212→
+   213→برای هر تکنولوژی شناسایی‌شده، منبع تشخیص و میزان اطمینان را مشخص کن.
+   214→
+   215→## 07. PHASE 02 — COMPLETE HOMEPAGE INVENTORY
+   216→
+   217→تمام بخش‌های صفحه اصلی را از اولین پیکسل قابل مشاهده تا انتهای فوتر شناسایی کن.
+   218→
+   219→فهرست زیر صرفاً یک چک‌لیست اولیه است. ساختار واقعی سایت باید مستقیماً از مرورگر استخراج شود.
+   220→
+   221→### Header & Navigation
+   222→
+   223→- Announcement Bar
+   224→- Top Bar
+   225→- Main Header
+   226→- Desktop Header
+   227→- Mobile Header
+   228→- Site Logo
+   229→- Search Bar
+   230→- Search Suggestions
+   231→- Main Navigation
+   232→- Category Navigation
+   233→- Mega Menu
+   234→- Dropdown Menus
+   235→- User Account
+   236→- Shopping Cart
+   237→- Cart Counter
+   238→- Wishlist
+   239→- Product Comparison
+   240→- Contact Information
+   241→- Sticky Header
+   242→- Mobile Bottom Navigation
+   243→
+   244→### Hero & Promotional Sections
+   245→
+   246→- Main Hero Section
+   247→- Hero Slider
+   248→- Promotional Banners
+   249→- Advertising Banners
+   250→- Slider Pagination
+   251→- Slider Navigation
+   252→- Campaign Sections
+   253→- Special Offer Banners
+   254→- Call-to-action Elements
+   255→
+   256→### E-commerce Sections
+   257→
+   258→- Product Categories
+   259→- Category Cards
+   260→- Category Icons
+   261→- Featured Products
+   262→- Latest Products
+   263→- Best-selling Products
+   264→- Popular Products
+   265→- Recommended Products
+   266→- Discounted Products
+   267→- Special Offers
+   268→- Product Grids
+   269→- Product Carousels
+   270→- Product Lists
+   271→- Brand Sections
+   272→- Product Tabs
+   273→- Product Filters
+   274→- Product Sorting
+   275→- Countdown Timers
+   276→- Promotional Collections
+   277→
+   278→### Automotive-related Components
+   279→
+   280→در صورت وجود واقعی در سایت، موارد زیر را نیز بررسی کن:
+   281→
+   282→- Vehicle Manufacturer Selection
+   283→- Vehicle Model Selection
+   284→- Vehicle Production Year
+   285→- Vehicle Compatibility
+   286→- Vehicle-based Product Search
+   287→- Automotive Product Categories
+   288→- Technical Specifications
+   289→- Product Compatibility Labels
+   290→- Spare Parts Identification
+   291→- Automotive Accessories
+   292→
+   293→### Trust & Supporting Sections
+   294→
+   295→- Service Advantages
+   296→- Delivery Information
+   297→- Warranty Information
+   298→- Authenticity Guarantees
+   299→- Payment Information
+   300→- Customer Support
+   301→- Trust Badges
+   302→- Customer Reviews
+   303→- Testimonials
+   304→- Frequently Asked Questions
+   305→- Blog
+   306→- Articles
+   307→- Buying Guides
+   308→- Newsletter
+   309→
+   310→### Footer & Global Components
+   311→
+   312→- Footer
+   313→- Footer Logo
+   314→- Footer Navigation
+   315→- Contact Information
+   316→- Social Media Icons
+   317→- Copyright
+   318→- Floating Buttons
+   319→- Support Widget
+   320→- Chat Widget
+   321→- Back-to-top Button
+   322→- Mobile Drawers
+   323→- Modal Windows
+   324→- Popups
+   325→- Overlays
+   326→- Loading Indicators
+   327→- Skeleton Loading
+   328→
+   329→تمام بخش‌هایی که واقعاً وجود دارند باید ثبت شوند.
+   330→
+   331→بخش‌هایی که در سایت وجود ندارند نباید به ساختار خروجی اضافه شوند.
+   332→
+   333→برای هر بخش مشخص کن:
+   334→
+   335→- Component ID
+   336→- Component Name
+   337→- Section Order
+   338→- Parent Container
+   339→- Desktop Visibility
+   340→- Tablet Visibility
+   341→- Mobile Visibility
+   342→- Initial State
+   343→- Dynamic State
+   344→- DOM Selector
+   345→- Screenshot Reference
+   346→- Dependencies
+   347→
+   348→ترتیب بخش‌ها باید دقیقاً مطابق با ترتیب بصری واقعی سایت باشد.
+   349→
+   350→ترتیب DOM و ترتیب نمایش بصری را به‌صورت مستقل ثبت کن؛ زیرا ممکن است در نسخه موبایل با یکدیگر متفاوت باشند.
+   351→
+   352→## 08. PHASE 03 — DOM & HTML EXTRACTION
+   353→
+   354→ساختار کامل HTML اولیه و DOM نهایی رندرشده را استخراج کن.
+   355→
+   356→برای تمام کامپوننت‌ها و عناصر مهم، موارد زیر را ثبت کن:
+   357→
+   358→- HTML Tag
+   359→- CSS Selector
+   360→- Unique Selector
+   361→- Element ID
+   362→- CSS Classes
+   363→- Parent Element
+   364→- Child Elements
+   365→- Sibling Elements
+   366→- DOM Hierarchy
+   367→- DOM Depth
+   368→- HTML Attributes
+   369→- Data Attributes
+   370→- ARIA Attributes
+   371→- Semantic Structure
+   372→- Rendered HTML
+   373→- Inner HTML
+   374→- Outer HTML
+   375→- Links
+   376→- Hidden Elements
+   377→- Pseudo-elements
+   378→- Shadow DOM, if accessible
+   379→- Embedded Frames
+   380→
+   381→تفاوت HTML اولیه سرور و DOM نهایی مرورگر را بررسی کن.
+   382→
+   383→ساختار هر بخش اصلی را به‌صورت مستقل ذخیره کن.
+   384→
+   385→برای عناصر تکرارشونده مانند کارت محصولات، نمونه‌های مختلف را ثبت کن.
+   386→
+   387→DOM کارت محصول تخفیف‌دار ممکن است با کارت محصول عادی یا ناموجود تفاوت داشته باشد.
+   388→
+   389→این تفاوت‌ها باید حفظ شوند.
+   390→
+   391→تمام عناصر تزئینی که با CSS یا pseudo-element ساخته شده‌اند نیز باید ثبت شوند.
+   392→
+   393→## 09. PHASE 04 — PIXEL-LEVEL GEOMETRY EXTRACTION
+   394→
+   395→با استفاده از getBoundingClientRect و getComputedStyle، اطلاعات هندسی واقعی تمام عناصر بصری مهم صفحه را استخراج کن.
+   396→
+   397→برای هر عنصر ثبت شود:
+   398→
+   399→- X Position
+   400→- Y Position
+   401→- Absolute Page X
+   402→- Absolute Page Y
+   403→- Width
+   404→- Height
+   405→- Min Width
+   406→- Max Width
+   407→- Min Height
+   408→- Max Height
+   409→- Margin Top
+   410→- Margin Right
+   411→- Margin Bottom
+   412→- Margin Left
+   413→- Padding Top
+   414→- Padding Right
+   415→- Padding Bottom
+   416→- Padding Left
+   417→- Border Width
+   418→- Box Sizing
+   419→- Gap
+   420→- Row Gap
+   421→- Column Gap
+   422→- Position
+   423→- Top
+   424→- Right
+   425→- Bottom
+   426→- Left
+   427→- Z-index
+   428→- Transform
+   429→- Overflow
+   430→- Alignment
+   431→- Grid Placement
+   432→- Flexbox Properties
+   433→- Aspect Ratio
+   434→
+   435→مقادیر زیر را به‌صورت جداگانه ثبت کن:
+   436→
+   437→- Border Box
+   438→- Padding Box
+   439→- Content Box
+   440→- Margin Values
+   441→- Viewport-relative Coordinates
+   442→- Document-relative Coordinates
+   443→
+   444→ابعاد اصلی تعریف‌شده در CSS و ابعاد نهایی رندرشده باید از یکدیگر تفکیک شوند.
+   445→
+   446→واحدهای اصلی CSS مانند px، rem، em، درصد، vw و vh را نیز در صورت دسترسی ثبت کن.
+   447→
+   448→مقادیر اعشاری را بدون گرد کردن غیرضروری ذخیره کن.
+   449→
+   450→### Main Layout Measurements
+   451→
+   452→موارد زیر اهمیت ویژه دارند:
+   453→
+   454→- عرض کانتینر اصلی
+   455→- حداکثر عرض محتوا
+   456→- فاصله کانتینر از لبه راست
+   457→- فاصله کانتینر از لبه چپ
+   458→- ارتفاع هدر
+   459→- ارتفاع منوی اصلی
+   460→- عرض و ارتفاع لوگو
+   461→- عرض و ارتفاع باکس جست‌وجو
+   462→- ارتفاع بنر اصلی
+   463→- فاصله بنر از هدر
+   464→- فاصله بین بخش‌های صفحه
+   465→- فاصله بین کارت‌های محصولات
+   466→- تعداد ستون‌های محصولات
+   467→- عرض و ارتفاع کارت‌ها
+   468→- فاصله داخلی کارت‌ها
+   469→- ارتفاع فوتر
+   470→
+   471→برای تمام این موارد اندازه واقعی استخراج کن.
+   472→
+   473→## 10. PHASE 05 — COMPLETE CSS EXTRACTION
+   474→
+   475→تمام CSSهای مؤثر بر صفحه اصلی را استخراج و بررسی کن:
+   476→
+   477→- External Stylesheets
+   478→- Inline CSS
+   479→- Internal Stylesheets
+   480→- Theme CSS
+   481→- Plugin CSS
+   482→- Page Builder CSS
+   483→- CSS Variables
+   484→- Media Queries
+   485→- Container Queries
+   486→- Supports Rules
+   487→- CSS Layers
+   488→- Responsive Rules
+   489→- Pseudo-class Rules
+   490→- Pseudo-element Rules
+   491→- Animation Keyframes
+   492→- Transition Rules
+   493→
+   494→برای هر کامپوننت مشخص کن:
+   495→
+   496→- کدام فایل CSS روی آن تأثیر می‌گذارد.
+   497→- کدام Selector مؤثر است.
+   498→- کدام قوانین Override شده‌اند.
+   499→- کدام مقادیر از عناصر والد به ارث رسیده‌اند.
+   500→- کدام قوانین فقط در موبایل فعال هستند.
+   501→- کدام قوانین فقط در دسکتاپ فعال هستند.
+   502→- کدام قوانین به وضعیت تعاملی وابسته هستند.
+   503→- مقدار نهایی Computed Style چیست.
+   504→
+   505→ترتیب بارگذاری CSS، Cascade، Specificity، Inheritance و Overrideها را ثبت کن.
+   506→
+   507→فقط دانلود فایل‌های CSS کافی نیست.
+   508→
+   509→باید ارتباط بین فایل CSS، قانون CSS، عنصر DOM و نتیجه نهایی قابل ردیابی باشد.
+   510→
+   511→در صورت امکان از Chrome DevTools Protocol برای استخراج Matched Styles استفاده کن.
+   512→
+   513→اگر CSSOM به دلیل محدودیت Cross-origin قابل دسترسی نیست، محدودیت را ثبت کن.
+   514→
+   515→## 11. PHASE 06 — TYPOGRAPHY SYSTEM
+   516→
+   517→سیستم تایپوگرافی وب‌سایت را با حساسیت بسیار بالا بررسی کن.
+   518→
+   519→برای تمام عناصر متنی موارد زیر را استخراج کن:
+   520→
+   521→- Font Family
+   522→- Actual Rendered Font
+   523→- Font Size
+   524→- Font Weight
+   525→- Font Style
+   526→- Font Stretch
+   527→- Line Height
+   528→- Letter Spacing
+   529→- Word Spacing
+   530→- Text Align
+   531→- Text Justify
+   532→- Text Transform
+   533→- Text Decoration
+   534→- Text Color
+   535→- Text Overflow
+   536→- Line Clamp
+   537→- White Space
+   538→- Direction
+   539→- Unicode Bidi
+   540→- Font Feature Settings
+   541→- Font Variation Settings
+   542→
+   543→تمام فایل‌های فونت قابل شناسایی را ثبت کن:
+   544→
+   545→- WOFF
+   546→- WOFF2
+   547→- TTF
+   548→- OTF
+   549→- Variable Fonts
+   550→- Icon Fonts
+   551→
+   552→برای هر فونت مشخص کن:
+   553→
+   554→- نام فونت
+   555→- آدرس فایل
+   556→- وزن فونت
+   557→- Font Style
+   558→- Font Display
+   559→- محل استفاده
+   560→- وضعیت بارگذاری
+   561→- فونت جایگزین
+   562→- Actual Rendered Font
+   563→
+   564→صرفاً به font-family تعریف‌شده در CSS اکتفا نکن.
+   565→
+   566→در صورت امکان از CDP برای شناسایی فونت واقعاً استفاده‌شده در رندر عناصر متنی استفاده کن.
+   567→
+   568→موارد زیر باید جداگانه بررسی شوند:
+   569→
+   570→- عنوان محصولات
+   571→- عنوان دسته‌بندی‌ها
+   572→- عنوان بخش‌های صفحه
+   573→- متن منوی اصلی
+   574→- متن منوی موبایل
+   575→- قیمت محصولات
+   576→- قیمت قبل از تخفیف
+   577→- قیمت بعد از تخفیف
+   578→- درصد تخفیف
+   579→- واحد پول
+   580→- متن دکمه‌ها
+   581→- توضیحات محصولات
+   582→- متن جست‌وجو
+   583→- متن بنرها
+   584→- متن فوتر
+   585→
+   586→همچنین موارد زیر را ثبت کن:
+   587→
+   588→- نحوه نمایش اعداد فارسی و انگلیسی
+   589→- نحوه نمایش قیمت‌ها
+   590→- جداکننده هزارگان
+   591→- ترتیب بصری مبلغ و واحد پول
+   592→- ترکیب نوشته‌های فارسی و انگلیسی
+   593→- نحوه شکستن خطوط فارسی
+   594→- رفتار متن‌های طولانی
+   595→- تراز متن‌های چندخطی
+   596→
+   597→فونت‌ها تنها در صورت مجاز بودن ذخیره و برای بازاستفاده معرفی شوند.
+   598→
+   599→## 12. PHASE 07 — COLOR & VISUAL DESIGN SYSTEM
+   600→
+   601→تمام رنگ‌ها و خصوصیات بصری مؤثر بر صفحه اصلی را استخراج کن.
+   602→
+   603→- Primary Colors
+   604→- Secondary Colors
+   605→- Accent Colors
+   606→- Background Colors
+   607→- Surface Colors
+   608→- Text Colors
+   609→- Muted Text Colors
+   610→- Border Colors
+   611→- Divider Colors
+   612→- Button Colors
+   613→- Hover Colors
+   614→- Active Colors
+   615→- Focus Colors
+   616→- Disabled Colors
+   617→- Discount Colors
+   618→- Price Colors
+   619→- Badge Colors
+   620→- Gradients
+   621→- Image Overlays
+   622→- Transparency
+   623→- Opacity
+   624→- Box Shadows
+   625→- Text Shadows
+   626→- Border Radius
+   627→- CSS Filters
+   628→- Blend Modes
+   629→
+   630→برای هر رنگ ثبت شود:
+   631→
+   632→- Original CSS Value
+   633→- HEX Value
+   634→- RGB Value
+   635→- RGBA Value
+   636→- Opacity
+   637→- CSS Variable
+   638→- Component Usage
+   639→- Element Selector
+   640→- Interaction State
+   641→
+   642→رنگ‌های مشابه اما متفاوت را با یکدیگر ادغام نکن.
+   643→
+   644→برای مثال اگر دو رنگ خاکستری دارای مقادیر متفاوت هستند، هر دو باید جداگانه ثبت شوند.
+   645→
+   646→سیستم Border Radius، ضخامت خطوط، سایه‌ها و افکت‌های بصری نیز باید به‌صورت مستقل مستند شود.
+   647→
+   648→## 13. PHASE 08 — IMAGE, ICON & ASSET EXTRACTION
+   649→
+   650→تمام منابع گرافیکی مرتبط با صفحه اصلی را شناسایی کن و در صورت مجاز بودن ذخیره کن.
+   651→
+   652→- Site Logos
+   653→- Desktop Logo
+   654→- Mobile Logo
+   655→- Product Images
+   656→- Category Images
+   657→- Category Icons
+   658→- Hero Images
+   659→- Slider Images
+   660→- Promotional Banners
+   661→- Advertising Images
+   662→- Background Images
+   663→- Brand Logos
+   664→- SVG Icons
+   665→- Icon Fonts
+   666→- Shopping Cart Icons
+   667→- Wishlist Icons
+   668→- Search Icons
+   669→- Navigation Icons
+   670→- Social Media Icons
+   671→- Trust Badges
+   672→- Favicon
+   673→- Decorative Assets
+   674→
+   675→برای هر منبع تصویری ثبت شود:
+   676→
+   677→- Original URL
+   678→- Current Source
+   679→- srcset
+   680→- sizes
+   681→- Natural Width
+   682→- Natural Height
+   683→- Rendered Width
+   684→- Rendered Height
+   685→- Aspect Ratio
+   686→- Object Fit
+   687→- Object Position
+   688→- Crop Behavior
+   689→- Loading Method
+   690→- Decoding Method
+   691→- File Format
+   692→- File Size
+   693→- Component Usage
+   694→
+   695→نحوه انتخاب تصاویر متفاوت در نسخه موبایل و دسکتاپ را بررسی کن.
+   696→
+   697→در صورت وجود تگ picture یا چند منبع تصویری ریسپانسیو، تمام منابع مرتبط را ثبت کن.
+   698→
+   699→تصاویر SVG را در صورت دسترسی مجاز به‌صورت Vector ذخیره کن.
+   700→
+   701→آیکون‌هایی که توسط CSS، SVG Sprite یا Icon Font ایجاد شده‌اند باید به‌صورت مستقل شناسایی شوند.
+   702→
+   703→تصاویر را از روی اسکرین‌شات برش نده، مگر اینکه منبع اصلی به‌هیچ‌وجه قابل دسترسی نباشد و محدودیت آن گزارش شده باشد.
+   704→
+   705→برای تمام Assetها یک Manifest شامل URL، مسیر محلی، نوع فایل، وضعیت دسترسی و SHA-256 Hash ایجاد کن.
+   706→
+   707→## 14. PHASE 09 — E-COMMERCE PRODUCT CARD REVERSE ENGINEERING
+   708→
+   709→این مرحله یکی از مهم‌ترین بخش‌های پروژه است.
+   710→
+   711→تمام انواع کارت محصولات موجود در صفحه اصلی را به‌صورت مستقل بررسی کن.
+   712→
+   713→### Product Card Structure
+   714→
+   715→- Product Card Container
+   716→- Product Image
+   717→- Product Title
+   718→- Product Category
+   719→- Product Brand
+   720→- Product Price
+   721→- Original Price
+   722→- Discounted Price
+   723→- Discount Percentage
+   724→- Availability Status
+   725→- Product Rating
+   726→- Review Count
+   727→- Product Badge
+   728→- Add-to-cart Button
+   729→- Wishlist Button
+   730→- Compare Button
+   731→- Quick View
+   732→- Product Link
+   733→- Product Variations
+   734→- Additional Product Information
+   735→
+   736→فقط موارد موجود در سایت ثبت شوند.
+   737→
+   738→### Product Card Geometry
+   739→
+   740→برای هر نوع کارت استخراج کن:
+   741→
+   742→- عرض کارت
+   743→- ارتفاع کارت
+   744→- عرض تصویر
+   745→- ارتفاع تصویر
+   746→- نسبت ابعاد تصویر
+   747→- فاصله تصویر از لبه کارت
+   748→- فاصله تصویر تا عنوان
+   749→- اندازه عنوان
+   750→- تعداد خطوط عنوان
+   751→- فاصله عنوان تا قیمت
+   752→- موقعیت قیمت اصلی
+   753→- موقعیت قیمت تخفیف‌خورده
+   754→- موقعیت درصد تخفیف
+   755→- اندازه دکمه‌ها
+   756→- اندازه آیکون‌ها
+   757→- موقعیت Badgeها
+   758→- Padding داخلی
+   759→- Border Radius
+   760→- Border Width
+   761→- Box Shadow
+   762→
+   763→### Product Card States
+   764→
+   765→در صورت وجود بررسی شود:
+   766→
+   767→- Default Product
+   768→- Discounted Product
+   769→- Out-of-stock Product
+   770→- Variable Product
+   771→- Featured Product
+   772→- Hover State
+   773→- Focus State
+   774→- Loading State
+   775→- Long Product Title
+   776→- Short Product Title
+   777→
+   778→مشخص کن آیا ارتفاع کارت‌ها ثابت است یا بر اساس محتوا تغییر می‌کند.
+   779→
+   780→رفتار کارت‌ها در مواجهه با عنوان‌های طولانی، قیمت‌های متفاوت و تصاویر با نسبت ابعاد مختلف باید ثبت شود.
+   781→
+   782→انواع کارت‌ها را با یکدیگر ادغام نکن، مگر اینکه تطابق واقعی ساختاری و بصری آن‌ها اثبات شود.
+   783→
+   784→## 15. PHASE 10 — SLIDER, CAROUSEL & PROMOTIONAL BANNER ENGINEERING
+   785→
+   786→تمام اسلایدرها، کاروسل‌ها و بنرهای تبلیغاتی را بررسی کن.
+   787→
+   788→برای هر Slider یا Carousel ثبت شود:
+   789→
+   790→- Slider Library
+   791→- Slider Container
+   792→- Slide Structure
+   793→- Slide Width
+   794→- Slide Height
+   795→- Visible Slides
+   796→- Slides Per View
+   797→- Slides Per Group
+   798→- Space Between
+   799→- Loop Behavior
+   800→- Autoplay
+   801→- Autoplay Delay
+   802→- Animation Speed
+   803→- Transition Type
+   804→- Navigation Buttons
+   805→- Pagination
+   806→- Touch Gesture
+   807→- Drag Behavior
+   808→- Swipe Direction
+   809→- RTL Behavior
+   810→- Responsive Configuration
+   811→- Active Slide State
+   812→
+   813→مشخص کن در هر عرض صفحه چند اسلاید کامل یا ناقص قابل مشاهده است.
+   814→
+   815→برای بنرها ثبت شود:
+   816→
+   817→- Banner Width
+   818→- Banner Height
+   819→- Aspect Ratio
+   820→- Background
+   821→- Image Source
+   822→- Text Overlay
+   823→- CTA Button
+   824→- Object Fit
+   825→- Object Position
+   826→- Responsive Image Source
+   827→- Grid Placement
+   828→- Clickable Area
+   829→
+   830→در صورت وجود شمارش معکوس، قالب نمایش اعداد، فاصله‌ها، رفتار Timer و وضعیت منقضی‌شده را ثبت کن.
+   831→
+   832→از ایجاد وضعیت‌های ساختگی روی سایت مرجع خودداری کن.
+   833→
+   834→## 16. PHASE 11 — HEADER, NAVIGATION & SEARCH ENGINEERING
+   835→
+   836→هدر وب‌سایت باید با بیشترین میزان دقت بررسی شود.
+   837→
+   838→### Desktop Header
+   839→
+   840→- Header Height
+   841→- Header Width
+   842→- Main Container
+   843→- Logo Position
+   844→- Logo Dimensions
+   845→- Search Bar Dimensions
+   846→- Search Input Typography
+   847→- Search Icon
+   848→- Account Icon
+   849→- Cart Icon
+   850→- Cart Counter
+   851→- Wishlist Icon
+   852→- Contact Information
+   853→- Navigation Height
+   854→- Menu Item Spacing
+   855→- Category Navigation
+   856→- Dropdown Position
+   857→- Mega Menu Width
+   858→- Mega Menu Columns
+   859→- Sticky Behavior
+   860→
+   861→### Mobile Header
+   862→
+   863→- Mobile Header Height
+   864→- Mobile Logo Dimensions
+   865→- Hamburger Menu
+   866→- Search Position
+   867→- Mobile Search State
+   868→- Cart Position
+   869→- Account Position
+   870→- Mobile Navigation Drawer
+   871→- Drawer Width
+   872→- Drawer Height
+   873→- Drawer Animation
+   874→- Overlay Opacity
+   875→- Scroll Lock
+   876→- Sticky Behavior
+   877→- Bottom Navigation
+   878→
+   879→در صورت وجود منوی پایین صفحه موبایل، اندازه، فاصله، موقعیت ثابت، وضعیت فعال، آیکون‌ها و تأثیر Safe Area را بررسی کن.
+   880→
+   881→### Search Interface
+   882→
+   883→در صورت وجود:
+   884→
+   885→- Search Input
+   886→- Placeholder
+   887→- Search Suggestions
+   888→- Autocomplete
+   889→- Product Search Results
+   890→- Category Search Results
+   891→- Empty Results State
+   892→- Loading State
+   893→- Clear Button
+   894→- Close Button
+   895→
+   896→تمام حالت‌های قابل مشاهده جست‌وجو را با عملیات عمومی و بدون ثبت اطلاعات شخصی بررسی کن.
+   897→
+   898→## 17. PHASE 12 — RESPONSIVE ENGINEERING
+   899→
+   900→صفحه اصلی را حداقل در ابعاد زیر بررسی کن.
+   901→
+   902→### Desktop Viewports
+   903→
+   904→- 1920 × 1080
+   905→- 1440 × 900
+   906→- 1366 × 768
+   907→- 1280 × 800
+   908→- 1024 × 768
+   909→
+   910→### Tablet Viewports
+   911→
+   912→- 834 × 1194
+   913→- 768 × 1024
+   914→
+   915→### Mobile Viewports
+   916→
+   917→- 440 × 956
+   918→- 430 × 932
+   919→- 414 × 896
+   920→- 390 × 844
+   921→- 375 × 812
+   922→- 360 × 800
+   923→
+   924→عرض 440 پیکسل CSS به‌عنوان یکی از نقاط بررسی دستگاه‌هایی مانند iPhone 16 Pro Max در نظر گرفته شود.
+   925→
+   926→ابعاد فوق صرفاً نقاط نمونه‌برداری هستند و Breakpoint واقعی سایت محسوب نمی‌شوند.
+   927→
+   928→Breakpointهای واقعی باید از CSS و رفتار مرورگر استخراج شوند.
+   929→
+   930→در صورت شناسایی Breakpoint، رفتار صفحه را در یک پیکسل قبل و یک پیکسل بعد از آن نیز بررسی کن.
+   931→
+   932→برای هر Viewport مشخص کن:
+   933→
+   934→- عرض کانتینر اصلی
+   935→- فاصله از لبه راست و چپ
+   936→- تعداد ستون‌ها
+   937→- ترتیب کامپوننت‌ها
+   938→- ابعاد تصاویر
+   939→- ارتفاع بنرها
+   940→- اندازه فونت‌ها
+   941→- ارتفاع کارت محصولات
+   942→- تعداد کارت‌های قابل مشاهده
+   943→- تغییر چیدمان
+   944→- اجزای پنهان
+   945→- اجزای مخصوص موبایل
+   946→- رفتار منوی موبایل
+   947→- رفتار Sticky Header
+   948→- رفتار Mobile Bottom Navigation
+   949→- رفتار اسکرول افقی
+   950→- رفتار اسکرول عمودی
+   951→- وضعیت Overflow
+   952→
+   953→برای بررسی موبایل تنها تغییر عرض مرورگر کافی نیست.
+   954→
+   955→در صورت پشتیبانی محیط، موارد زیر را نیز تنظیم و بررسی کن:
+   956→
+   957→- Mobile User Agent
+   958→- Touch Events
+   959→- Device Scale Factor
+   960→- Mobile Browser Emulation
+   961→- Pointer Type
+   962→- Hover Capability
+   963→- Safe Area Insets
+   964→
+   965→در صورت امکان، نسخه WebKit نیز برای شناسایی تفاوت‌های احتمالی Safari موبایل بررسی شود.
+   966→
+   967→## 18. PHASE 13 — RTL & PERSIAN INTERFACE ENGINEERING
+   968→
+   969→تمام جزئیات مربوط به راست‌چین بودن سایت را بررسی کن.
+   970→
+   971→- HTML Direction
+   972→- CSS Direction
+   973→- Unicode Bidi
+   974→- Text Alignment
+   975→- Logical CSS Properties
+   976→- Flex Direction
+   977→- Grid Direction
+   978→- RTL Slider Behavior
+   979→- RTL Navigation
+   980→- RTL Icons
+   981→- Mixed Persian & English Content
+   982→
+   983→موارد زیر اهمیت ویژه دارند:
+   984→
+   985→- تراز عنوان محصولات
+   986→- تراز قیمت محصولات
+   987→- ترتیب قیمت و واحد پول
+   988→- موقعیت درصد تخفیف
+   989→- جهت آیکون فلش‌ها
+   990→- جهت اسلایدرها
+   991→- جهت باز شدن منوها
+   992→- جهت حرکت Drawerها
+   993→- ترتیب ستون‌ها
+   994→- تراز متن‌ها با لبه تصاویر
+   995→- فاصله از لبه راست و چپ
+   996→- جایگاه اعداد فارسی و انگلیسی
+   997→- نحوه نمایش نام‌های انگلیسی در متن فارسی
+   998→
+   999→هیچ بخش RTL را با فرض رفتار استاندارد بازسازی نکن.
+  1000→
+  1001→رفتار واقعی سایت مرجع باید ثبت شود.
+  1002→
+  1003→اگر عدم تقارن یا نقص بصری وجود دارد، آن را مستند کن اما در این مرحله اصلاح نکن.
+  1004→
+  1005→## 19. PHASE 14 — INTERACTIVE BEHAVIOR
+  1006→
+  1007→تمام رفتارهای تعاملی قابل مشاهده و مجاز صفحه اصلی را بررسی کن.
+  1008→
+  1009→- Navigation
+  1010→- Mega Menus
+  1011→- Dropdown Menus
+  1012→- Mobile Menu
+  1013→- Search
+  1014→- Search Suggestions
+  1015→- Product Hover
+  1016→- Image Hover
+  1017→- Quick View
+  1018→- Product Tabs
+  1019→- Product Filters
+  1020→- Product Sorting
+  1021→- Product Comparison Interface
+  1022→- Cart Interface
+  1023→- Wishlist Interface
+  1024→- Sliders
+  1025→- Carousels
+  1026→- Modal Windows
+  1027→- Popups
+  1028→- Floating Widgets
+  1029→- Sticky Header
+  1030→- Back-to-top Button
+  1031→- Loading States
+  1032→- Lazy Loading
+  1033→- Focus States
+  1034→- Keyboard Navigation
+  1035→- Touch Gestures
+  1036→
+  1037→برای هر تعامل ثبت شود:
+  1038→
+  1039→- Interaction ID
+  1040→- Trigger
+  1041→- Target Element
+  1042→- Initial State
+  1043→- Intermediate State
+  1044→- Final State
+  1045→- Animation Duration
+  1046→- Animation Timing Function
+  1047→- Transition
+  1048→- Transform
+  1049→- Opacity
+  1050→- Z-index
+  1051→- Overlay Behavior
+  1052→- Scroll Lock
+  1053→- Responsive Differences
+  1054→- Screenshot Reference
+  1055→
+  1056→تعاملات باید به‌صورت Read-only انجام شوند.
+  1057→
+  1058→هیچ سفارش واقعی ثبت نکن.
+  1059→
+  1060→هیچ محصولی را به سبد خرید یا علاقه‌مندی‌هایی که ممکن است وضعیت سمت سرور را تغییر دهند اضافه نکن.
+  1061→
+  1062→هیچ فرم واقعی ارسال نکن.
+  1063→
+  1064→اگر بررسی یک تعامل مستلزم عملیات تغییردهنده وضعیت است، فقط رابط قابل مشاهده و منابع عمومی مرتبط را تحلیل کن و محدودیت را گزارش بده.
+  1065→
+  1066→## 20. PHASE 15 — E-COMMERCE DATA ARCHITECTURE
+  1067→
+  1068→ساختار داده‌های صفحه اصلی و ارتباط آن با سیستم فروشگاهی را از منابع عمومی بررسی کن.
+  1069→
+  1070→در صورت دسترسی مشخص کن:
+  1071→
+  1072→- CMS Architecture
+  1073→- E-commerce Platform
+  1074→- Theme Architecture
+  1075→- Public API Endpoints
+  1076→- Public AJAX Endpoints
+  1077→- Product Data Structure
+  1078→- Product IDs
+  1079→- Product Titles
+  1080→- Product Slugs
+  1081→- Product Categories
+  1082→- Product Images
+  1083→- Product Pricing
+  1084→- Discount Data
+  1085→- Availability Status
+  1086→- Product Variations
+  1087→- Product Attributes
+  1088→- Product Ratings
+  1089→- Product Reviews
+  1090→- Product Links
+  1091→- Pagination
+  1092→- Product Ordering
+  1093→- Featured Product Selection
+  1094→- Category Selection
+  1095→- Promotional Data
+  1096→- Slider Data
+  1097→
+  1098→اگر سایت از WooCommerce یا معماری مشابه استفاده می‌کند، ساختار عمومی قابل مشاهده آن را بررسی کن.
+  1099→
+  1100→برای هر بخش صفحه اصلی مشخص کن:
+  1101→
+  1102→- منبع داده چیست؟
+  1103→- داده در HTML اولیه موجود است یا بعداً بارگذاری می‌شود؟
+  1104→- داده به‌صورت Static یا Dynamic است؟
+  1105→- آیا داده از API عمومی دریافت می‌شود؟
+  1106→- آیا داده از AJAX دریافت می‌شود؟
+  1107→- آیا داده توسط JavaScript رندر می‌شود؟
+  1108→- آیا محتوا وابسته به زمان است؟
+  1109→- آیا محتوا وابسته به موقعیت کاربر یا Session است؟
+  1110→
+  1111→منطق داخلی Backend را حدس نزن.
+  1112→
+  1113→اگر نحوه انتخاب محصولات، قیمت‌گذاری، دسته‌بندی یا ترتیب نمایش در Backend قرار دارد و از منابع عمومی قابل شناسایی نیست، وضعیت آن را UNAVAILABLE ثبت کن.
+  1114→
+  1115→دقیقاً مشخص کن در مرحله بعد چه فایل‌ها، مستندات یا دسترسی‌های مجازی باید از کارفرما دریافت شوند.
+  1116→
+  1117→## 21. PHASE 16 — NETWORK & RESOURCE ANALYSIS
+  1118→
+  1119→تمام درخواست‌های عمومی مؤثر بر بارگذاری صفحه اصلی را بررسی کن.
+  1120→
+  1121→- HTML Requests
+  1122→- CSS Requests
+  1123→- JavaScript Requests
+  1124→- Font Requests
+  1125→- Image Requests
+  1126→- SVG Requests
+  1127→- Fetch Requests
+  1128→- XHR Requests
+  1129→- Public API Requests
+  1130→- Third-party Requests
+  1131→- Embedded Resource Requests
+  1132→
+  1133→برای هر Request در صورت دسترسی ثبت شود:
+  1134→
+  1135→- URL
+  1136→- HTTP Method
+  1137→- Resource Type
+  1138→- HTTP Status
+  1139→- MIME Type
+  1140→- Initiator
+  1141→- Request Timing
+  1142→- Response Timing
+  1143→- Resource Size
+  1144→- Cache Status
+  1145→- Component Dependency
+  1146→
+  1147→اطلاعات حساس، Headerهای احراز هویت، Cookieها، Session IDها و Tokenها نباید در خروجی ذخیره شوند.
+  1148→
+  1149→تمام URLها و داده‌های شبکه قبل از ذخیره از نظر اطلاعات حساس بررسی شوند.
+  1150→
+  1151→منابع وابسته به سرویس‌های خارجی را مشخص کن.
+  1152→
+  1153→هیچ API خصوصی یا Endpoint غیرعمومی را بدون مجوز بررسی نکن.
+  1154→
+  1155→## 22. PHASE 17 — PERFORMANCE & LOADING BEHAVIOR
+  1156→
+  1157→این بخش صرفاً برای شناخت رفتار نسخه اصلی است، نه بهینه‌سازی آن.
+  1158→
+  1159→موارد زیر را ثبت کن:
+  1160→
+  1161→- Initial Load Behavior
+  1162→- Render-blocking Resources
+  1163→- Lazy Loading Strategy
+  1164→- Image Loading Order
+  1165→- Font Loading Behavior
+  1166→- Layout Shifts
+  1167→- Skeleton Loading
+  1168→- Loading Placeholders
+  1169→- Dynamic Section Rendering
+  1170→- JavaScript Rendering Dependencies
+  1171→- Largest Contentful Paint Candidate
+  1172→- Cumulative Layout Shift
+  1173→- Available Performance Metrics
+  1174→
+  1175→مشخص کن کدام کامپوننت‌ها ابتدا نمایش داده می‌شوند و کدام کامپوننت‌ها بعداً بارگذاری می‌شوند.
+  1176→
+  1177→شرایط اندازه‌گیری عملکرد را ثبت کن تا اعداد قابلیت مقایسه داشته باشند.
+  1178→
+  1179→در این مرحله هیچ بهینه‌سازی روی سایت اصلی یا نسخه جایگزین انجام نده.
+  1180→
+  1181→## 23. PHASE 18 — SCREENSHOT DATASET
+  1182→
+  1183→از صفحه اصلی در تمام ابعاد تعریف‌شده اسکرین‌شات تهیه کن.
+  1184→
+  1185→### Required Screenshot Types
+  1186→
+  1187→- Full-page Screenshots
+  1188→- First-fold Screenshots
+  1189→- Individual Section Screenshots
+  1190→- Component Screenshots
+  1191→- Product Card Screenshots
+  1192→- Header Screenshots
+  1193→- Footer Screenshots
+  1194→- Navigation Screenshots
+  1195→- Mobile Menu Screenshots
+  1196→- Search Interface Screenshots
+  1197→- Dropdown Screenshots
+  1198→- Mega Menu Screenshots
+  1199→- Hover State Screenshots
+  1200→- Popup Screenshots
+  1201→- Sticky Header Screenshots
+  1202→
+  1203→قبل از ثبت اسکرین‌شات:
+  1204→
+  1205→1. از بارگذاری کامل فونت‌ها اطمینان حاصل کن.
+  1206→2. از بارگذاری تصاویر قابل دسترسی اطمینان حاصل کن.
+  1207→3. محتوای Lazy Load را فعال کن.
+  1208→4. وضعیت اسکرول را مشخص کن.
+  1209→5. وضعیت اسلایدر را ثبت کن.
+  1210→6. وضعیت عناصر متحرک را ثبت کن.
+  1211→7. از پایدار بودن چیدمان اطمینان حاصل کن.
+  1212→
+  1213→برای بخش‌های متحرک، ابتدا وضعیت واقعی را ثبت کن و سپس در صورت امکان یک Snapshot پایدار برای مقایسه بصری ایجاد کن.
+  1214→
+  1215→هرگونه Freeze کردن انیمیشن‌ها یا تغییر موقت وضعیت در مرورگر استخراج باید مستند شود.
+  1216→
+  1217→### Screenshot Naming Convention
+  1218→
+  1219→- desktop-1920x1080-fullpage.png
+  1220→- desktop-1440x900-fullpage.png
+  1221→- desktop-1366x768-header.png
+  1222→- tablet-834x1194-fullpage.png
+  1223→- mobile-440x956-fullpage.png
+  1224→- mobile-390x844-first-fold.png
+  1225→- mobile-390x844-navigation-open.png
+  1226→- desktop-product-card-default.png
+  1227→- desktop-product-card-hover.png
+  1228→- mobile-product-card-discounted.png
+  1229→- desktop-mega-menu-open.png
+  1230→
+  1231→نام‌گذاری فایل‌ها باید منظم، واضح و قابل استفاده در تست‌های خودکار باشد.
+  1232→
+  1233→برای هر اسکرین‌شات، اطلاعات Viewport، DPR، موقعیت اسکرول، زمان ثبت و وضعیت کامپوننت را در Manifest ذخیره کن.
+  1234→
+  1235→## 24. PHASE 19 — CONTENT SNAPSHOT & DATA CONSISTENCY
+  1236→
+  1237→از محتوای عمومی صفحه اصلی یک Snapshot ثابت تهیه کن.
+  1238→
+  1239→هدف این است که در مرحله بازسازی، تغییر قیمت‌ها، محصولات، تصاویر یا بنرها موجب اختلال در مقایسه بصری نشود.
+  1240→
+  1241→Snapshot باید در صورت وجود شامل موارد زیر باشد:
+  1242→
+  1243→- Product Titles
+  1244→- Product IDs
+  1245→- Product Images
+  1246→- Product Prices
+  1247→- Original Prices
+  1248→- Discount Percentages
+  1249→- Product Availability
+  1250→- Product Ratings
+  1251→- Category Names
+  1252→- Category Images
+  1253→- Banner Images
+  1254→- Banner Texts
+  1255→- Navigation Labels
+  1256→- Section Titles
+  1257→- Footer Content
+  1258→- Product Ordering
+  1259→- Slider Ordering
+  1260→
+  1261→برای هر Snapshot زمان استخراج و منبع داده را ثبت کن.
+  1262→
+  1263→اطلاعات را تغییر نده.
+  1264→
+  1265→قیمت‌ها را گرد نکن.
+  1266→
+  1267→عنوان‌ها را بازنویسی نکن.
+  1268→
+  1269→تصاویر را با تصاویر مشابه جایگزین نکن.
+  1270→
+  1271→اگر محتوا در حین بررسی Viewportهای مختلف تغییر کرد، اختلاف را ثبت کن و آن را از تفاوت ریسپانسیو تفکیک کن.
+  1272→
+  1273→در صورت مجاز بودن، Snapshot محلی و ثابت را برای تست مرحله دوم آماده کن.
+  1274→
+  1275→## 25. PHASE 20 — COMPONENT SPECIFICATION
+  1276→
+  1277→صفحه اصلی را به مجموعه‌ای از کامپوننت‌های منطقی و قابل استفاده در مرحله پیاده‌سازی تقسیم کن.
+  1278→
+  1279→این تقسیم‌بندی نباید باعث تغییر ساختار واقعی صفحه شود.
+  1280→
+  1281→برای هر کامپوننت یک Specification مستقل ایجاد کن که شامل موارد زیر باشد:
+  1282→
+  1283→- Component ID
+  1284→- Component Name
+  1285→- Component Type
+  1286→- Component Purpose
+  1287→- Section Order
+  1288→- Parent Component
+  1289→- Child Components
+  1290→- DOM Structure
+  1291→- HTML Structure
+  1292→- Data Requirements
+  1293→- Relevant CSS
+  1294→- Matched CSS Rules
+  1295→- Computed Styles
+  1296→- Desktop Geometry
+  1297→- Tablet Geometry
+  1298→- Mobile Geometry
+  1299→- Typography
+  1300→- Color System
+  1301→- Spacing
+  1302→- Border System
+  1303→- Visual Effects
+  1304→- Assets
+  1305→- Responsive Rules
+  1306→- Interaction States
+  1307→- JavaScript Dependencies
+  1308→- Data Dependencies
+  1309→- Screenshot References
+  1310→- Known Limitations
+  1311→- Evidence References
+  1312→
+  1313→کامپوننت‌های مشابه را شناسایی کن، اما تفاوت‌های واقعی آن‌ها را حذف نکن.
+  1314→
+  1315→برای هر کامپوننت مشخص کن:
+  1316→
+  1317→- چه چیزی ثابت است؟
+  1318→- چه چیزی ریسپانسیو است؟
+  1319→- چه چیزی وابسته به داده است؟
+  1320→- چه چیزی وابسته به وضعیت کاربر است؟
+  1321→- چه چیزی وابسته به تعامل است؟
+  1322→- چه چیزی از طریق CSS کنترل می‌شود؟
+  1323→- چه چیزی از طریق JavaScript کنترل می‌شود؟
+  1324→
+  1325→تمام مشخصات باید برای مهندس مرحله بعد قابل استفاده باشند.
+  1326→
+  1327→## 26. PHASE 21 — DESIGN SYSTEM TOKEN EXTRACTION
+  1328→
+  1329→سیستم طراحی استخراج‌شده را به Design Tokenهای قابل استفاده تبدیل کن.
+  1330→
+  1331→موارد زیر باید استخراج شوند:
+  1332→
+  1333→- Color Tokens
+  1334→- Typography Tokens
+  1335→- Font Weight Tokens
+  1336→- Line Height Tokens
+  1337→- Spacing Tokens
+  1338→- Border Tokens
+  1339→- Border Radius Tokens
+  1340→- Shadow Tokens
+  1341→- Container Tokens
+  1342→- Grid Tokens
+  1343→- Breakpoint Tokens
+  1344→- Z-index Tokens
+  1345→- Animation Tokens
+  1346→- Transition Tokens
+  1347→- Icon Size Tokens
+  1348→- Image Ratio Tokens
+  1349→
+  1350→برای هر Token مشخص کن:
+  1351→
+  1352→- Original Value
+  1353→- Computed Value
+  1354→- Source
+  1355→- Usage
+  1356→- Component References
+  1357→- Responsive Variations
+  1358→- Evidence
+  1359→
+  1360→هیچ Design Token جدیدی بر اساس سلیقه شخصی ایجاد نکن.
+  1361→
+  1362→اگر برای مقادیر استخراج‌شده نام توصیفی تعیین می‌کنی، مشخص کن که این نام‌گذاری مربوط به مستندسازی است و الزاماً نام واقعی متغیر CSS سایت نیست.
+  1363→
+  1364→هدف استخراج سیستم طراحی واقعی است، نه ساخت یک سیستم طراحی جدید.
+  1365→
+  1366→## 27. REQUIRED OUTPUT DIRECTORY STRUCTURE
+  1367→
+  1368→تمام خروجی‌ها را در ساختاری منظم مشابه ساختار زیر ذخیره کن:
+  1369→
+  1370→```text
+  1371→vimashop-extraction/
+  1372→│
+  1373→├── README.md
+  1374→├── EXTRACTION_REPORT.md
+  1375→├── IMPLEMENTATION_HANDOFF.md
+  1376→├── LIMITATIONS.md
+  1377→├── VALIDATION_REPORT.md
+  1378→├── TECHNOLOGY_REPORT.md
+  1379→├── extraction-manifest.json
+  1380→│
+  1381→├── source/
+  1382→│   ├── original-response.html
+  1383→│   ├── rendered-dom.html
+  1384→│   ├── stylesheets/
+  1385→│   ├── public-scripts/
+  1386→│   ├── matched-css/
+  1387→│   └── dom-sections/
+  1388→│
+  1389→├── assets/
+  1390→│   ├── logos/
+  1391→│   ├── product-images/
+  1392→│   ├── category-images/
+  1393→│   ├── banners/
+  1394→│   ├── backgrounds/
+  1395→│   ├── fonts/
+  1396→│   ├── icons/
+  1397→│   ├── svg/
+  1398→│   └── asset-manifest.json
+  1399→│
+  1400→├── screenshots/
+  1401→│   ├── desktop/
+  1402→│   ├── tablet/
+  1403→│   ├── mobile/
+  1404→│   ├── first-fold/
+  1405→│   ├── components/
+  1406→│   ├── interactions/
+  1407→│   └── screenshot-manifest.json
+  1408→│
+  1409→├── design-system/
+  1410→│   ├── colors.json
+  1411→│   ├── typography.json
+  1412→│   ├── spacing.json
+  1413→│   ├── containers.json
+  1414→│   ├── grid.json
+  1415→│   ├── breakpoints.json
+  1416→│   ├── borders.json
+  1417→│   ├── shadows.json
+  1418→│   ├── visual-effects.json
+  1419→│   ├── animations.json
+  1420→│   └── z-index.json
+  1421→│
+  1422→├── components/
+  1423→│   ├── component-index.json
+  1424→│   ├── header/
+  1425→│   ├── navigation/
+  1426→│   ├── mega-menu/
+  1427→│   ├── search/
+  1428→│   ├── hero/
+  1429→│   ├── sliders/
+  1430→│   ├── banners/
+  1431→│   ├── categories/
+  1432→│   ├── product-cards/
+  1433→│   ├── product-grids/
+  1434→│   ├── product-carousels/
+  1435→│   ├── special-offers/
+  1436→│   ├── trust-elements/
+  1437→│   ├── blog/
+  1438→│   ├── mobile-navigation/
+  1439→│   ├── floating-elements/
+  1440→│   └── footer/
+  1441→│
+  1442→├── data/
+  1443→│   ├── homepage-snapshot.json
+  1444→│   ├── products.json
+  1445→│   ├── categories.json
+  1446→│   ├── banners.json
+  1447→│   ├── navigation.json
+  1448→│   ├── api-endpoints.json
+  1449→│   └── network-manifest.json
+  1450→│
+  1451→├── measurements/
+  1452→│   ├── desktop/
+  1453→│   ├── tablet/
+  1454→│   ├── mobile/
+  1455→│   └── breakpoint-analysis.json
+  1456→│
+  1457→├── behavior/
+  1458→│   ├── interactions.json
+  1459→│   ├── navigation.json
+  1460→│   ├── sliders.json
+  1461→│   ├── search.json
+  1462→│   ├── sticky-elements.json
+  1463→│   └── loading-states.json
+  1464→│
+  1465→├── performance/
+  1466→│   ├── performance-report.json
+  1467→│   └── loading-analysis.md
+  1468→│
+  1469→└── scripts/
+  1470→    ├── extract.js
+  1471→    ├── extract-dom.js
+  1472→    ├── extract-css.js
+  1473→    ├── extract-assets.js
+  1474→    ├── extract-measurements.js
+  1475→    ├── capture-screenshots.js
+  1476→    ├── inspect-responsive.js
+  1477→    └── validate-extraction.js
+  1478→```
+  1479→
+  1480→این ساختار پیشنهادی است.
+  1481→
+  1482→بر اساس معماری واقعی سایت می‌توانی آن را کامل‌تر کنی.
+  1483→
+  1484→پوشه‌هایی که مربوط به کامپوننت‌های ناموجود هستند، ایجاد نکن.
+  1485→
+  1486→هیچ فایل خالی، ساختگی یا حاوی مقادیر حدسی را به‌عنوان نتیجه استخراج واقعی معرفی نکن.
+  1487→
+  1488→## 28. IMPLEMENTATION HANDOFF REQUIREMENTS
+  1489→
+  1490→فایل IMPLEMENTATION_HANDOFF.md یکی از مهم‌ترین خروجی‌های پروژه است.
+  1491→
+  1492→این فایل باید به شکلی نوشته شود که یک مهندس نرم‌افزار یا ایجنت هوش مصنوعی دیگر بتواند با مطالعه آن، بدون نیاز به حدس‌زدن، عملیات بازسازی صفحه اصلی را آغاز کند.
+  1493→
+  1494→این فایل باید شامل موارد زیر باشد:
+  1495→
+  1496→### Global Architecture
+  1497→
+  1498→- ساختار کلی صفحه
+  1499→- معماری کانتینرها
+  1500→- ترتیب دقیق بخش‌ها
+  1501→- وابستگی کامپوننت‌ها
+  1502→- ساختار Layout
+  1503→- سیستم Grid
+  1504→- سیستم Flexbox
+  1505→- ساختار RTL
+  1506→- سیستم ریسپانسیو
+  1507→
+  1508→### Component Architecture
+  1509→
+  1510→- فهرست کامل کامپوننت‌ها
+  1511→- مسئولیت هر کامپوننت
+  1512→- ساختار HTML
+  1513→- داده‌های مورد نیاز
+  1514→- قوانین CSS
+  1515→- اندازه‌ها و فاصله‌ها
+  1516→- وضعیت‌های تعاملی
+  1517→- تفاوت نسخه موبایل و دسکتاپ
+  1518→
+  1519→### Design System
+  1520→
+  1521→- رنگ‌ها
+  1522→- فونت‌ها
+  1523→- وزن فونت‌ها
+  1524→- اندازه متن‌ها
+  1525→- فاصله‌ها
+  1526→- سایه‌ها
+  1527→- خطوط
+  1528→- Border Radius
+  1529→- Breakpointها
+  1530→- انیمیشن‌ها
+  1531→
+  1532→### Assets & Data
+  1533→
+  1534→- مسیر تمام منابع گرافیکی
+  1535→- مسیر فونت‌های مجاز
+  1536→- تصاویر محصولات
+  1537→- تصاویر دسته‌بندی‌ها
+  1538→- تصاویر بنرها
+  1539→- آیکون‌ها
+  1540→- Snapshot داده‌ها
+  1541→- وابستگی‌های خارجی
+  1542→- ساختار داده‌های قابل مشاهده
+  1543→
+  1544→### Implementation Constraints
+  1545→
+  1546→- مواردی که باید دقیقاً حفظ شوند
+  1547→- مواردی که نیازمند بررسی بیشتر هستند
+  1548→- مواردی که به Backend وابسته‌اند
+  1549→- مواردی که نیازمند دسترسی مجاز کارفرما هستند
+  1550→- محدودیت‌های استخراج
+  1551→- منابعی که اجازه بازاستفاده آن‌ها تأیید نشده است
+  1552→
+  1553→### Visual Acceptance Criteria
+  1554→
+  1555→- تطابق ساختار صفحه
+  1556→- تطابق ترتیب کامپوننت‌ها
+  1557→- تطابق اندازه‌ها
+  1558→- تطابق حاشیه‌ها
+  1559→- تطابق فاصله‌گذاری‌ها
+  1560→- تطابق تایپوگرافی
+  1561→- تطابق تصاویر
+  1562→- تطابق رنگ‌ها
+  1563→- تطابق چیدمان محصولات
+  1564→- تطابق رفتار ریسپانسیو
+  1565→- تطابق وضعیت‌های تعاملی
+  1566→
+  1567→برای هر بخش به فایل‌های واقعی، داده‌های JSON، اسکرین‌شات‌ها و مشخصات استخراج‌شده ارجاع بده.
+  1568→
+  1569→## 29. VALIDATION & COMPLETION CRITERIA
+  1570→
+  1571→قبل از پایان عملیات، یک بررسی جامع انجام بده.
+  1572→
+  1573→موارد زیر باید اعتبارسنجی شوند:
+  1574→
+  1575→- تمام بخش‌های صفحه اصلی شناسایی شده‌اند.
+  1576→- ترتیب واقعی بخش‌ها ثبت شده است.
+  1577→- ساختار DOM استخراج شده است.
+  1578→- HTML اولیه ذخیره شده است.
+  1579→- CSSهای مؤثر شناسایی شده‌اند.
+  1580→- Computed Styles استخراج شده‌اند.
+  1581→- اندازه‌های واقعی ثبت شده‌اند.
+  1582→- فونت‌ها شناسایی شده‌اند.
+  1583→- فونت‌های واقعاً رندرشده بررسی شده‌اند.
+  1584→- سیستم رنگ‌بندی استخراج شده است.
+  1585→- تصاویر و منابع گرافیکی شناسایی شده‌اند.
+  1586→- کارت محصولات بررسی شده‌اند.
+  1587→- بنرها و اسلایدرها بررسی شده‌اند.
+  1588→- هدر و فوتر بررسی شده‌اند.
+  1589→- نسخه موبایل بررسی شده است.
+  1590→- نسخه تبلت بررسی شده است.
+  1591→- نسخه دسکتاپ بررسی شده است.
+  1592→- Breakpointهای واقعی بررسی شده‌اند.
+  1593→- رفتارهای تعاملی مجاز ثبت شده‌اند.
+  1594→- اسکرین‌شات‌های مرجع تهیه شده‌اند.
+  1595→- داده‌های عمومی Snapshot شده‌اند.
+  1596→- وابستگی‌های خارجی شناسایی شده‌اند.
+  1597→- محدودیت‌ها ثبت شده‌اند.
+  1598→- فایل Implementation Handoff تکمیل شده است.
+  1599→- اسکریپت‌های استخراج قابل اجرا هستند.
+  1600→- اطلاعات حساس در خروجی وجود ندارند.
+  1601→
+  1602→برای هر مورد یکی از وضعیت‌های زیر را ثبت کن:
+  1603→
+  1604→- VERIFIED
+  1605→- PARTIALLY VERIFIED
+  1606→- UNAVAILABLE
+  1607→- NOT APPLICABLE
+  1608→
+  1609→برای هر وضعیت، دلیل، شواهد و مسیر فایل مرتبط را مشخص کن.
+  1610→
+  1611→صرفاً ایجاد یک فایل به معنای تکمیل عملیات استخراج نیست.
+  1612→
+  1613→وجود داده واقعی و قابل اعتبارسنجی الزامی است.
+  1614→
+  1615→## 30. VISUAL REGRESSION BASELINE
+  1616→
+  1617→در این مرحله نسخه پیاده‌سازی‌شده وجود ندارد؛ بنابراین نباید ادعای تطابق نهایی Pixel-Perfect داشته باشی.
+  1618→
+  1619→با این حال باید تمام زیرساخت‌های لازم برای مقایسه بصری مرحله دوم را آماده کنی.
+  1620→
+  1621→- Baseline Screenshots
+  1622→- Component Screenshots
+  1623→- Fixed Content Snapshot
+  1624→- Viewport Configurations
+  1625→- Device Pixel Ratio Configurations
+  1626→- Font Loading Conditions
+  1627→- Stable Animation States
+  1628→- Dynamic Content Identification
+  1629→- Screenshot Metadata
+  1630→- Geometry Baseline
+  1631→
+  1632→مشخص کن کدام بخش‌ها به دلیل قیمت‌های متغیر، زمان، محتوای پویا یا انیمیشن ممکن است در مقایسه بصری اختلاف ایجاد کنند.
+  1633→
+  1634→Mask کردن بخش‌های پویا فقط در تست‌های بعدی و با مستندسازی مجاز است.
+  1635→
+  1636→هیچ بخشی را برای پنهان کردن اختلاف‌های بصری واقعی از تست مقایسه حذف نکن.
+  1637→
+  1638→## 31. SECURITY & READ-ONLY REQUIREMENTS
+  1639→
+  1640→تمام عملیات باید Read-only باشند.
+  1641→
+  1642→موارد زیر اکیداً ممنوع هستند:
+  1643→
+  1644→- تغییر محتوای وب‌سایت
+  1645→- تغییر تنظیمات سایت
+  1646→- تغییر فایل‌های سرور
+  1647→- تغییر پایگاه داده
+  1648→- ورود غیرمجاز به پنل مدیریت
+  1649→- دسترسی غیرمجاز به API خصوصی
+  1650→- ثبت سفارش
+  1651→- انجام پرداخت
+  1652→- ارسال فرم واقعی
+  1653→- ایجاد حساب کاربری
+  1654→- تغییر موجودی
+  1655→- تغییر قیمت محصولات
+  1656→- تغییر وضعیت سبد خرید سمت سرور
+  1657→- ذخیره اطلاعات شخصی کاربران
+  1658→- ذخیره رمز عبور
+  1659→- ذخیره Cookieهای احراز هویت
+  1660→- ذخیره Session Token
+  1661→- ذخیره API Key خصوصی
+  1662→- دور زدن محدودیت‌های دسترسی
+  1663→
+  1664→تعداد درخواست‌ها باید کنترل‌شده باشد تا عملیات استخراج موجب فشار غیرضروری به سرور نشود.
+  1665→
+  1666→در صورت مواجهه با محدودیت‌های امنیتی، CAPTCHA، Rate Limit یا منابع خصوصی، آن‌ها را دور نزن.
+  1667→
+  1668→محدودیت را مستند کن و در صورت ضرورت، دسترسی مجاز لازم را از کارفرما درخواست کن.
+  1669→
+  1670→## 32. FINAL DELIVERABLE
+  1671→
+  1672→در پایان عملیات، یک گزارش جامع و حرفه‌ای ارائه کن که شامل موارد زیر باشد:
+  1673→
+  1674→1. خلاصه اجرایی عملیات مهندسی معکوس
+  1675→2. تکنولوژی‌های شناسایی‌شده
+  1676→3. ساختار کامل صفحه اصلی
+  1677→4. ترتیب دقیق تمام بخش‌ها
+  1678→5. فهرست کامپوننت‌ها
+  1679→6. سیستم طراحی استخراج‌شده
+  1680→7. گزارش هندسی و اندازه‌گیری‌ها
+  1681→8. سیستم تایپوگرافی
+  1682→9. سیستم رنگ‌بندی
+  1683→10. معماری کارت محصولات
+  1684→11. معماری دسته‌بندی‌ها
+  1685→12. معماری هدر و ناوبری
+  1686→13. ساختار بنرها و اسلایدرها
+  1687→14. گزارش نسخه دسکتاپ
+  1688→15. گزارش نسخه تبلت
+  1689→16. گزارش نسخه موبایل
+  1690→17. Breakpointهای واقعی
+  1691→18. منابع گرافیکی
+  1692→19. ساختار داده‌های عمومی
+  1693→20. رفتارهای تعاملی
+  1694→21. اسکرین‌شات‌های مرجع
+  1695→22. گزارش وابستگی‌های خارجی
+  1696→23. گزارش محدودیت‌ها
+  1697→24. گزارش اعتبارسنجی
+  1698→25. مسیر تمام فایل‌های تولیدشده
+  1699→26. دستور اجرای اسکریپت‌های استخراج
+  1700→27. اطلاعات مورد نیاز برای شروع مرحله دوم
+  1701→
+  1702→گزارش‌های توضیحی باید به زبان فارسی و به‌صورت حرفه‌ای نوشته شوند.
+  1703→
+  1704→نام فایل‌ها، کلیدهای JSON، شناسه کامپوننت‌ها و اصطلاحات فنی می‌توانند انگلیسی باشند.
+  1705→
+  1706→تمام خروجی‌ها باید واقعی، مستند، دقیق، قابل تکرار و قابل استفاده برای پیاده‌سازی باشند.
+  1707→
+  1708→## 33. FINAL EXECUTION DIRECTIVE
+  1709→
+  1710→اکنون عملیات مهندسی معکوس کامل صفحه اصلی وب‌سایت زیر را آغاز کن:
+  1711→
+  1712→https://car.vimascript.ir/
+  1713→
+  1714→ابتدا محیط اجرایی و ابزارهای مورد نیاز را بررسی کن.
+  1715→
+  1716→سپس تمام مراحل تعریف‌شده را به ترتیب منطقی اجرا کن.
+  1717→
+  1718→صرفاً یک برنامه پیشنهادی یا توضیح تئوری ارائه نده؛ در صورت دسترسی به ابزارهای لازم، عملیات استخراج را واقعاً انجام بده و فایل‌های خروجی را تولید کن.
+  1719→
+  1720→هیچ بخشی را بدون شواهد واقعی تکمیل‌شده اعلام نکن.
+  1721→
+  1722→تا پایان مرحله استخراج، وارد طراحی مجدد، توسعه Front-End نهایی یا پیاده‌سازی فروشگاه نشو.
+  1723→
+  1724→هدف این مرحله تولید یک مرجع مهندسی کامل است که در مرحله بعد امکان بازسازی دقیق، اصولی و Pixel-Perfect صفحه اصلی وب‌سایت را فراهم کند.
+  1725→
+  1726→**Final Principle:**
+  1727→
+  1728→**No Guesswork. No Redesign. No Simplification. No Fake Data. Evidence-Based Reverse Engineering Only.**

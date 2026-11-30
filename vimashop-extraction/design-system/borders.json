@@ -1,0 +1,20 @@
+{
+  "observed": [
+    {
+      "value": "0px none rgb(116, 119, 124)",
+      "usage": "ورودی جست‌وجو"
+    },
+    {
+      "value": "0px none rgb(10, 88, 202)",
+      "usage": "لینک عمومی"
+    },
+    {
+      "value": "0px none rgb(22, 27, 61)",
+      "usage": "لینک فوتر"
+    },
+    {
+      "value": "0px none rgb(110, 119, 133)",
+      "usage": "پاراگراف عمومی"
+    }
+  ]
+}

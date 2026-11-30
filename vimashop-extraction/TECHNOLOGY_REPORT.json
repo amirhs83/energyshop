@@ -1,0 +1,86 @@
+{
+  "detected": [
+    {
+      "name": "Laravel (backend)",
+      "source": "کوکی سشن froshgah_ayntrnty_oymashap_session با ساختار رمزنگاری Laravel + XSRF-TOKEN",
+      "confidence": "high"
+    },
+    {
+      "name": "Vue.js 3",
+      "source": "window.Vue / data-v-app + scoped data-v-* attributes",
+      "confidence": "high"
+    },
+    {
+      "name": "Vite (build tool)",
+      "source": "asset hash naming /build/assets/*-[hash].{js,css}",
+      "confidence": "high"
+    },
+    {
+      "name": "Bootstrap 5 RTL",
+      "source": "کلاس‌های utility در DOM: d-md-none, col-lg-4, row, justify-content-between",
+      "confidence": "high"
+    },
+    {
+      "name": "Swiper (slider library)",
+      "source": "17 instance زنده با params کامل + swiper-bundle CSS",
+      "confidence": "high"
+    },
+    {
+      "name": "RemixIcon",
+      "source": "کلاس‌های ri-* + فونت remixicon-*.woff2",
+      "confidence": "high"
+    },
+    {
+      "name": "IRANYekanX (Persian font)",
+      "source": "font-faceهای ۵ وزن در app CSS + فایل‌های دانلودشده",
+      "confidence": "high"
+    },
+    {
+      "name": "AdobeClean (numeric font)",
+      "source": "font-faceهای ۶ وزن AdobeClean در app CSS",
+      "confidence": "medium"
+    },
+    {
+      "name": "jQuery",
+      "source": "window.jQuery حاضر",
+      "confidence": "high"
+    },
+    {
+      "name": "SimpleBar",
+      "source": "data-simplebar DOM + CSS",
+      "confidence": "medium"
+    },
+    {
+      "name": "Toastify",
+      "source": "useToastify CSS + DOM",
+      "confidence": "medium"
+    },
+    {
+      "name": "JalaliDatePicker",
+      "source": "input[data-jdp] + jalalidatepicker CSS",
+      "confidence": "medium"
+    }
+  ],
+  "htmlLang": "fa",
+  "htmlDir": "",
+  "bodyDir": "ltr",
+  "title": "فروشگاه اینترنتی ویماشاپ",
+  "scripts": [
+    "https://car.vimascript.ir/build/assets/app-s80pBTGg.js",
+    "https://car.vimascript.ir/build/assets/Index-Begzbs2t.js"
+  ],
+  "stylesheets": [
+    "https://car.vimascript.ir/build/assets/app-D-EwCfbR.css",
+    "https://car.vimascript.ir/build/assets/MainLayout-CBLEixBb.css",
+    "https://car.vimascript.ir/build/assets/jalalidatepicker-CnkDDczl.css",
+    "https://car.vimascript.ir/build/assets/swiper-bundle-DrFcrWHL.css",
+    "https://car.vimascript.ir/build/assets/app-BMvuqEMP.css",
+    "https://car.vimascript.ir/build/assets/simplebar-CLu9E2VE.css",
+    "https://car.vimascript.ir/build/assets/useToastify-Dbbx3F5k.css",
+    "https://car.vimascript.ir/build/assets/ProductList8-BQMpddH2.css",
+    "https://car.vimascript.ir/build/assets/BrandList3-DmjvSObd.css",
+    "https://car.vimascript.ir/build/assets/FooterType4-DvISOQud.css"
+  ],
+  "wpFound": false,
+  "woocommerceFound": false
+}

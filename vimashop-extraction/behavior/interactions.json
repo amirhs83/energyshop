@@ -1,0 +1,82 @@
+{
+  "note": "رفتارهای تعاملی ثبت‌شده — همه read-only",
+  "items": [
+    {
+      "id": "I01",
+      "trigger": "click همبرگر موبایل (.navigation-container--icon)",
+      "target": "ul.dropdown-menu.shadow-1",
+      "initialState": "مخفی (display:none)",
+      "finalState": "نمایش dropdown 160x257.5 زیر دکمه",
+      "overlay": "ندارد",
+      "scrollLock": "ندارد",
+      "evidence": [
+        "behavior/mobile-navigation-panel.json",
+        "screenshots/interactions/mobile-390x844-navigation-open.png"
+      ]
+    },
+    {
+      "id": "I02",
+      "trigger": "hover کارت محصول ساده",
+      "target": "card.product",
+      "effect": "نمایش سایه روی کارت",
+      "evidence": [
+        "screenshots/components/desktop-product-card-hover.png"
+      ]
+    },
+    {
+      "id": "I03",
+      "trigger": "autoplay Swiper",
+      "target": "همه ۱۷ اسلایدر",
+      "delay": "3000-15000ms بسته به اسلایدر",
+      "evidence": [
+        "behavior/sliders.json"
+      ]
+    },
+    {
+      "id": "I04",
+      "trigger": "click دکمه آرشیو محصولات",
+      "target": "ناوبری به صفحه آرشیو محصولات",
+      "effect": "route change (نه dropdown)",
+      "evidence": [
+        "components/navigation/mega-menu-open.json"
+      ]
+    },
+    {
+      "id": "I05",
+      "trigger": "scroll",
+      "target": "هدر",
+      "effect": "هدر ثابت نمی‌ماند (position: static) و با اسکرول خارج می‌شود؛ دکمه شناور پشتیبانی fixed می‌ماند",
+      "evidence": [
+        "behavior/sticky-elements.json"
+      ]
+    },
+    {
+      "id": "I06",
+      "trigger": "click آیکون ماه (ri-moon-line)",
+      "target": "تغییر تم روشن/تاریک",
+      "state": "body#light فعال",
+      "evidence": [
+        "components/header/desktop-header-analysis.json#headerIcons"
+      ]
+    },
+    {
+      "id": "I07",
+      "trigger": "drag/swipe اسلایدرها",
+      "target": "Swiper instances",
+      "effect": "grabCursor فعال، حلقه loop در برخی",
+      "evidence": [
+        "behavior/sliders.json#libraryParams"
+      ]
+    },
+    {
+      "id": "I08",
+      "trigger": "countdown timers",
+      "target": "بنر نوروزی/پیشنهادات لحظه‌ای/شگفت‌انگیز",
+      "effect": "شمارش معکوس با اعداد لاتین",
+      "dynamic": true,
+      "evidence": [
+        "data/homepage-snapshot.json#prices"
+      ]
+    }
+  ]
+}

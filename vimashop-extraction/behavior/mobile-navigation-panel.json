@@ -1,0 +1,113 @@
+{
+  "panelCount": 10,
+  "panels": [
+    {
+      "cls": "",
+      "tag": "div",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 393,
+        "h": 10014.5
+      },
+      "position": "static",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "top": "auto",
+      "transform": "none",
+      "zIndex": "auto",
+      "overflowY": "visible"
+    },
+    {
+      "cls": "page-wrapper",
+      "tag": "div",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 393,
+        "h": 10014.5
+      },
+      "position": "static",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "top": "auto",
+      "transform": "none",
+      "zIndex": "auto",
+      "overflowY": "visible"
+    },
+    {
+      "cls": "header-two",
+      "tag": "div",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 393,
+        "h": 143.1
+      },
+      "position": "static",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "top": "auto",
+      "transform": "none",
+      "zIndex": "auto",
+      "overflowY": "visible"
+    },
+    {
+      "cls": "page-header-responsive d-md-none pb-2",
+      "tag": "div",
+      "rect": {
+        "x": 0,
+        "y": 28.1,
+        "w": 393,
+        "h": 115
+      },
+      "position": "relative",
+      "bg": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "top": "0px",
+      "transform": "none",
+      "zIndex": "10",
+      "overflowY": "visible"
+    },
+    {
+      "cls": "dropdown-menu shadow-1 show",
+      "tag": "ul",
+      "rect": {
+        "x": 221,
+        "y": 86.5,
+        "w": 160,
+        "h": 257.5
+      },
+      "position": "absolute",
+      "bg": "rgb(255, 255, 255)",
+      "borderRadius": "18px",
+      "boxShadow": "rgba(0, 0, 0, 0) 0px 3px 5px 0px",
+      "top": "0px",
+      "transform": "matrix(1, 0, 0, 1, 0, 42)",
+      "zIndex": "1000",
+      "overflowY": "hidden"
+    }
+  ],
+  "panel": {
+    "cls": "dropdown-menu shadow-1 show",
+    "tag": "ul",
+    "rect": {
+      "x": 221,
+      "y": 86.5,
+      "w": 160,
+      "h": 257.5
+    },
+    "position": "absolute",
+    "bg": "rgb(255, 255, 255)",
+    "borderRadius": "18px",
+    "boxShadow": "rgba(0, 0, 0, 0) 0px 3px 5px 0px",
+    "top": "0px",
+    "transform": "matrix(1, 0, 0, 1, 0, 42)",
+    "zIndex": "1000",
+    "overflowY": "hidden"
+  }
+}

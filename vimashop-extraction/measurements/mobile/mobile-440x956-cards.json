@@ -1,0 +1,61 @@
+{
+  "cards": {
+    ".amazing-product--card": {
+      "count": 3,
+      "w": 416,
+      "h": 412,
+      "borderRadius": "20px",
+      "boxShadow": "rgba(0, 0, 0, 0) 0px 3px 5px 0px",
+      "padding": "0px"
+    },
+    ".smart-product--card": {
+      "count": 1,
+      "w": 416,
+      "h": 533.7,
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px"
+    },
+    ".related-product-container .card": {
+      "count": 15,
+      "w": 176.5,
+      "h": 304,
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px"
+    },
+    ".single-product-slider .card": {
+      "count": 9,
+      "w": 205.5,
+      "h": 331,
+      "borderRadius": "30px",
+      "boxShadow": "none",
+      "padding": "0px"
+    },
+    ".story-product": {
+      "count": 8,
+      "w": 420,
+      "h": 72,
+      "borderRadius": "10px",
+      "boxShadow": "none",
+      "padding": "0px"
+    },
+    ".sm-product-list-type-1": {
+      "count": 1,
+      "w": 440,
+      "h": 301.7,
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px 12px"
+    },
+    ".column-product-container .card": {
+      "count": 24,
+      "w": 415,
+      "h": 132,
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "padding": "0px"
+    }
+  },
+  "gridColumns": {}
+}

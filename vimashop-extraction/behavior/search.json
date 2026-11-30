@@ -1,0 +1,27 @@
+{
+  "note": "رابط جستجو از تحلیل هدر — placeholder و ابعاد واقعی",
+  "desktop": {
+    "placeholder": "جستجوی سراسری ...",
+    "rect": {
+      "w": 605.6,
+      "h": 50
+    },
+    "fontSize": "14px",
+    "borderRadius": "گرد کامل",
+    "evidence": "components/header/desktop-header-analysis.json"
+  },
+  "mobile": {
+    "placeholder": "جستجوی سراسری ...",
+    "rect": {
+      "w": 366,
+      "h": 42
+    },
+    "evidence": "components/header/mobile-header-analysis.json"
+  },
+  "archiveButton": {
+    "text": "آرشیو محصولات",
+    "behavior": "ناوبری به صفحه آرشیو",
+    "evidence": "components/navigation/archive-products-button.json"
+  },
+  "suggestions": "حالت پیشنهاد زنده (autocomplete) در بارگذاری عادی فعال نشد — نیازمند تعامل ورود متن (read-only انجام نشد)"
+}

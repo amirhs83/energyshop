@@ -1,0 +1,246 @@
+{
+  "note": "ایندکس کامپوننت‌های شناسایی‌شده صفحه اصلی — مراجعه به پوشه components/ برای مشخصات کامل",
+  "order": "ترتیب واقعی از بالا به پایین صفحه در 1920x1080",
+  "components": [
+    {
+      "id": "C01",
+      "name": "top-banner-section",
+      "type": "announcement-bar",
+      "desc": "نوار بالای هدر با پیام کمپین + دکمه مشاهده",
+      "file": "components/header/desktop-header-analysis.json",
+      "visible": {
+        "desktop": true,
+        "tablet": true,
+        "mobile": false
+      }
+    },
+    {
+      "id": "C02",
+      "name": "page-header",
+      "type": "header-desktop",
+      "desc": "هدر دسکتاپ: لوگو + جستجو + اکانت/سبد + منو + تماس",
+      "file": "components/header/desktop-header-analysis.json",
+      "visible": {
+        "desktop": true,
+        "tablet": true,
+        "mobile": false
+      }
+    },
+    {
+      "id": "C03",
+      "name": "page-header-responsive",
+      "type": "header-mobile",
+      "desc": "هدر موبایل: همبرگر + لوگو + اکانت/سبد + جستجو",
+      "file": "components/header/mobile-header-analysis.json",
+      "visible": {
+        "desktop": false,
+        "tablet": false,
+        "mobile": true
+      }
+    },
+    {
+      "id": "C04",
+      "name": "swiper-stories-slider",
+      "type": "stories",
+      "desc": "استوری‌های دایره‌ای بالای صفحه (14 اسلاید، 12 در نما)",
+      "file": "behavior/sliders.json",
+      "visible": {
+        "desktop": true,
+        "tablet": true,
+        "mobile": true
+      }
+    },
+    {
+      "id": "C05",
+      "name": "swiper-main-slider",
+      "type": "hero-slider",
+      "desc": "اسلایدر اصلی بنر (3 اسلاید، autoplay 7000ms)",
+      "file": "behavior/sliders.json",
+      "visible": {
+        "desktop": true,
+        "tablet": true,
+        "mobile": true
+      }
+    },
+    {
+      "id": "C06",
+      "name": "swiper-related-product-slider (پیشنهادات لحظه ای)",
+      "type": "product-carousel",
+      "desc": "کاروسل پیشنهاد لحظه ای با تایمر (8 اسلاید، 6 در نما، autoplay 8000)",
+      "file": "behavior/sliders.json",
+      "visible": {
+        "desktop": true,
+        "tablet": true,
+        "mobile": true
+      }
+    },
+    {
+      "id": "C07",
+      "name": "banner-middle-2th",
+      "type": "promo-banner",
+      "desc": "دو بنر میانی کنار هم (Dena+ / Tara+)",
+      "file": "components/banners/banners-analysis.json",
+      "visible": {
+        "desktop": true,
+        "tablet": true,
+        "mobile": true
+      }
+    },
+    {
+      "id": "C08",
+      "name": "swiper-categories-slider",
+      "type": "categories",
+      "desc": "اسلایدر دسته‌بندی‌ها (10 اسلاید، autoplay 10000)",
+      "file": "components/categories/categories-analysis.json",
+      "visible": {
+        "desktop": true,
+        "tablet": true,
+        "mobile": true
+      }
+    },
+    {
+      "id": "C09",
+      "name": "amazing-product-container",
+      "type": "special-offers",
+      "desc": "پیشنهاد شگفت‌انگیز با کارت amazing-product--card و تایمر",
+      "file": "components/product-cards/desktop-card-analysis.json",
+      "visible": {
+        "desktop": true,
+        "tablet": true,
+        "mobile": true
+      }
+    },
+    {
+      "id": "C10",
+      "name": "sm-product-list-type-1",
+      "type": "product-list",
+      "desc": "لیست محصولات ستونی type-1",
+      "file": "components/product-cards/desktop-card-analysis.json",
+      "visible": {
+        "desktop": true,
+        "tablet": true,
+        "mobile": true
+      }
+    },
+    {
+      "id": "C11",
+      "name": "related-product-container",
+      "type": "product-grid",
+      "desc": "گرید محصولات ساده (کارت card.product)",
+      "file": "components/product-cards/desktop-card-analysis.json",
+      "visible": {
+        "desktop": true,
+        "tablet": true,
+        "mobile": true
+      }
+    },
+    {
+      "id": "C12",
+      "name": "banner-middle-1th",
+      "type": "promo-banner",
+      "desc": "بنر میانی تک",
+      "file": "components/banners/banners-analysis.json",
+      "visible": {
+        "desktop": true,
+        "tablet": true,
+        "mobile": true
+      }
+    },
+    {
+      "id": "C13",
+      "name": "smart-product-container",
+      "type": "product-slider",
+      "desc": "اسلایدر محصولات هوشمند (smart-product--card)",
+      "file": "components/product-cards/desktop-card-analysis.json",
+      "visible": {
+        "desktop": true,
+        "tablet": true,
+        "mobile": true
+      }
+    },
+    {
+      "id": "C14",
+      "name": "single-product-slider",
+      "type": "product-slider",
+      "desc": "اسلایدر محصول تک‌ستونه (9 کارت)",
+      "file": "components/product-cards/desktop-card-analysis.json",
+      "visible": {
+        "desktop": true,
+        "tablet": true,
+        "mobile": true
+      }
+    },
+    {
+      "id": "C15",
+      "name": "column-product-container",
+      "type": "product-columns",
+      "desc": "ستون‌های محصول (24 کارت، کارت افقی)",
+      "file": "components/product-cards/desktop-card-analysis.json",
+      "visible": {
+        "desktop": true,
+        "tablet": true,
+        "mobile": true
+      }
+    },
+    {
+      "id": "C16",
+      "name": "blog-article-image-box-container",
+      "type": "blog",
+      "desc": "مقالات تصادفی با اسلایدر (12 اسلاید، 4 در نما)",
+      "file": "behavior/sliders.json",
+      "visible": {
+        "desktop": true,
+        "tablet": true,
+        "mobile": true
+      }
+    },
+    {
+      "id": "C17",
+      "name": "swiper-brands-slider",
+      "type": "brands",
+      "desc": "اسلایدر برندها (12 اسلاید، 7 در نما، autoplay 10000)",
+      "file": "behavior/sliders.json",
+      "visible": {
+        "desktop": true,
+        "tablet": true,
+        "mobile": true
+      }
+    },
+    {
+      "id": "C18",
+      "name": "ft-footer",
+      "type": "footer",
+      "desc": "فوتر 4 ستونه + خبرنامه + مجوزها (h:529.8px)",
+      "file": "components/footer/footer-analysis.json",
+      "visible": {
+        "desktop": true,
+        "tablet": true,
+        "mobile": true
+      }
+    },
+    {
+      "id": "C19",
+      "name": "bottom-navigation-bar",
+      "type": "mobile-bottom-nav",
+      "desc": "ناوبری پایین موبایل (خانه/دسته‌بندی/سبد/مجله/اکانت)",
+      "file": "components/header/mobile-bottom-navigation.json",
+      "visible": {
+        "desktop": false,
+        "tablet": false,
+        "mobile": true
+      }
+    },
+    {
+      "id": "C20",
+      "name": "support-floating-button",
+      "type": "floating-widget",
+      "desc": "دکمه شناور پشتیبانی آنلاین (55x55، ثابت)",
+      "file": "components/floating-elements/",
+      "visible": {
+        "desktop": true,
+        "tablet": true,
+        "mobile": true
+      }
+    }
+  ]
+}

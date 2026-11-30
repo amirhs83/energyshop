@@ -1,0 +1,679 @@
+[
+  {
+    "tag": "body",
+    "id": "light",
+    "classes": [],
+    "selector": "body#light",
+    "visible": true,
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 6725
+    },
+    "position": "static",
+    "zIndex": "auto",
+    "childCount": 2,
+    "textPreview": "محصولات پربازدید هفتهکمپرسور هوا فندکی کنزاکس مدل 54173,250,000 دریل کنزاکس مدل KED-1506,300,000 چراغ خطر عقب چپ گروه پژ"
+  },
+  {
+    "tag": "div",
+    "id": "app",
+    "classes": [],
+    "selector": "div#app",
+    "visible": true,
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 6725
+    },
+    "position": "static",
+    "zIndex": "auto",
+    "childCount": 1,
+    "textPreview": "محصولات پربازدید هفتهکمپرسور هوا فندکی کنزاکس مدل 54173,250,000 دریل کنزاکس مدل KED-1506,300,000 چراغ خطر عقب چپ گروه پژ"
+  },
+  {
+    "tag": "div",
+    "id": "component-MiDLunSLmY",
+    "classes": [
+      "container"
+    ],
+    "selector": "div#component-MiDLunSLmY.container",
+    "visible": true,
+    "rect": {
+      "x": 235,
+      "y": 212,
+      "w": 1450,
+      "h": 126
+    },
+    "position": "static",
+    "zIndex": "auto",
+    "childCount": 1,
+    "textPreview": "چراغ دنا عقب حالت اسپورتپژو 207 اسپورتاستارت خودرو هالوازم یدکی ماشین های خارجیرولز رویس مظهر زیباییانبار ایساکو به زودی"
+  },
+  {
+    "tag": "div",
+    "id": "swiper-wrapper-9480a3ce02311070d",
+    "classes": [
+      "swiper-wrapper"
+    ],
+    "selector": "div#swiper-wrapper-9480a3ce02311070d.swiper-wrapper",
+    "visible": true,
+    "rect": {
+      "x": 247,
+      "y": 220,
+      "w": 1426,
+      "h": 110
+    },
+    "position": "relative",
+    "zIndex": "1",
+    "childCount": 14,
+    "textPreview": "چراغ دنا عقب حالت اسپورتپژو 207 اسپورتاستارت خودرو هالوازم یدکی ماشین های خارجیرولز رویس مظهر زیباییانبار ایساکو به زودی"
+  },
+  {
+    "tag": "div",
+    "id": "swiper-wrapper-22fa84d49ba1f6ec",
+    "classes": [
+      "swiper-wrapper"
+    ],
+    "selector": "div#swiper-wrapper-22fa84d49ba1f6ec.swiper-wrapper",
+    "visible": false,
+    "rect": {
+      "x": 750,
+      "y": 540,
+      "w": 420,
+      "h": 740
+    },
+    "position": "relative",
+    "zIndex": "1",
+    "childCount": 14,
+    "textPreview": "چراغ دنا عقب حالت اسپورت2 سال پیش18چراغ خطر عقب دنا چراغ خطر عقب چپ گروه پژوهش صنعت مدرن کد L1 مناسب برای دنا85700,000 پ"
+  },
+  {
+    "tag": "div",
+    "id": "component-335511",
+    "classes": [
+      "container"
+    ],
+    "selector": "div#component-335511.container",
+    "visible": true,
+    "rect": {
+      "x": 235,
+      "y": 353,
+      "w": 1450,
+      "h": 302
+    },
+    "position": "static",
+    "zIndex": "auto",
+    "childCount": 1,
+    "textPreview": "پیشنهادات لحظه ایبیشترلذت بررسی و خرید آنلاین محصولاتچراغ جلو راست گروه پژوهش صنعت مدرن کد 44 مناسب برای پژو پارس600,000"
+  },
+  {
+    "tag": "div",
+    "id": "swiper-wrapper-d2fa4f5af8108aad9",
+    "classes": [
+      "swiper-wrapper"
+    ],
+    "selector": "div#swiper-wrapper-d2fa4f5af8108aad9.swiper-wrapper",
+    "visible": true,
+    "rect": {
+      "x": 730,
+      "y": 353,
+      "w": 943,
+      "h": 300
+    },
+    "position": "relative",
+    "zIndex": "1",
+    "childCount": 3,
+    "textPreview": ""
+  },
+  {
+    "tag": "div",
+    "id": "component-120952",
+    "classes": [
+      "container",
+      "banner-middle-2th"
+    ],
+    "selector": "div#component-120952.container.banner-middle-2th",
+    "visible": true,
+    "rect": {
+      "x": 235,
+      "y": 680,
+      "w": 1450,
+      "h": 233
+    },
+    "position": "static",
+    "zIndex": "auto",
+    "childCount": 1,
+    "textPreview": ""
+  },
+  {
+    "tag": "div",
+    "id": "component-938815",
+    "classes": [
+      "container",
+      "amazing-product-container"
+    ],
+    "selector": "div#component-938815.container.amazing-product-container",
+    "visible": true,
+    "rect": {
+      "x": 235,
+      "y": 933,
+      "w": 1450,
+      "h": 358
+    },
+    "position": "static",
+    "zIndex": "auto",
+    "childCount": 1,
+    "textPreview": "محصولات تخفیف دارمشاهده محصولات|4 روغن موتور با کیفیت موتوسل مدل 10W40 SM حجم 4 لیتر800,000750,000 650 58 02 8144 پمپ هی"
+  },
+  {
+    "tag": "div",
+    "id": "swiper-wrapper-5101c2cc106758d10e0",
+    "classes": [
+      "swiper-wrapper"
+    ],
+    "selector": "div#swiper-wrapper-5101c2cc106758d10e0.swiper-wrapper",
+    "visible": true,
+    "rect": {
+      "x": 263,
+      "y": 949,
+      "w": 1158,
+      "h": 326
+    },
+    "position": "relative",
+    "zIndex": "1",
+    "childCount": 10,
+    "textPreview": "4 روغن موتور با کیفیت موتوسل مدل 10W40 SM حجم 4 لیتر800,000750,000 650 58 02 8144 پمپ هیدرولیک فرمان دیناپارت کد 103011 "
+  },
+  {
+    "tag": "div",
+    "id": "component-710525",
+    "classes": [
+      "container"
+    ],
+    "selector": "div#component-710525.container",
+    "visible": true,
+    "rect": {
+      "x": 235,
+      "y": 1316,
+      "w": 1450,
+      "h": 201
+    },
+    "position": "static",
+    "zIndex": "auto",
+    "childCount": 1,
+    "textPreview": "دسته‌بندی های اصلیلوازم مصرفی خودرولوازم یدکی خودرولوازم صوتی و تصویریلوازم جانبی خودرولوازم تزئینی خودروچراغ خودرولاستی"
+  },
+  {
+    "tag": "div",
+    "id": "swiper-categories-slider-header",
+    "classes": [
+      "d-flex",
+      "align-items-center",
+      "justify-content-between",
+      "swiper-categories-slider--header",
+      "mb-2",
+      "centered"
+    ],
+    "selector": "div#swiper-categories-slider-header.d-flex.align-items-center.justify-content-between",
+    "visible": true,
+    "rect": {
+      "x": 247,
+      "y": 1316,
+      "w": 1426,
+      "h": 23
+    },
+    "position": "static",
+    "zIndex": "auto",
+    "childCount": 2,
+    "textPreview": "دسته‌بندی های اصلی"
+  },
+  {
+    "tag": "div",
+    "id": "swiper-wrapper-bc94dd5d67aab6c6",
+    "classes": [
+      "swiper-wrapper",
+      "centered"
+    ],
+    "selector": "div#swiper-wrapper-bc94dd5d67aab6c6.swiper-wrapper.centered",
+    "visible": true,
+    "rect": {
+      "x": 247,
+      "y": 1358,
+      "w": 1426,
+      "h": 159
+    },
+    "position": "relative",
+    "zIndex": "1",
+    "childCount": 10,
+    "textPreview": "لوازم مصرفی خودرولوازم یدکی خودرولوازم صوتی و تصویریلوازم جانبی خودرولوازم تزئینی خودروچراغ خودرولاستیک و رینکلوازم موتو"
+  },
+  {
+    "tag": "div",
+    "id": "component-580757",
+    "classes": [
+      "container"
+    ],
+    "selector": "div#component-580757.container",
+    "visible": true,
+    "rect": {
+      "x": 235,
+      "y": 1542,
+      "w": 1450,
+      "h": 387
+    },
+    "position": "static",
+    "zIndex": "auto",
+    "childCount": 1,
+    "textPreview": "روغن موتوربیشتر روغن موتور پتروناس مدل 800 SyntiumEU کد 885869 حجم 4 لیتر5 950,000 روغن موتور با کیفیت موتوسل مدل 10W40 "
+  },
+  {
+    "tag": "div",
+    "id": "swiper-wrapper-23b16dd55648cb54",
+    "classes": [
+      "swiper-wrapper"
+    ],
+    "selector": "div#swiper-wrapper-23b16dd55648cb54.swiper-wrapper",
+    "visible": true,
+    "rect": {
+      "x": 277,
+      "y": 1608,
+      "w": 1366,
+      "h": 292
+    },
+    "position": "relative",
+    "zIndex": "1",
+    "childCount": 8,
+    "textPreview": "روغن موتور پتروناس مدل 800 SyntiumEU کد 885869 حجم 4 لیتر5 950,000 روغن موتور با کیفیت موتوسل مدل 10W40 SM حجم 4 لیتر4 8"
+  },
+  {
+    "tag": "div",
+    "id": "component-982514",
+    "classes": [
+      "container",
+      "banner-middle-1th"
+    ],
+    "selector": "div#component-982514.container.banner-middle-1th",
+    "visible": true,
+    "rect": {
+      "x": 235,
+      "y": 1953,
+      "w": 1450,
+      "h": 99
+    },
+    "position": "static",
+    "zIndex": "auto",
+    "childCount": 1,
+    "textPreview": ""
+  },
+  {
+    "tag": "div",
+    "id": "component-588972",
+    "classes": [
+      "container",
+      "smart-product-container"
+    ],
+    "selector": "div#component-588972.container.smart-product-container",
+    "visible": true,
+    "rect": {
+      "x": 235,
+      "y": 2077,
+      "w": 1450,
+      "h": 550
+    },
+    "position": "static",
+    "zIndex": "auto",
+    "childCount": 1,
+    "textPreview": "روغن موتورمحصولات پیشنهادی از دستهبیشترروغن موتور با کیفیت موتوسل مدل 10W40 SM حجم 4 لیتر4 750,000 6روغن موتور لیکمولی م"
+  },
+  {
+    "tag": "div",
+    "id": "swiper-wrapper-36fcd3ad6738f858",
+    "classes": [
+      "swiper-wrapper"
+    ],
+    "selector": "div#swiper-wrapper-36fcd3ad6738f858.swiper-wrapper",
+    "visible": true,
+    "rect": {
+      "x": 247,
+      "y": 2077,
+      "w": 1426,
+      "h": 550
+    },
+    "position": "relative",
+    "zIndex": "1",
+    "childCount": 4,
+    "textPreview": "روغن موتورمحصولات پیشنهادی از دستهبیشترروغن موتور با کیفیت موتوسل مدل 10W40 SM حجم 4 لیتر4 750,000 6روغن موتور لیکمولی م"
+  },
+  {
+    "tag": "div",
+    "id": "component-487291",
+    "classes": [
+      "container"
+    ],
+    "selector": "div#component-487291.container",
+    "visible": true,
+    "rect": {
+      "x": 235,
+      "y": 2647,
+      "w": 1450,
+      "h": 287
+    },
+    "position": "static",
+    "zIndex": "auto",
+    "childCount": 1,
+    "textPreview": "پیشنهادات لحظه ای85 چراغ خطر عقب چپ گروه پژوهش صنعت مدرن کد L1 مناسب برای دنا700,000 تومان760,0004 هدلایت لامپ خودرو اسم"
+  },
+  {
+    "tag": "div",
+    "id": "swiper-wrapper-2f7dbe8b52fdfc45",
+    "classes": [
+      "swiper-wrapper"
+    ],
+    "selector": "div#swiper-wrapper-2f7dbe8b52fdfc45.swiper-wrapper",
+    "visible": true,
+    "rect": {
+      "x": 247,
+      "y": 2703,
+      "w": 1426,
+      "h": 231
+    },
+    "position": "relative",
+    "zIndex": "1",
+    "childCount": 12,
+    "textPreview": "85 چراغ خطر عقب چپ گروه پژوهش صنعت مدرن کد L1 مناسب برای دنا700,000 تومان760,0004 هدلایت لامپ خودرو اسمارت مدل M10 PRO پ"
+  },
+  {
+    "tag": "div",
+    "id": "component-402538",
+    "classes": [
+      "container",
+      "column-product-container"
+    ],
+    "selector": "div#component-402538.container.column-product-container",
+    "visible": true,
+    "rect": {
+      "x": 235,
+      "y": 2969,
+      "w": 1450,
+      "h": 464
+    },
+    "position": "static",
+    "zIndex": "auto",
+    "childCount": 2,
+    "textPreview": "محبوب ترین محصولاتproduct listبیشتر روغن موتور پتروناس مدل 800 SyntiumEU کد 885869 حجم 4 لیتر5 |950,000 چراغ جلو راست گر"
+  },
+  {
+    "tag": "div",
+    "id": "component-439282",
+    "classes": [
+      "container",
+      "amazing-product-container"
+    ],
+    "selector": "div#component-439282.container.amazing-product-container",
+    "visible": true,
+    "rect": {
+      "x": 235,
+      "y": 3458,
+      "w": 1450,
+      "h": 358
+    },
+    "position": "static",
+    "zIndex": "auto",
+    "childCount": 1,
+    "textPreview": "محصولات ویژهمشاهده محصولات|4.5 آچار بکس شارژی کنزاکس مدل 8800 مدل همه کاره3,500,0003,350,000 450 58 02 8144 هدلایت لامپ "
+  },
+  {
+    "tag": "div",
+    "id": "swiper-wrapper-8c8aa6eba687c57e",
+    "classes": [
+      "swiper-wrapper"
+    ],
+    "selector": "div#swiper-wrapper-8c8aa6eba687c57e.swiper-wrapper",
+    "visible": true,
+    "rect": {
+      "x": 263,
+      "y": 3474,
+      "w": 1158,
+      "h": 326
+    },
+    "position": "relative",
+    "zIndex": "1",
+    "childCount": 8,
+    "textPreview": "4.5 آچار بکس شارژی کنزاکس مدل 8800 مدل همه کاره3,500,0003,350,000 450 58 02 8144 هدلایت لامپ خودرو روشا مدل TP1 پایه H3 "
+  },
+  {
+    "tag": "div",
+    "id": "component-672837",
+    "classes": [
+      "container"
+    ],
+    "selector": "div#component-672837.container",
+    "visible": true,
+    "rect": {
+      "x": 235,
+      "y": 3841,
+      "w": 1450,
+      "h": 451
+    },
+    "position": "static",
+    "zIndex": "auto",
+    "childCount": 1,
+    "textPreview": "لوازم مکانیکیبیشتر|کمپرسور هوا کنزاکس مدل KAC-13 مدل چندکاره اتوماتیک5 52,690,0002,550,000 موتور برق کنزاکس مدل KPG-1300"
+  },
+  {
+    "tag": "div",
+    "id": "swiper-wrapper-410939476ab42a95e",
+    "classes": [
+      "swiper-wrapper"
+    ],
+    "selector": "div#swiper-wrapper-410939476ab42a95e.swiper-wrapper",
+    "visible": true,
+    "rect": {
+      "x": 247,
+      "y": 3887,
+      "w": 1426,
+      "h": 405
+    },
+    "position": "relative",
+    "zIndex": "1",
+    "childCount": 9,
+    "textPreview": "کمپرسور هوا کنزاکس مدل KAC-13 مدل چندکاره اتوماتیک5 52,690,0002,550,000 موتور برق کنزاکس مدل KPG-130005 استعلام موجودیمح"
+  },
+  {
+    "tag": "div",
+    "id": "component-673187",
+    "classes": [
+      "container",
+      "column-product-container"
+    ],
+    "selector": "div#component-673187.container.column-product-container",
+    "visible": true,
+    "rect": {
+      "x": 235,
+      "y": 4317,
+      "w": 1450,
+      "h": 464
+    },
+    "position": "static",
+    "zIndex": "auto",
+    "childCount": 2,
+    "textPreview": "پربازدید ترین محصولاتproduct listبیشتر کمپرسور هوا فندکی کنزاکس مدل 54174.6 |3,250,000 آچار بکس شارژی کنزاکس مدل 8800 مد"
+  },
+  {
+    "tag": "div",
+    "id": "component-515656",
+    "classes": [
+      "container",
+      "amazing-product-container"
+    ],
+    "selector": "div#component-515656.container.amazing-product-container",
+    "visible": true,
+    "rect": {
+      "x": 235,
+      "y": 4806,
+      "w": 1450,
+      "h": 358
+    },
+    "position": "static",
+    "zIndex": "auto",
+    "childCount": 1,
+    "textPreview": "پرفروش ترین محصولاتمشاهده محصولات|5 چراغ خطر عقب چپ گروه پژوهش صنعت مدرن کد L1 مناسب برای دنا760,000700,000 850 58 02 81"
+  },
+  {
+    "tag": "div",
+    "id": "swiper-wrapper-8af367bb8a05295e",
+    "classes": [
+      "swiper-wrapper"
+    ],
+    "selector": "div#swiper-wrapper-8af367bb8a05295e.swiper-wrapper",
+    "visible": true,
+    "rect": {
+      "x": 263,
+      "y": 4822,
+      "w": 1158,
+      "h": 326
+    },
+    "position": "relative",
+    "zIndex": "1",
+    "childCount": 10,
+    "textPreview": "5 چراغ خطر عقب چپ گروه پژوهش صنعت مدرن کد L1 مناسب برای دنا760,000700,000 850 58 02 8144 لامپ خودرو سام مدل 144 بسته دو "
+  },
+  {
+    "tag": "div",
+    "id": "component-118662",
+    "classes": [
+      "container"
+    ],
+    "selector": "div#component-118662.container",
+    "visible": true,
+    "rect": {
+      "x": 235,
+      "y": 5189,
+      "w": 1450,
+      "h": 387
+    },
+    "position": "static",
+    "zIndex": "auto",
+    "childCount": 1,
+    "textPreview": "هدلایتبیشتر هدلایت لامپ خودرو D9 مدل H4 بسته 2 عددی3 1,800,0001,750,000 3لامپ هدلایت خودرو مدل S2 پایه H1 بسته دو عددی5 "
+  },
+  {
+    "tag": "div",
+    "id": "swiper-wrapper-e9c68d854ea253dd",
+    "classes": [
+      "swiper-wrapper"
+    ],
+    "selector": "div#swiper-wrapper-e9c68d854ea253dd.swiper-wrapper",
+    "visible": true,
+    "rect": {
+      "x": 277,
+      "y": 5255,
+      "w": 1366,
+      "h": 292
+    },
+    "position": "relative",
+    "zIndex": "1",
+    "childCount": 7,
+    "textPreview": "هدلایت لامپ خودرو D9 مدل H4 بسته 2 عددی3 1,800,0001,750,000 3لامپ هدلایت خودرو مدل S2 پایه H1 بسته دو عددی5 1,690,0001,6"
+  },
+  {
+    "tag": "div",
+    "id": "swiper-wrapper-1886216d92d67d107",
+    "classes": [
+      "swiper-wrapper"
+    ],
+    "selector": "div#swiper-wrapper-1886216d92d67d107.swiper-wrapper",
+    "visible": true,
+    "rect": {
+      "x": 247,
+      "y": 5639,
+      "w": 1426,
+      "h": 245
+    },
+    "position": "relative",
+    "zIndex": "1",
+    "childCount": 12,
+    "textPreview": "همه چیز درباره تاب داشتن سرسیلندر، از علائم تا خطراتتوحید زمانی25 دی 1403تعمیراتهمه چیز درباره کاتاف زدن ماشینمهرآفرین25"
+  },
+  {
+    "tag": "div",
+    "id": "component-202563",
+    "classes": [
+      "container"
+    ],
+    "selector": "div#component-202563.container",
+    "visible": true,
+    "rect": {
+      "x": 235,
+      "y": 5904,
+      "w": 1450,
+      "h": 222
+    },
+    "position": "static",
+    "zIndex": "auto",
+    "childCount": 1,
+    "textPreview": "برند هاOur Brandsساپکوایساکوامیرنیاپارس لنتایده پارتاسپیدیمادپارتوی پارتبتاسرامدکنزاکسوالئوسایپا"
+  },
+  {
+    "tag": "div",
+    "id": "swiper-wrapper-d6b3b25782b1067bb",
+    "classes": [
+      "swiper-wrapper"
+    ],
+    "selector": "div#swiper-wrapper-d6b3b25782b1067bb.swiper-wrapper",
+    "visible": true,
+    "rect": {
+      "x": 307,
+      "y": 5995,
+      "w": 1306,
+      "h": 116
+    },
+    "position": "relative",
+    "zIndex": "1",
+    "childCount": 12,
+    "textPreview": "ساپکوایساکوامیرنیاپارس لنتایده پارتاسپیدیمادپارتوی پارتبتاسرامدکنزاکسوالئوسایپا"
+  },
+  {
+    "tag": "footer",
+    "id": null,
+    "classes": [
+      "ft-footer"
+    ],
+    "selector": "footer.ft-footer",
+    "visible": true,
+    "rect": {
+      "x": 247,
+      "y": 6181,
+      "w": 1426,
+      "h": 530
+    },
+    "position": "static",
+    "zIndex": "auto",
+    "childCount": 1,
+    "textPreview": "0211234567روز های شنبه تا چهارشنبه از ساعت 8 الی 17 و روز پنجشنبه ساعت 8 الی 12فروشگاه اینترنتی ویماشاپلورم ایپسوم متن س"
+  },
+  {
+    "tag": "section",
+    "id": null,
+    "classes": [
+      "bottom-navigation-bar",
+      "d-block",
+      "d-md-none"
+    ],
+    "selector": "section.bottom-navigation-bar.d-block.d-md-none",
+    "visible": false,
+    "rect": {
+      "x": 0,
+      "y": 370,
+      "w": 0,
+      "h": 0
+    },
+    "position": "fixed",
+    "zIndex": "1000",
+    "childCount": 1,
+    "textPreview": "مجلهدسته‌بندیخانهسبد خرید ناحیه کاربری"
+  }
+]

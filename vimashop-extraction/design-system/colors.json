@@ -1,0 +1,414 @@
+{
+  "note": "رنگ‌ها از Computed Style عناصر کلیدی و شمارش استفاده در فایل‌های CSS واقعی استخراج شده‌اند.",
+  "cssVariableExamples": [
+    {
+      "name": "--swiper-theme-color",
+      "value": "#007aff",
+      "files": [
+        "source/stylesheets/swiper-bundle-DrFcrWHL.css"
+      ]
+    },
+    {
+      "name": "--swiper-preloader-color",
+      "value": "#fff",
+      "files": [
+        "source/stylesheets/swiper-bundle-DrFcrWHL.css"
+      ]
+    },
+    {
+      "name": "--swiper-navigation-size",
+      "value": "44px",
+      "files": [
+        "source/stylesheets/swiper-bundle-DrFcrWHL.css"
+      ]
+    },
+    {
+      "name": "--main-background",
+      "value": "rgb(246, 247, 249)",
+      "files": [
+        "source/stylesheets/app-BMvuqEMP.css"
+      ]
+    },
+    {
+      "name": "--main-background-rgb",
+      "value": "246, 247, 249",
+      "files": [
+        "source/stylesheets/app-BMvuqEMP.css"
+      ]
+    },
+    {
+      "name": "--primary",
+      "value": "rgb(0, 96, 255)",
+      "files": [
+        "source/stylesheets/app-BMvuqEMP.css"
+      ]
+    },
+    {
+      "name": "--primary-rgb",
+      "value": "0, 96, 255",
+      "files": [
+        "source/stylesheets/app-BMvuqEMP.css"
+      ]
+    },
+    {
+      "name": "--secondary",
+      "value": "rgb(248, 162, 3)",
+      "files": [
+        "source/stylesheets/app-BMvuqEMP.css"
+      ]
+    },
+    {
+      "name": "--secondary-rgb",
+      "value": "248, 162, 3",
+      "files": [
+        "source/stylesheets/app-BMvuqEMP.css"
+      ]
+    },
+    {
+      "name": "--shadow-1",
+      "value": ".03",
+      "files": [
+        "source/stylesheets/app-BMvuqEMP.css"
+      ]
+    },
+    {
+      "name": "--translate-x",
+      "value": "0",
+      "files": [
+        "source/stylesheets/app-BMvuqEMP.css"
+      ]
+    },
+    {
+      "name": "--translate-y",
+      "value": "0",
+      "files": [
+        "source/stylesheets/app-BMvuqEMP.css"
+      ]
+    },
+    {
+      "name": "--rotate",
+      "value": "0",
+      "files": [
+        "source/stylesheets/app-BMvuqEMP.css"
+      ]
+    },
+    {
+      "name": "--skew-x",
+      "value": "0",
+      "files": [
+        "source/stylesheets/app-BMvuqEMP.css"
+      ]
+    },
+    {
+      "name": "--skew-y",
+      "value": "0",
+      "files": [
+        "source/stylesheets/app-BMvuqEMP.css"
+      ]
+    },
+    {
+      "name": "--scale-x",
+      "value": "1",
+      "files": [
+        "source/stylesheets/app-BMvuqEMP.css"
+      ]
+    },
+    {
+      "name": "--scale-y",
+      "value": "1",
+      "files": [
+        "source/stylesheets/app-BMvuqEMP.css"
+      ]
+    },
+    {
+      "name": "--f-thumb-width",
+      "value": "100px",
+      "files": [
+        "source/stylesheets/app-BMvuqEMP.css"
+      ]
+    },
+    {
+      "name": "--f-thumb-height",
+      "value": "100px",
+      "files": [
+        "source/stylesheets/app-BMvuqEMP.css"
+      ]
+    },
+    {
+      "name": "--bs-tooltip-opacity",
+      "value": "1",
+      "files": [
+        "source/stylesheets/app-BMvuqEMP.css",
+        "app-D-EwCfbR.css"
+      ]
+    },
+    {
+      "name": "--bs-form-switch-bg",
+      "value": "url(\"data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-4 -4 8 8%27%3e%3ccircle r=%273%27 fill=%27%23fff%27/%3e%3c/svg%3e\") !important",
+      "files": [
+        "source/stylesheets/app-BMvuqEMP.css",
+        "app-D-EwCfbR.css"
+      ]
+    },
+    {
+      "name": "--tag-bg-inset",
+      "value": "-1.5px !important",
+      "files": [
+        "source/stylesheets/app-BMvuqEMP.css"
+      ]
+    },
+    {
+      "name": "--level-one",
+      "value": "after{bottom:0",
+      "files": [
+        "source/stylesheets/app-BMvuqEMP.css"
+      ]
+    },
+    {
+      "name": "--bs-form-select-bg-img",
+      "value": "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23dee2e6' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e\")",
+      "files": [
+        "source/stylesheets/app-BMvuqEMP.css",
+        "app-D-EwCfbR.css"
+      ]
+    },
+    {
+      "name": "--user-account",
+      "value": "hover .user-helper--user-account-dropdown,.user-helpers .user-helper.user-helper--user-account:hover .hoverable-icon{opacity:1",
+      "files": [
+        "source/stylesheets/app-BMvuqEMP.css"
+      ]
+    },
+    {
+      "name": "--shoping-cart",
+      "value": "hover{border-bottom-right-radius:6px!important",
+      "files": [
+        "source/stylesheets/app-BMvuqEMP.css"
+      ]
+    },
+    {
+      "name": "--shoping-cart-link",
+      "value": "hover{opacity:1",
+      "files": [
+        "source/stylesheets/app-BMvuqEMP.css"
+      ]
+    },
+    {
+      "name": "--more",
+      "value": "hover{box-shadow:none!important",
+      "files": [
+        "source/stylesheets/app-BMvuqEMP.css"
+      ]
+    },
+    {
+      "name": "--meta-username",
+      "value": "hover{color:#3ecaf6",
+      "files": [
+        "source/stylesheets/app-BMvuqEMP.css"
+      ]
+    },
+    {
+      "name": "--popular-search",
+      "value": "after{position:absolute",
+      "files": [
+        "source/stylesheets/app-BMvuqEMP.css"
+      ]
+    }
+  ],
+  "keyComputedColors": [
+    {
+      "value": "rgb(242, 245, 252)",
+      "usage": "بدنه صفحه → backgroundColor"
+    },
+    {
+      "value": "rgb(33, 37, 41)",
+      "usage": "بدنه صفحه → color"
+    },
+    {
+      "value": "rgb(235, 238, 243)",
+      "usage": "ورودی جست‌وجو → backgroundColor"
+    },
+    {
+      "value": "rgb(116, 119, 124)",
+      "usage": "ورودی جست‌وجو → color"
+    },
+    {
+      "value": "rgb(10, 88, 202)",
+      "usage": "لینک عمومی → color"
+    },
+    {
+      "value": "rgb(255, 255, 255)",
+      "usage": "دکمه عمومی → backgroundColor"
+    },
+    {
+      "value": "rgb(22, 27, 61)",
+      "usage": "لینک فوتر → color"
+    },
+    {
+      "value": "rgb(110, 119, 133)",
+      "usage": "پاراگراف عمومی → color"
+    }
+  ],
+  "cssFileOccurrencesTop": [
+    {
+      "originalValue": "#fff",
+      "occurrences": 911
+    },
+    {
+      "originalValue": "#1c1c25",
+      "occurrences": 240
+    },
+    {
+      "originalValue": "#334155",
+      "occurrences": 238
+    },
+    {
+      "originalValue": "#414150",
+      "occurrences": 197
+    },
+    {
+      "originalValue": "#e2e8f0",
+      "occurrences": 157
+    },
+    {
+      "originalValue": "#353542",
+      "occurrences": 135
+    },
+    {
+      "originalValue": "#f1f5f9",
+      "occurrences": 126
+    },
+    {
+      "originalValue": "rgba(var(--primary-rgb)",
+      "occurrences": 92
+    },
+    {
+      "originalValue": "#000",
+      "occurrences": 80
+    },
+    {
+      "originalValue": "#bbb",
+      "occurrences": 75
+    },
+    {
+      "originalValue": "#64748b",
+      "occurrences": 73
+    },
+    {
+      "originalValue": "#3ecaf6",
+      "occurrences": 69
+    },
+    {
+      "originalValue": "#94a3b8",
+      "occurrences": 69
+    },
+    {
+      "originalValue": "#0000001a",
+      "occurrences": 66
+    },
+    {
+      "originalValue": "#047857",
+      "occurrences": 61
+    },
+    {
+      "originalValue": "#4a4a5c",
+      "occurrences": 59
+    },
+    {
+      "originalValue": "#fa4248",
+      "occurrences": 59
+    },
+    {
+      "originalValue": "#10b981",
+      "occurrences": 53
+    },
+    {
+      "originalValue": "#262631",
+      "occurrences": 52
+    },
+    {
+      "originalValue": "#1abc9c",
+      "occurrences": 46
+    },
+    {
+      "originalValue": "#8f9bad",
+      "occurrences": 46
+    },
+    {
+      "originalValue": "#ecfdf5",
+      "occurrences": 42
+    },
+    {
+      "originalValue": "#f8fafc",
+      "occurrences": 40
+    },
+    {
+      "originalValue": "#1e293b",
+      "occurrences": 39
+    },
+    {
+      "originalValue": "#475569",
+      "occurrences": 38
+    },
+    {
+      "originalValue": "#efefef",
+      "occurrences": 34
+    },
+    {
+      "originalValue": "#cbd5e1",
+      "occurrences": 34
+    },
+    {
+      "originalValue": "#eee",
+      "occurrences": 30
+    },
+    {
+      "originalValue": "#0d6efd",
+      "occurrences": 29
+    },
+    {
+      "originalValue": "#585868",
+      "occurrences": 25
+    },
+    {
+      "originalValue": "#0000",
+      "occurrences": 23
+    },
+    {
+      "originalValue": "#f87171",
+      "occurrences": 21
+    },
+    {
+      "originalValue": "#6c757d",
+      "occurrences": 19
+    },
+    {
+      "originalValue": "#ffc107",
+      "occurrences": 18
+    },
+    {
+      "originalValue": "#dc3545",
+      "occurrences": 18
+    },
+    {
+      "originalValue": "#212529",
+      "occurrences": 18
+    },
+    {
+      "originalValue": "#c4cbd6",
+      "occurrences": 17
+    },
+    {
+      "originalValue": "#0dcaf0",
+      "occurrences": 17
+    },
+    {
+      "originalValue": "#f8f9fa",
+      "occurrences": 17
+    },
+    {
+      "originalValue": "#198754",
+      "occurrences": 16
+    }
+  ]
+}

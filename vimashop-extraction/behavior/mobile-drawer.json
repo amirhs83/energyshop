@@ -1,0 +1,73 @@
+{
+  "fixedPanels": [
+    {
+      "cls": "show-story",
+      "tag": "div",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 393,
+        "h": 852
+      },
+      "position": "fixed",
+      "transform": "none",
+      "transition": "0.2s",
+      "backgroundColor": "rgba(0, 0, 0, 0.6)",
+      "zIndex": "10000",
+      "overflowY": "hidden"
+    }
+  ],
+  "menuLinks": [
+    {
+      "text": "",
+      "href": "javascript:void(0)",
+      "cls": "navigation-container--icon el-center shadow-1 show",
+      "fontSize": "14px",
+      "color": "rgb(28, 28, 37)"
+    },
+    {
+      "text": "صفحه نخست",
+      "href": "/",
+      "cls": "dropdown-item lts-05",
+      "fontSize": "16px",
+      "color": "rgb(33, 37, 41)"
+    },
+    {
+      "text": "مجله",
+      "href": "/blog",
+      "cls": "dropdown-item lts-05",
+      "fontSize": "16px",
+      "color": "rgb(33, 37, 41)"
+    },
+    {
+      "text": "فروشنده شوید",
+      "href": "/auth/seller/register",
+      "cls": "dropdown-item lts-05",
+      "fontSize": "16px",
+      "color": "rgb(33, 37, 41)"
+    },
+    {
+      "text": "پرسش های متداول",
+      "href": "/faq",
+      "cls": "dropdown-item lts-05",
+      "fontSize": "16px",
+      "color": "rgb(33, 37, 41)"
+    },
+    {
+      "text": "تماس با ما",
+      "href": "/form/contact-us",
+      "cls": "dropdown-item lts-05",
+      "fontSize": "16px",
+      "color": "rgb(33, 37, 41)"
+    },
+    {
+      "text": "0211234567",
+      "href": "tel:0211234567",
+      "cls": "",
+      "fontSize": "17px",
+      "color": "rgb(113, 113, 113)"
+    }
+  ],
+  "overlay": null,
+  "bodyOverflow": "visible"
+}

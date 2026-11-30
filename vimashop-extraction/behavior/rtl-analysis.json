@@ -1,0 +1,35 @@
+{
+  "htmlDir": "ltr",
+  "bodyDir": "ltr",
+  "htmlLang": "fa",
+  "headerDir": "rtl",
+  "cardDir": "rtl",
+  "cardTextAlign": "start",
+  "titleAlign": "start",
+  "titleDir": "rtl",
+  "priceAlign": "left",
+  "priceDir": "rtl",
+  "priceUnicodeBidi": "normal",
+  "priceText": "700,000",
+  "cardPaddingLogical": "0px",
+  "nextBtnIcon": "swiper-button-next swiper-button-next-63RlSOe1s7",
+  "prevBtnIcon": "swiper-button-prev swiper-button-prev-63RlSOe1s7 s",
+  "mainSliderDir": "rtl",
+  "samplePriceText": "700,000",
+  "hasPersianDigits": false,
+  "hasLatinDigits": true,
+  "thousandSep": "comma",
+  "brandAlts": [
+    "ایده پارت",
+    "اسپیدی",
+    "مادپارت"
+  ],
+  "firstCardX": {
+    "x": 1874.2,
+    "w": 225.2
+  },
+  "headerContainerX": {
+    "x": 235,
+    "w": 1450
+  }
+}

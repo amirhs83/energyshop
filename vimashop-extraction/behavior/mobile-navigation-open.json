@@ -1,0 +1,155 @@
+{
+  "navContainer": {
+    "cls": "navigation-container dropdown",
+    "rect": {
+      "x": 341,
+      "y": 38.1,
+      "w": 40,
+      "h": 40
+    },
+    "cs": {
+      "position": "relative",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "boxShadow": "none",
+      "transition": "all",
+      "zIndex": "auto",
+      "top": "0px",
+      "transform": "none",
+      "display": "block",
+      "padding": "0px"
+    }
+  },
+  "links": [
+    {
+      "text": "",
+      "href": "javascript:void(0)",
+      "cls": "navigation-container--icon el-center shadow-1 show",
+      "rect": {
+        "x": 341,
+        "y": 38.1,
+        "w": 40,
+        "h": 40
+      },
+      "fontSize": "14px",
+      "color": "rgb(28, 28, 37)",
+      "fontWeight": "400",
+      "padding": "0px",
+      "borderBottom": "0px none rgb(28, 28, 37)",
+      "icon": "ri-menu-3-line"
+    },
+    {
+      "text": "صفحه نخست",
+      "href": "/",
+      "cls": "dropdown-item lts-05",
+      "rect": {
+        "x": 221,
+        "y": 94.5,
+        "w": 160,
+        "h": 40
+      },
+      "fontSize": "16px",
+      "color": "rgb(33, 37, 41)",
+      "fontWeight": "500",
+      "padding": "8px 14.4px",
+      "borderBottom": "0px none rgb(33, 37, 41)",
+      "icon": null
+    },
+    {
+      "text": "مجله",
+      "href": "/blog",
+      "cls": "dropdown-item lts-05",
+      "rect": {
+        "x": 221,
+        "y": 134.5,
+        "w": 160,
+        "h": 40
+      },
+      "fontSize": "16px",
+      "color": "rgb(33, 37, 41)",
+      "fontWeight": "500",
+      "padding": "8px 14.4px",
+      "borderBottom": "0px none rgb(33, 37, 41)",
+      "icon": null
+    },
+    {
+      "text": "فروشنده شوید",
+      "href": "/auth/seller/register",
+      "cls": "dropdown-item lts-05",
+      "rect": {
+        "x": 221,
+        "y": 174.5,
+        "w": 160,
+        "h": 40
+      },
+      "fontSize": "16px",
+      "color": "rgb(33, 37, 41)",
+      "fontWeight": "500",
+      "padding": "8px 14.4px",
+      "borderBottom": "0px none rgb(33, 37, 41)",
+      "icon": null
+    },
+    {
+      "text": "پرسش های متداول",
+      "href": "/faq",
+      "cls": "dropdown-item lts-05",
+      "rect": {
+        "x": 221,
+        "y": 214.5,
+        "w": 160,
+        "h": 40
+      },
+      "fontSize": "16px",
+      "color": "rgb(33, 37, 41)",
+      "fontWeight": "500",
+      "padding": "8px 14.4px",
+      "borderBottom": "0px none rgb(33, 37, 41)",
+      "icon": null
+    },
+    {
+      "text": "تماس با ما",
+      "href": "/form/contact-us",
+      "cls": "dropdown-item lts-05",
+      "rect": {
+        "x": 221,
+        "y": 254.5,
+        "w": 160,
+        "h": 40
+      },
+      "fontSize": "16px",
+      "color": "rgb(33, 37, 41)",
+      "fontWeight": "500",
+      "padding": "8px 14.4px",
+      "borderBottom": "0px none rgb(33, 37, 41)",
+      "icon": null
+    },
+    {
+      "text": "0211234567",
+      "href": "tel:0211234567",
+      "cls": "",
+      "rect": {
+        "x": 272.1,
+        "y": 302.5,
+        "w": 94.5,
+        "h": 25.5
+      },
+      "fontSize": "17px",
+      "color": "rgb(113, 113, 113)",
+      "fontWeight": "500",
+      "padding": "0px 0px 0px 9.6px",
+      "borderBottom": "0px none rgb(113, 113, 113)",
+      "icon": null
+    }
+  ],
+  "darkModeToggle": {
+    "cls": "",
+    "tag": "BUTTON",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    }
+  },
+  "htmlBodyBg": "rgb(242, 245, 252)"
+}

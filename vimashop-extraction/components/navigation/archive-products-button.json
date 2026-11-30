@@ -1,0 +1,21 @@
+{
+  "found": true,
+  "cls": "btn search-button--popular-search lts-1",
+  "text": "آرشیو محصولات",
+  "rect": {
+    "x": 780.3,
+    "y": 86.7,
+    "w": 142.7,
+    "h": 40
+  },
+  "cs": {
+    "fontSize": "14px",
+    "fontWeight": "700",
+    "backgroundColor": "rgb(255, 255, 255)",
+    "color": "rgb(33, 37, 41)",
+    "borderRadius": "14px",
+    "padding": "0px 16px",
+    "boxShadow": "none",
+    "border": "0px none rgb(33, 37, 41)"
+  }
+}

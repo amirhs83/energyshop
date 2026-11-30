@@ -1,0 +1,104 @@
+{
+  "tag": "body",
+  "id": "light",
+  "classes": [],
+  "display": "block",
+  "rect": {
+    "x": 0,
+    "y": 0,
+    "w": 1920,
+    "h": 6725
+  },
+  "children": [
+    {
+      "tag": "div",
+      "id": "app",
+      "classes": [],
+      "display": "block",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 6725
+      },
+      "children": [
+        {
+          "tag": "div",
+          "id": null,
+          "classes": [
+            "page-wrapper"
+          ],
+          "display": "flex",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1920,
+            "h": 6725
+          },
+          "children": [
+            {
+              "tag": "div",
+              "id": null,
+              "classes": [
+                "header-two"
+              ],
+              "display": "block",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "w": 1920,
+                "h": 188
+              },
+              "children": []
+            },
+            {
+              "tag": "div",
+              "id": null,
+              "classes": [
+                "page-content"
+              ],
+              "display": "block",
+              "rect": {
+                "x": 0,
+                "y": 188,
+                "w": 1920,
+                "h": 5963
+              },
+              "children": []
+            },
+            {
+              "tag": "div",
+              "id": null,
+              "classes": [
+                "container"
+              ],
+              "display": "block",
+              "rect": {
+                "x": 235,
+                "y": 6151,
+                "w": 1450,
+                "h": 575
+              },
+              "children": []
+            },
+            {
+              "tag": "div",
+              "id": null,
+              "classes": [
+                "support-floating-button"
+              ],
+              "display": "block",
+              "rect": {
+                "x": 1834,
+                "y": 1128,
+                "w": 58,
+                "h": 58
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

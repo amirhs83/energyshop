@@ -1,0 +1,43 @@
+{
+  "desktopMenu": [
+    "دسته‌بندی ها",
+    "صفحه نخست",
+    "مجله",
+    "فروشنده شوید",
+    "پرسش های متداول",
+    "تماس با ما"
+  ],
+  "contactPhone": "02144245057",
+  "topBannerCampaign": "تخفیف های نوروزی جدید - موبایل",
+  "mobileBottomNav": [
+    {
+      "label": "مجله",
+      "icon": "ri-blogger-line",
+      "href": "/blog"
+    },
+    {
+      "label": "دسته‌بندی",
+      "icon": "ri-apps-2-line",
+      "href": "/categories"
+    },
+    {
+      "label": "خانه",
+      "icon": "ri-home-6-line",
+      "href": "/"
+    },
+    {
+      "label": "سبد خرید",
+      "icon": "ri-shopping-basket-line",
+      "href": "/cart"
+    },
+    {
+      "label": "ناحیه کاربری",
+      "icon": "ri-user-line",
+      "href": "/login"
+    }
+  ],
+  "evidence": [
+    "data/navigation.json",
+    "components/header/mobile-bottom-navigation.json"
+  ]
+}

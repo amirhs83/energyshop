@@ -1,0 +1,2942 @@
+[
+  {
+    "value": "#fff",
+    "occurrences": 911
+  },
+  {
+    "value": "#1c1c25",
+    "occurrences": 240
+  },
+  {
+    "value": "#334155",
+    "occurrences": 238
+  },
+  {
+    "value": "#414150",
+    "occurrences": 197
+  },
+  {
+    "value": "#e2e8f0",
+    "occurrences": 157
+  },
+  {
+    "value": "#353542",
+    "occurrences": 135
+  },
+  {
+    "value": "#f1f5f9",
+    "occurrences": 126
+  },
+  {
+    "value": "rgba(var(--primary-rgb)",
+    "occurrences": 92
+  },
+  {
+    "value": "#000",
+    "occurrences": 80
+  },
+  {
+    "value": "#bbb",
+    "occurrences": 75
+  },
+  {
+    "value": "#64748b",
+    "occurrences": 73
+  },
+  {
+    "value": "#3ecaf6",
+    "occurrences": 69
+  },
+  {
+    "value": "#94a3b8",
+    "occurrences": 69
+  },
+  {
+    "value": "#0000001a",
+    "occurrences": 66
+  },
+  {
+    "value": "#047857",
+    "occurrences": 61
+  },
+  {
+    "value": "#4a4a5c",
+    "occurrences": 59
+  },
+  {
+    "value": "#fa4248",
+    "occurrences": 59
+  },
+  {
+    "value": "#10b981",
+    "occurrences": 53
+  },
+  {
+    "value": "#262631",
+    "occurrences": 52
+  },
+  {
+    "value": "#1abc9c",
+    "occurrences": 46
+  },
+  {
+    "value": "#8f9bad",
+    "occurrences": 46
+  },
+  {
+    "value": "#ecfdf5",
+    "occurrences": 42
+  },
+  {
+    "value": "#f8fafc",
+    "occurrences": 40
+  },
+  {
+    "value": "#1e293b",
+    "occurrences": 39
+  },
+  {
+    "value": "#475569",
+    "occurrences": 38
+  },
+  {
+    "value": "#efefef",
+    "occurrences": 34
+  },
+  {
+    "value": "#cbd5e1",
+    "occurrences": 34
+  },
+  {
+    "value": "#eee",
+    "occurrences": 30
+  },
+  {
+    "value": "#0d6efd",
+    "occurrences": 29
+  },
+  {
+    "value": "#585868",
+    "occurrences": 25
+  },
+  {
+    "value": "#0000",
+    "occurrences": 23
+  },
+  {
+    "value": "#f87171",
+    "occurrences": 21
+  },
+  {
+    "value": "#6c757d",
+    "occurrences": 19
+  },
+  {
+    "value": "#ffc107",
+    "occurrences": 18
+  },
+  {
+    "value": "#dc3545",
+    "occurrences": 18
+  },
+  {
+    "value": "#212529",
+    "occurrences": 18
+  },
+  {
+    "value": "#c4cbd6",
+    "occurrences": 17
+  },
+  {
+    "value": "#0dcaf0",
+    "occurrences": 17
+  },
+  {
+    "value": "#f8f9fa",
+    "occurrences": 17
+  },
+  {
+    "value": "#198754",
+    "occurrences": 16
+  },
+  {
+    "value": "rgba(0, 0, 0, .125)",
+    "occurrences": 16
+  },
+  {
+    "value": "#020617",
+    "occurrences": 16
+  },
+  {
+    "value": "#f7f8fa",
+    "occurrences": 15
+  },
+  {
+    "value": "#f0bb40",
+    "occurrences": 15
+  },
+  {
+    "value": "#888",
+    "occurrences": 15
+  },
+  {
+    "value": "#059669",
+    "occurrences": 15
+  },
+  {
+    "value": "#aaa",
+    "occurrences": 14
+  },
+  {
+    "value": "#dde2e7",
+    "occurrences": 14
+  },
+  {
+    "value": "#dc2626",
+    "occurrences": 14
+  },
+  {
+    "value": "#ebf1f6",
+    "occurrences": 13
+  },
+  {
+    "value": "#0f172a",
+    "occurrences": 13
+  },
+  {
+    "value": "#22c55e",
+    "occurrences": 13
+  },
+  {
+    "value": "#d1fae5",
+    "occurrences": 13
+  },
+  {
+    "value": "#ef4444",
+    "occurrences": 13
+  },
+  {
+    "value": "#ffffff",
+    "occurrences": 12
+  },
+  {
+    "value": "#f97316",
+    "occurrences": 12
+  },
+  {
+    "value": "#0000000d",
+    "occurrences": 11
+  },
+  {
+    "value": "#f3f5f7",
+    "occurrences": 11
+  },
+  {
+    "value": "#0003",
+    "occurrences": 11
+  },
+  {
+    "value": "#0ea5e9",
+    "occurrences": 11
+  },
+  {
+    "value": "#16a34a",
+    "occurrences": 11
+  },
+  {
+    "value": "#f6f6f6",
+    "occurrences": 10
+  },
+  {
+    "value": "#777",
+    "occurrences": 10
+  },
+  {
+    "value": "#fff0",
+    "occurrences": 10
+  },
+  {
+    "value": "#ffffff1a",
+    "occurrences": 10
+  },
+  {
+    "value": "rgba(var(--bs-emphasis-color-rgb)",
+    "occurrences": 10
+  },
+  {
+    "value": "#a855f7",
+    "occurrences": 10
+  },
+  {
+    "value": "#16a085",
+    "occurrences": 9
+  },
+  {
+    "value": "rgba(var(--secondary-rgb)",
+    "occurrences": 9
+  },
+  {
+    "value": "#ccc",
+    "occurrences": 9
+  },
+  {
+    "value": "#666",
+    "occurrences": 9
+  },
+  {
+    "value": "#595b68",
+    "occurrences": 9
+  },
+  {
+    "value": "#848491",
+    "occurrences": 9
+  },
+  {
+    "value": "#0000001f",
+    "occurrences": 9
+  },
+  {
+    "value": "#2563eb",
+    "occurrences": 9
+  },
+  {
+    "value": "#ca8a04",
+    "occurrences": 9
+  },
+  {
+    "value": "#00000008",
+    "occurrences": 8
+  },
+  {
+    "value": "#ea060e",
+    "occurrences": 8
+  },
+  {
+    "value": "#a6b0c0",
+    "occurrences": 8
+  },
+  {
+    "value": "#717171",
+    "occurrences": 8
+  },
+  {
+    "value": "#e5e9ec",
+    "occurrences": 8
+  },
+  {
+    "value": "#eef1f7",
+    "occurrences": 8
+  },
+  {
+    "value": "#00000080",
+    "occurrences": 8
+  },
+  {
+    "value": "rgba(var(--bs-success-rgb)",
+    "occurrences": 8
+  },
+  {
+    "value": "rgba(var(--bs-danger-rgb)",
+    "occurrences": 8
+  },
+  {
+    "value": "#1212170d",
+    "occurrences": 8
+  },
+  {
+    "value": "#0060ff",
+    "occurrences": 7
+  },
+  {
+    "value": "#eaeef3",
+    "occurrences": 7
+  },
+  {
+    "value": "#212121",
+    "occurrences": 7
+  },
+  {
+    "value": "#0000004d",
+    "occurrences": 7
+  },
+  {
+    "value": "#dee2e6",
+    "occurrences": 7
+  },
+  {
+    "value": "#f6f9fc",
+    "occurrences": 6
+  },
+  {
+    "value": "#555",
+    "occurrences": 6
+  },
+  {
+    "value": "#ddd",
+    "occurrences": 6
+  },
+  {
+    "value": "#999",
+    "occurrences": 6
+  },
+  {
+    "value": "#ebeef3",
+    "occurrences": 6
+  },
+  {
+    "value": "#979797",
+    "occurrences": 6
+  },
+  {
+    "value": "#a1a3a8",
+    "occurrences": 6
+  },
+  {
+    "value": "#1abc9c1a",
+    "occurrences": 6
+  },
+  {
+    "value": "#1a1a1a",
+    "occurrences": 6
+  },
+  {
+    "value": "#fff6",
+    "occurrences": 6
+  },
+  {
+    "value": "#00000005",
+    "occurrences": 6
+  },
+  {
+    "value": "#343a40",
+    "occurrences": 6
+  },
+  {
+    "value": "#0d6efd40",
+    "occurrences": 6
+  },
+  {
+    "value": "#707070",
+    "occurrences": 5
+  },
+  {
+    "value": "#c2cfdd",
+    "occurrences": 5
+  },
+  {
+    "value": "#fafafa",
+    "occurrences": 5
+  },
+  {
+    "value": "#d1dae6",
+    "occurrences": 5
+  },
+  {
+    "value": "#222",
+    "occurrences": 5
+  },
+  {
+    "value": "#878787",
+    "occurrences": 5
+  },
+  {
+    "value": "#80796e",
+    "occurrences": 5
+  },
+  {
+    "value": "#92929d",
+    "occurrences": 5
+  },
+  {
+    "value": "#fffc",
+    "occurrences": 5
+  },
+  {
+    "value": "#fff3cd",
+    "occurrences": 5
+  },
+  {
+    "value": "#ffffff80",
+    "occurrences": 5
+  },
+  {
+    "value": "#495057",
+    "occurrences": 5
+  },
+  {
+    "value": "rgba(var(--bs-body-color-rgb)",
+    "occurrences": 5
+  },
+  {
+    "value": "rgba(var(--bs-primary-rgb)",
+    "occurrences": 5
+  },
+  {
+    "value": "rgba(var(--bs-secondary-rgb)",
+    "occurrences": 5
+  },
+  {
+    "value": "rgba(var(--bs-info-rgb)",
+    "occurrences": 5
+  },
+  {
+    "value": "rgba(var(--bs-warning-rgb)",
+    "occurrences": 5
+  },
+  {
+    "value": "rgba(var(--bs-light-rgb)",
+    "occurrences": 5
+  },
+  {
+    "value": "rgba(var(--bs-dark-rgb)",
+    "occurrences": 5
+  },
+  {
+    "value": "#00000024",
+    "occurrences": 5
+  },
+  {
+    "value": "#22c55e0a",
+    "occurrences": 5
+  },
+  {
+    "value": "#ef44440a",
+    "occurrences": 5
+  },
+  {
+    "value": "#0206170a",
+    "occurrences": 5
+  },
+  {
+    "value": "#bbf7d0",
+    "occurrences": 5
+  },
+  {
+    "value": "#fecaca",
+    "occurrences": 5
+  },
+  {
+    "value": "#00000026",
+    "occurrences": 4
+  },
+  {
+    "value": "#fa424833",
+    "occurrences": 4
+  },
+  {
+    "value": "#0009",
+    "occurrences": 4
+  },
+  {
+    "value": "#ffffff4d",
+    "occurrences": 4
+  },
+  {
+    "value": "#ffffff59",
+    "occurrences": 4
+  },
+  {
+    "value": "#dfe3e9",
+    "occurrences": 4
+  },
+  {
+    "value": "#f2f5fa",
+    "occurrences": 4
+  },
+  {
+    "value": "#cff1d4",
+    "occurrences": 4
+  },
+  {
+    "value": "#d3d3d3",
+    "occurrences": 4
+  },
+  {
+    "value": "#f4f7fa",
+    "occurrences": 4
+  },
+  {
+    "value": "#f6f8fb",
+    "occurrences": 4
+  },
+  {
+    "value": "#000000e6",
+    "occurrences": 4
+  },
+  {
+    "value": "rgba(255,255,255,.2)",
+    "occurrences": 4
+  },
+  {
+    "value": "#0006",
+    "occurrences": 4
+  },
+  {
+    "value": "#e9ecef",
+    "occurrences": 4
+  },
+  {
+    "value": "#0000000f",
+    "occurrences": 4
+  },
+  {
+    "value": "#adb5bd",
+    "occurrences": 4
+  },
+  {
+    "value": "rgba(255, 255, 255, .15)",
+    "occurrences": 4
+  },
+  {
+    "value": "rgba(13, 110, 253, .25)",
+    "occurrences": 4
+  },
+  {
+    "value": "#c0f8de",
+    "occurrences": 4
+  },
+  {
+    "value": "#eceff3",
+    "occurrences": 3
+  },
+  {
+    "value": "#e3edf866",
+    "occurrences": 3
+  },
+  {
+    "value": "#fa42481a",
+    "occurrences": 3
+  },
+  {
+    "value": "#eff3f7",
+    "occurrences": 3
+  },
+  {
+    "value": "#7b7b7b",
+    "occurrences": 3
+  },
+  {
+    "value": "#d4dbe2",
+    "occurrences": 3
+  },
+  {
+    "value": "rgba(255,255,255,.75)",
+    "occurrences": 3
+  },
+  {
+    "value": "#0097e6",
+    "occurrences": 3
+  },
+  {
+    "value": "#aeb4be",
+    "occurrences": 3
+  },
+  {
+    "value": "#666b72",
+    "occurrences": 3
+  },
+  {
+    "value": "#f5f5f5",
+    "occurrences": 3
+  },
+  {
+    "value": "#ececec",
+    "occurrences": 3
+  },
+  {
+    "value": "#bdbdbd",
+    "occurrences": 3
+  },
+  {
+    "value": "#e3edf84d",
+    "occurrences": 3
+  },
+  {
+    "value": "#35354200",
+    "occurrences": 3
+  },
+  {
+    "value": "#a8a8a8",
+    "occurrences": 3
+  },
+  {
+    "value": "#e6eaf0",
+    "occurrences": 3
+  },
+  {
+    "value": "#6b6b78",
+    "occurrences": 3
+  },
+  {
+    "value": "#00000014",
+    "occurrences": 3
+  },
+  {
+    "value": "#ffffff14",
+    "occurrences": 3
+  },
+  {
+    "value": "#cff4fc",
+    "occurrences": 3
+  },
+  {
+    "value": "#0000000a",
+    "occurrences": 3
+  },
+  {
+    "value": "#000c",
+    "occurrences": 3
+  },
+  {
+    "value": "#0a58ca",
+    "occurrences": 3
+  },
+  {
+    "value": "rgba(0, 0, 0, .075)",
+    "occurrences": 3
+  },
+  {
+    "value": "#75b798",
+    "occurrences": 3
+  },
+  {
+    "value": "#ea868f",
+    "occurrences": 3
+  },
+  {
+    "value": "rgba(var(--bs-link-color-rgb)",
+    "occurrences": 3
+  },
+  {
+    "value": "#c6c7c8",
+    "occurrences": 3
+  },
+  {
+    "value": "#373b3e",
+    "occurrences": 3
+  },
+  {
+    "value": "#86b7fe",
+    "occurrences": 3
+  },
+  {
+    "value": "rgba(255,255,255,.15)",
+    "occurrences": 3
+  },
+  {
+    "value": "rgba(var(--bs-body-bg-rgb)",
+    "occurrences": 3
+  },
+  {
+    "value": "rgba(var(--bs-black-rgb)",
+    "occurrences": 3
+  },
+  {
+    "value": "rgba(var(--bs-white-rgb)",
+    "occurrences": 3
+  },
+  {
+    "value": "#eff6fff2",
+    "occurrences": 3
+  },
+  {
+    "value": "#bfdbfe",
+    "occurrences": 3
+  },
+  {
+    "value": "#f0fdf4f2",
+    "occurrences": 3
+  },
+  {
+    "value": "#fefce8f2",
+    "occurrences": 3
+  },
+  {
+    "value": "#fde68a",
+    "occurrences": 3
+  },
+  {
+    "value": "#fef2f2f2",
+    "occurrences": 3
+  },
+  {
+    "value": "#3b82f60a",
+    "occurrences": 3
+  },
+  {
+    "value": "#eab3080a",
+    "occurrences": 3
+  },
+  {
+    "value": "#4a55670a",
+    "occurrences": 3
+  },
+  {
+    "value": "#569ff7",
+    "occurrences": 2
+  },
+  {
+    "value": "#f44336",
+    "occurrences": 2
+  },
+  {
+    "value": "#eff1f5",
+    "occurrences": 2
+  },
+  {
+    "value": "#c2cad4",
+    "occurrences": 2
+  },
+  {
+    "value": "#cd7f32",
+    "occurrences": 2
+  },
+  {
+    "value": "#f0f3f8",
+    "occurrences": 2
+  },
+  {
+    "value": "#fa424826",
+    "occurrences": 2
+  },
+  {
+    "value": "#1abc9c33",
+    "occurrences": 2
+  },
+  {
+    "value": "#ffc1071a",
+    "occurrences": 2
+  },
+  {
+    "value": "#e1eaf5",
+    "occurrences": 2
+  },
+  {
+    "value": "#e9eff5",
+    "occurrences": 2
+  },
+  {
+    "value": "#d8dee6",
+    "occurrences": 2
+  },
+  {
+    "value": "#2626314d",
+    "occurrences": 2
+  },
+  {
+    "value": "#262631e6",
+    "occurrences": 2
+  },
+  {
+    "value": "#697289",
+    "occurrences": 2
+  },
+  {
+    "value": "#c9c9c9",
+    "occurrences": 2
+  },
+  {
+    "value": "#d7dde4",
+    "occurrences": 2
+  },
+  {
+    "value": "#74777c",
+    "occurrences": 2
+  },
+  {
+    "value": "#ebeef1",
+    "occurrences": 2
+  },
+  {
+    "value": "#e2e6eb",
+    "occurrences": 2
+  },
+  {
+    "value": "rgba(0,0,0,.2)",
+    "occurrences": 2
+  },
+  {
+    "value": "#a7a7a7",
+    "occurrences": 2
+  },
+  {
+    "value": "#e8ecf0",
+    "occurrences": 2
+  },
+  {
+    "value": "#afb8c0",
+    "occurrences": 2
+  },
+  {
+    "value": "#dce0e7",
+    "occurrences": 2
+  },
+  {
+    "value": "#dedfe7",
+    "occurrences": 2
+  },
+  {
+    "value": "#ffffffe6",
+    "occurrences": 2
+  },
+  {
+    "value": "#1f29370f",
+    "occurrences": 2
+  },
+  {
+    "value": "#acb2b9",
+    "occurrences": 2
+  },
+  {
+    "value": "#d9dfe4",
+    "occurrences": 2
+  },
+  {
+    "value": "#c1c9cf",
+    "occurrences": 2
+  },
+  {
+    "value": "#ffffff7a",
+    "occurrences": 2
+  },
+  {
+    "value": "#ffffff8c",
+    "occurrences": 2
+  },
+  {
+    "value": "#f0f2f5",
+    "occurrences": 2
+  },
+  {
+    "value": "#d0d4da",
+    "occurrences": 2
+  },
+  {
+    "value": "#eaedf0",
+    "occurrences": 2
+  },
+  {
+    "value": "#00000040",
+    "occurrences": 2
+  },
+  {
+    "value": "#858585",
+    "occurrences": 2
+  },
+  {
+    "value": "#73737399",
+    "occurrences": 2
+  },
+  {
+    "value": "#fac74b",
+    "occurrences": 2
+  },
+  {
+    "value": "#aeaeae",
+    "occurrences": 2
+  },
+  {
+    "value": "#eff2f5",
+    "occurrences": 2
+  },
+  {
+    "value": "#c3ccd6",
+    "occurrences": 2
+  },
+  {
+    "value": "#eff3f8",
+    "occurrences": 2
+  },
+  {
+    "value": "#b7b7bc",
+    "occurrences": 2
+  },
+  {
+    "value": "#e4e8eb",
+    "occurrences": 2
+  },
+  {
+    "value": "#14a971",
+    "occurrences": 2
+  },
+  {
+    "value": "#d4d1d1",
+    "occurrences": 2
+  },
+  {
+    "value": "#3ecaf64d",
+    "occurrences": 2
+  },
+  {
+    "value": "#f1cfe7",
+    "occurrences": 2
+  },
+  {
+    "value": "#cfe5f1",
+    "occurrences": 2
+  },
+  {
+    "value": "#f3bbbb",
+    "occurrences": 2
+  },
+  {
+    "value": "#f8f8f8",
+    "occurrences": 2
+  },
+  {
+    "value": "#2c96ea",
+    "occurrences": 2
+  },
+  {
+    "value": "#e0e1e3",
+    "occurrences": 2
+  },
+  {
+    "value": "#9a9b9c",
+    "occurrences": 2
+  },
+  {
+    "value": "#acacac",
+    "occurrences": 2
+  },
+  {
+    "value": "#dbdee4",
+    "occurrences": 2
+  },
+  {
+    "value": "rgba(250,66,72,.2)",
+    "occurrences": 2
+  },
+  {
+    "value": "#fa424812",
+    "occurrences": 2
+  },
+  {
+    "value": "#1abc9c12",
+    "occurrences": 2
+  },
+  {
+    "value": "#e4e4e4",
+    "occurrences": 2
+  },
+  {
+    "value": "#8f97a0",
+    "occurrences": 2
+  },
+  {
+    "value": "#e3edf8",
+    "occurrences": 2
+  },
+  {
+    "value": "#94a2af",
+    "occurrences": 2
+  },
+  {
+    "value": "#1abc9c4d",
+    "occurrences": 2
+  },
+  {
+    "value": "#f0bb404d",
+    "occurrences": 2
+  },
+  {
+    "value": "#ebe8e4",
+    "occurrences": 2
+  },
+  {
+    "value": "#edf2f9",
+    "occurrences": 2
+  },
+  {
+    "value": "#f1f1f1",
+    "occurrences": 2
+  },
+  {
+    "value": "#84849133",
+    "occurrences": 2
+  },
+  {
+    "value": "#8a8a8a",
+    "occurrences": 2
+  },
+  {
+    "value": "#0f172a1a",
+    "occurrences": 2
+  },
+  {
+    "value": "#e5e5ed",
+    "occurrences": 2
+  },
+  {
+    "value": "#d63384",
+    "occurrences": 2
+  },
+  {
+    "value": "#ced4da",
+    "occurrences": 2
+  },
+  {
+    "value": "#664d03",
+    "occurrences": 2
+  },
+  {
+    "value": "#cfe2ff",
+    "occurrences": 2
+  },
+  {
+    "value": "#e2e3e5",
+    "occurrences": 2
+  },
+  {
+    "value": "#d1e7dd",
+    "occurrences": 2
+  },
+  {
+    "value": "#f8d7da",
+    "occurrences": 2
+  },
+  {
+    "value": "rgba(0, 0, 0, .175)",
+    "occurrences": 2
+  },
+  {
+    "value": "#6ea8fe",
+    "occurrences": 2
+  },
+  {
+    "value": "#4d5154",
+    "occurrences": 2
+  },
+  {
+    "value": "#b6d4fe",
+    "occurrences": 2
+  },
+  {
+    "value": "#565e64",
+    "occurrences": 2
+  },
+  {
+    "value": "#146c43",
+    "occurrences": 2
+  },
+  {
+    "value": "#25cff2",
+    "occurrences": 2
+  },
+  {
+    "value": "#ffc720",
+    "occurrences": 2
+  },
+  {
+    "value": "#b02a37",
+    "occurrences": 2
+  },
+  {
+    "value": "#10b9810a",
+    "occurrences": 2
+  },
+  {
+    "value": "#10b98129",
+    "occurrences": 2
+  },
+  {
+    "value": "#f1f5f90a",
+    "occurrences": 2
+  },
+  {
+    "value": "#f1f5f929",
+    "occurrences": 2
+  },
+  {
+    "value": "#0284c7",
+    "occurrences": 2
+  },
+  {
+    "value": "#0369a1",
+    "occurrences": 2
+  },
+  {
+    "value": "#0ea5e90a",
+    "occurrences": 2
+  },
+  {
+    "value": "#0ea5e929",
+    "occurrences": 2
+  },
+  {
+    "value": "#15803d",
+    "occurrences": 2
+  },
+  {
+    "value": "#22c55e29",
+    "occurrences": 2
+  },
+  {
+    "value": "#ea580c",
+    "occurrences": 2
+  },
+  {
+    "value": "#c2410c",
+    "occurrences": 2
+  },
+  {
+    "value": "#f973160a",
+    "occurrences": 2
+  },
+  {
+    "value": "#f9731629",
+    "occurrences": 2
+  },
+  {
+    "value": "#9333ea",
+    "occurrences": 2
+  },
+  {
+    "value": "#7e22ce",
+    "occurrences": 2
+  },
+  {
+    "value": "#a855f70a",
+    "occurrences": 2
+  },
+  {
+    "value": "#a855f729",
+    "occurrences": 2
+  },
+  {
+    "value": "#b91c1c",
+    "occurrences": 2
+  },
+  {
+    "value": "#ef444429",
+    "occurrences": 2
+  },
+  {
+    "value": "#02061729",
+    "occurrences": 2
+  },
+  {
+    "value": "#e2e8f000",
+    "occurrences": 2
+  },
+  {
+    "value": "#d3dce8",
+    "occurrences": 2
+  },
+  {
+    "value": "#fff9",
+    "occurrences": 2
+  },
+  {
+    "value": "rgba(0, 0, 0, .9)",
+    "occurrences": 2
+  },
+  {
+    "value": "#bae6fd",
+    "occurrences": 2
+  },
+  {
+    "value": "#fed7aa",
+    "occurrences": 2
+  },
+  {
+    "value": "#e9d5ff",
+    "occurrences": 2
+  },
+  {
+    "value": "#dbeafe",
+    "occurrences": 2
+  },
+  {
+    "value": "#dcfce7",
+    "occurrences": 2
+  },
+  {
+    "value": "#fef9c3",
+    "occurrences": 2
+  },
+  {
+    "value": "#fee2e2",
+    "occurrences": 2
+  },
+  {
+    "value": "#0000003d",
+    "occurrences": 1
+  },
+  {
+    "value": "#e6e6e6",
+    "occurrences": 1
+  },
+  {
+    "value": "#007aff",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(0,0,0,.25)",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(0,0,0,.1)",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(0,0,0,.5)",
+    "occurrences": 1
+  },
+  {
+    "value": "rgb(246, 247, 249)",
+    "occurrences": 1
+  },
+  {
+    "value": "rgb(0, 96, 255)",
+    "occurrences": 1
+  },
+  {
+    "value": "rgb(248, 162, 3)",
+    "occurrences": 1
+  },
+  {
+    "value": "#dfe1e7",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(0,0,0,var(--shadow-1)",
+    "occurrences": 1
+  },
+  {
+    "value": "#00000017",
+    "occurrences": 1
+  },
+  {
+    "value": "#a8b0bb",
+    "occurrences": 1
+  },
+  {
+    "value": "#f2f2f2",
+    "occurrences": 1
+  },
+  {
+    "value": "#f5f8fd",
+    "occurrences": 1
+  },
+  {
+    "value": "#fa424814",
+    "occurrences": 1
+  },
+  {
+    "value": "#1abc9c14",
+    "occurrences": 1
+  },
+  {
+    "value": "#e5e5e5",
+    "occurrences": 1
+  },
+  {
+    "value": "#e6e3e3",
+    "occurrences": 1
+  },
+  {
+    "value": "#59595a",
+    "occurrences": 1
+  },
+  {
+    "value": "#e3edf8cc",
+    "occurrences": 1
+  },
+  {
+    "value": "#a2aab6",
+    "occurrences": 1
+  },
+  {
+    "value": "#0000001c",
+    "occurrences": 1
+  },
+  {
+    "value": "#70757a",
+    "occurrences": 1
+  },
+  {
+    "value": "#13deb91a",
+    "occurrences": 1
+  },
+  {
+    "value": "#13deb9",
+    "occurrences": 1
+  },
+  {
+    "value": "#e4ad09",
+    "occurrences": 1
+  },
+  {
+    "value": "#00a8ff1a",
+    "occurrences": 1
+  },
+  {
+    "value": "#00a8ff",
+    "occurrences": 1
+  },
+  {
+    "value": "#5d87ff1a",
+    "occurrences": 1
+  },
+  {
+    "value": "#5d87ff",
+    "occurrences": 1
+  },
+  {
+    "value": "#1c1c251a",
+    "occurrences": 1
+  },
+  {
+    "value": "#cd7f321a",
+    "occurrences": 1
+  },
+  {
+    "value": "#c0c0c01a",
+    "occurrences": 1
+  },
+  {
+    "value": "#9b9999",
+    "occurrences": 1
+  },
+  {
+    "value": "#e0ad12",
+    "occurrences": 1
+  },
+  {
+    "value": "#e0e9f1",
+    "occurrences": 1
+  },
+  {
+    "value": "#71767c",
+    "occurrences": 1
+  },
+  {
+    "value": "#1c1c250a",
+    "occurrences": 1
+  },
+  {
+    "value": "#f3f3f3",
+    "occurrences": 1
+  },
+  {
+    "value": "#b9c1ca",
+    "occurrences": 1
+  },
+  {
+    "value": "#767a85",
+    "occurrences": 1
+  },
+  {
+    "value": "#e7eaec",
+    "occurrences": 1
+  },
+  {
+    "value": "#6f7881",
+    "occurrences": 1
+  },
+  {
+    "value": "#ffffffd9",
+    "occurrences": 1
+  },
+  {
+    "value": "#717c8b",
+    "occurrences": 1
+  },
+  {
+    "value": "#e8ebf0",
+    "occurrences": 1
+  },
+  {
+    "value": "#e5e7ee",
+    "occurrences": 1
+  },
+  {
+    "value": "#ebf0f5",
+    "occurrences": 1
+  },
+  {
+    "value": "#5b5f63",
+    "occurrences": 1
+  },
+  {
+    "value": "#7a7d86",
+    "occurrences": 1
+  },
+  {
+    "value": "#d9dce9",
+    "occurrences": 1
+  },
+  {
+    "value": "#b8bdc5",
+    "occurrences": 1
+  },
+  {
+    "value": "#dcdfe4",
+    "occurrences": 1
+  },
+  {
+    "value": "#dedfe4",
+    "occurrences": 1
+  },
+  {
+    "value": "#1f29370a",
+    "occurrences": 1
+  },
+  {
+    "value": "#ffffffb3",
+    "occurrences": 1
+  },
+  {
+    "value": "#878d94",
+    "occurrences": 1
+  },
+  {
+    "value": "#d5dbe2",
+    "occurrences": 1
+  },
+  {
+    "value": "#b0b9c2",
+    "occurrences": 1
+  },
+  {
+    "value": "#e2e7ef",
+    "occurrences": 1
+  },
+  {
+    "value": "#434549",
+    "occurrences": 1
+  },
+  {
+    "value": "#d7dde6",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(255,255,255,.38)",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(0,0,0,.12)",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(255,255,255,.48)",
+    "occurrences": 1
+  },
+  {
+    "value": "#0f172a09",
+    "occurrences": 1
+  },
+  {
+    "value": "#ffffff47",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(255,255,255,.35)",
+    "occurrences": 1
+  },
+  {
+    "value": "#0f172a0d",
+    "occurrences": 1
+  },
+  {
+    "value": "#ffffff2e",
+    "occurrences": 1
+  },
+  {
+    "value": "#edeff3",
+    "occurrences": 1
+  },
+  {
+    "value": "#eaedf000",
+    "occurrences": 1
+  },
+  {
+    "value": "#eaedf066",
+    "occurrences": 1
+  },
+  {
+    "value": "#eaedf033",
+    "occurrences": 1
+  },
+  {
+    "value": "#eaedf080",
+    "occurrences": 1
+  },
+  {
+    "value": "#090624",
+    "occurrences": 1
+  },
+  {
+    "value": "#747286",
+    "occurrences": 1
+  },
+  {
+    "value": "#3f3d52",
+    "occurrences": 1
+  },
+  {
+    "value": "#e9eef3",
+    "occurrences": 1
+  },
+  {
+    "value": "#919191",
+    "occurrences": 1
+  },
+  {
+    "value": "#8f98a5",
+    "occurrences": 1
+  },
+  {
+    "value": "#e3e7eb",
+    "occurrences": 1
+  },
+  {
+    "value": "#dfdfdf",
+    "occurrences": 1
+  },
+  {
+    "value": "#52555a",
+    "occurrences": 1
+  },
+  {
+    "value": "#d3dde8",
+    "occurrences": 1
+  },
+  {
+    "value": "#cdd4dc",
+    "occurrences": 1
+  },
+  {
+    "value": "#008efa12",
+    "occurrences": 1
+  },
+  {
+    "value": "#9ce76a1a",
+    "occurrences": 1
+  },
+  {
+    "value": "#9ce76a",
+    "occurrences": 1
+  },
+  {
+    "value": "#0003ff1a",
+    "occurrences": 1
+  },
+  {
+    "value": "#eaedf1",
+    "occurrences": 1
+  },
+  {
+    "value": "#727277",
+    "occurrences": 1
+  },
+  {
+    "value": "#f0f2f7",
+    "occurrences": 1
+  },
+  {
+    "value": "#e1e1e1",
+    "occurrences": 1
+  },
+  {
+    "value": "#e4e2e2",
+    "occurrences": 1
+  },
+  {
+    "value": "#878b92",
+    "occurrences": 1
+  },
+  {
+    "value": "#d4d9df",
+    "occurrences": 1
+  },
+  {
+    "value": "#eef2f5",
+    "occurrences": 1
+  },
+  {
+    "value": "#f5f8fa",
+    "occurrences": 1
+  },
+  {
+    "value": "#ffffff0d",
+    "occurrences": 1
+  },
+  {
+    "value": "#545454",
+    "occurrences": 1
+  },
+  {
+    "value": "#aba5a5",
+    "occurrences": 1
+  },
+  {
+    "value": "#c4c4c4",
+    "occurrences": 1
+  },
+  {
+    "value": "#3c3c3c",
+    "occurrences": 1
+  },
+  {
+    "value": "#e0e2e6",
+    "occurrences": 1
+  },
+  {
+    "value": "#d7dbe3",
+    "occurrences": 1
+  },
+  {
+    "value": "#98a3b8ab",
+    "occurrences": 1
+  },
+  {
+    "value": "#b1bccb",
+    "occurrences": 1
+  },
+  {
+    "value": "#f6f7fa",
+    "occurrences": 1
+  },
+  {
+    "value": "#eeeff3",
+    "occurrences": 1
+  },
+  {
+    "value": "#a1a8b1",
+    "occurrences": 1
+  },
+  {
+    "value": "#dfe5eb",
+    "occurrences": 1
+  },
+  {
+    "value": "#e3edf833",
+    "occurrences": 1
+  },
+  {
+    "value": "#d4e1ed",
+    "occurrences": 1
+  },
+  {
+    "value": "#f1f5fa",
+    "occurrences": 1
+  },
+  {
+    "value": "#e7e7e7",
+    "occurrences": 1
+  },
+  {
+    "value": "#f4f4f4",
+    "occurrences": 1
+  },
+  {
+    "value": "#00000003",
+    "occurrences": 1
+  },
+  {
+    "value": "#c7c9ce",
+    "occurrences": 1
+  },
+  {
+    "value": "#edebea",
+    "occurrences": 1
+  },
+  {
+    "value": "#afa7a3",
+    "occurrences": 1
+  },
+  {
+    "value": "#8f8986",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(26,188,156,.5)",
+    "occurrences": 1
+  },
+  {
+    "value": "#b1b1b1",
+    "occurrences": 1
+  },
+  {
+    "value": "#e3ebf3",
+    "occurrences": 1
+  },
+  {
+    "value": "#5b646c",
+    "occurrences": 1
+  },
+  {
+    "value": "#ada89f",
+    "occurrences": 1
+  },
+  {
+    "value": "#a8a39a",
+    "occurrences": 1
+  },
+  {
+    "value": "#384b75",
+    "occurrences": 1
+  },
+  {
+    "value": "#858ea5",
+    "occurrences": 1
+  },
+  {
+    "value": "#f9f9f9",
+    "occurrences": 1
+  },
+  {
+    "value": "#e5e9ee",
+    "occurrences": 1
+  },
+  {
+    "value": "#eeeff1",
+    "occurrences": 1
+  },
+  {
+    "value": "#e9ecf1",
+    "occurrences": 1
+  },
+  {
+    "value": "#e9eff7",
+    "occurrences": 1
+  },
+  {
+    "value": "#e5ecf1",
+    "occurrences": 1
+  },
+  {
+    "value": "#353542e6",
+    "occurrences": 1
+  },
+  {
+    "value": "#ffffff0f",
+    "occurrences": 1
+  },
+  {
+    "value": "#cad0da",
+    "occurrences": 1
+  },
+  {
+    "value": "#a9b0b8",
+    "occurrences": 1
+  },
+  {
+    "value": "#41415000",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(65,65,80,.2)",
+    "occurrences": 1
+  },
+  {
+    "value": "#bcbbc5",
+    "occurrences": 1
+  },
+  {
+    "value": "#4a4a5c66",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(88,88,104,.2)",
+    "occurrences": 1
+  },
+  {
+    "value": "#abaab8",
+    "occurrences": 1
+  },
+  {
+    "value": "#8484914d",
+    "occurrences": 1
+  },
+  {
+    "value": "#ffffff1f",
+    "occurrences": 1
+  },
+  {
+    "value": "#84849166",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(0,0,0,.3)",
+    "occurrences": 1
+  },
+  {
+    "value": "#ffffff29",
+    "occurrences": 1
+  },
+  {
+    "value": "#8484918c",
+    "occurrences": 1
+  },
+  {
+    "value": "#262631e0",
+    "occurrences": 1
+  },
+  {
+    "value": "#00000059",
+    "occurrences": 1
+  },
+  {
+    "value": "#4141508c",
+    "occurrences": 1
+  },
+  {
+    "value": "#8484912e",
+    "occurrences": 1
+  },
+  {
+    "value": "#b5b5c5",
+    "occurrences": 1
+  },
+  {
+    "value": "#84849129",
+    "occurrences": 1
+  },
+  {
+    "value": "#585868a6",
+    "occurrences": 1
+  },
+  {
+    "value": "#353542cc",
+    "occurrences": 1
+  },
+  {
+    "value": "#c2c5ca",
+    "occurrences": 1
+  },
+  {
+    "value": "#00a049",
+    "occurrences": 1
+  },
+  {
+    "value": "#3b3b48",
+    "occurrences": 1
+  },
+  {
+    "value": "#00d0ff46",
+    "occurrences": 1
+  },
+  {
+    "value": "#575760",
+    "occurrences": 1
+  },
+  {
+    "value": "#4e4e5c",
+    "occurrences": 1
+  },
+  {
+    "value": "#b4bac2",
+    "occurrences": 1
+  },
+  {
+    "value": "#41415066",
+    "occurrences": 1
+  },
+  {
+    "value": "#979a9e",
+    "occurrences": 1
+  },
+  {
+    "value": "#4141504d",
+    "occurrences": 1
+  },
+  {
+    "value": "#bbc2d1",
+    "occurrences": 1
+  },
+  {
+    "value": "#4d60e84d",
+    "occurrences": 1
+  },
+  {
+    "value": "#73a5ff",
+    "occurrences": 1
+  },
+  {
+    "value": "#5477f5",
+    "occurrences": 1
+  },
+  {
+    "value": "#f0f0f1",
+    "occurrences": 1
+  },
+  {
+    "value": "#e4e4e6",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(255,255,255,.7)",
+    "occurrences": 1
+  },
+  {
+    "value": "#1f26870d",
+    "occurrences": 1
+  },
+  {
+    "value": "#cfcfd4",
+    "occurrences": 1
+  },
+  {
+    "value": "#f5b301",
+    "occurrences": 1
+  },
+  {
+    "value": "#b8b8bd",
+    "occurrences": 1
+  },
+  {
+    "value": "#4a4a5c8c",
+    "occurrences": 1
+  },
+  {
+    "value": "#35354259",
+    "occurrences": 1
+  },
+  {
+    "value": "#8484910d",
+    "occurrences": 1
+  },
+  {
+    "value": "#ffffff40",
+    "occurrences": 1
+  },
+  {
+    "value": "#16233f",
+    "occurrences": 1
+  },
+  {
+    "value": "#6b7280",
+    "occurrences": 1
+  },
+  {
+    "value": "#e3e6ea",
+    "occurrences": 1
+  },
+  {
+    "value": "#edeef1",
+    "occurrences": 1
+  },
+  {
+    "value": "#f4f5f8",
+    "occurrences": 1
+  },
+  {
+    "value": "#000000",
+    "occurrences": 1
+  },
+  {
+    "value": "#6e7785",
+    "occurrences": 1
+  },
+  {
+    "value": "#161b3d",
+    "occurrences": 1
+  },
+  {
+    "value": "#6610f2",
+    "occurrences": 1
+  },
+  {
+    "value": "#6f42c1",
+    "occurrences": 1
+  },
+  {
+    "value": "#fd7e14",
+    "occurrences": 1
+  },
+  {
+    "value": "#20c997",
+    "occurrences": 1
+  },
+  {
+    "value": "#052c65",
+    "occurrences": 1
+  },
+  {
+    "value": "#2b2f32",
+    "occurrences": 1
+  },
+  {
+    "value": "#0a3622",
+    "occurrences": 1
+  },
+  {
+    "value": "#055160",
+    "occurrences": 1
+  },
+  {
+    "value": "#58151c",
+    "occurrences": 1
+  },
+  {
+    "value": "#fcfcfd",
+    "occurrences": 1
+  },
+  {
+    "value": "#9ec5fe",
+    "occurrences": 1
+  },
+  {
+    "value": "#c4c8cb",
+    "occurrences": 1
+  },
+  {
+    "value": "#a3cfbb",
+    "occurrences": 1
+  },
+  {
+    "value": "#9eeaf9",
+    "occurrences": 1
+  },
+  {
+    "value": "#ffe69c",
+    "occurrences": 1
+  },
+  {
+    "value": "#f1aeb5",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(255, 255, 255, 0)",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(33, 37, 41, .75)",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(33, 37, 41, .5)",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(0, 0, 0, .15)",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(222, 226, 230, .75)",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(222, 226, 230, .5)",
+    "occurrences": 1
+  },
+  {
+    "value": "#2b3035",
+    "occurrences": 1
+  },
+  {
+    "value": "#a7acb1",
+    "occurrences": 1
+  },
+  {
+    "value": "#6edff6",
+    "occurrences": 1
+  },
+  {
+    "value": "#ffda6a",
+    "occurrences": 1
+  },
+  {
+    "value": "#031633",
+    "occurrences": 1
+  },
+  {
+    "value": "#161719",
+    "occurrences": 1
+  },
+  {
+    "value": "#051b11",
+    "occurrences": 1
+  },
+  {
+    "value": "#032830",
+    "occurrences": 1
+  },
+  {
+    "value": "#332701",
+    "occurrences": 1
+  },
+  {
+    "value": "#2c0b0e",
+    "occurrences": 1
+  },
+  {
+    "value": "#1a1d20",
+    "occurrences": 1
+  },
+  {
+    "value": "#084298",
+    "occurrences": 1
+  },
+  {
+    "value": "#41464b",
+    "occurrences": 1
+  },
+  {
+    "value": "#0f5132",
+    "occurrences": 1
+  },
+  {
+    "value": "#087990",
+    "occurrences": 1
+  },
+  {
+    "value": "#997404",
+    "occurrences": 1
+  },
+  {
+    "value": "#842029",
+    "occurrences": 1
+  },
+  {
+    "value": "#8bb9fe",
+    "occurrences": 1
+  },
+  {
+    "value": "#e685b5",
+    "occurrences": 1
+  },
+  {
+    "value": "#a6b5cc",
+    "occurrences": 1
+  },
+  {
+    "value": "#c5d7f2",
+    "occurrences": 1
+  },
+  {
+    "value": "#bacbe6",
+    "occurrences": 1
+  },
+  {
+    "value": "#bfd1ec",
+    "occurrences": 1
+  },
+  {
+    "value": "#b5b6b7",
+    "occurrences": 1
+  },
+  {
+    "value": "#d7d8da",
+    "occurrences": 1
+  },
+  {
+    "value": "#cbccce",
+    "occurrences": 1
+  },
+  {
+    "value": "#d1d2d4",
+    "occurrences": 1
+  },
+  {
+    "value": "#a7b9b1",
+    "occurrences": 1
+  },
+  {
+    "value": "#c7dbd2",
+    "occurrences": 1
+  },
+  {
+    "value": "#bcd0c7",
+    "occurrences": 1
+  },
+  {
+    "value": "#c1d6cc",
+    "occurrences": 1
+  },
+  {
+    "value": "#a6c3ca",
+    "occurrences": 1
+  },
+  {
+    "value": "#c5e8ef",
+    "occurrences": 1
+  },
+  {
+    "value": "#badce3",
+    "occurrences": 1
+  },
+  {
+    "value": "#bfe2e9",
+    "occurrences": 1
+  },
+  {
+    "value": "#ccc2a4",
+    "occurrences": 1
+  },
+  {
+    "value": "#f2e7c3",
+    "occurrences": 1
+  },
+  {
+    "value": "#e6dbb9",
+    "occurrences": 1
+  },
+  {
+    "value": "#ece1be",
+    "occurrences": 1
+  },
+  {
+    "value": "#c6acae",
+    "occurrences": 1
+  },
+  {
+    "value": "#eccccf",
+    "occurrences": 1
+  },
+  {
+    "value": "#dfc2c4",
+    "occurrences": 1
+  },
+  {
+    "value": "#e5c7ca",
+    "occurrences": 1
+  },
+  {
+    "value": "#ecedee",
+    "occurrences": 1
+  },
+  {
+    "value": "#dfe0e1",
+    "occurrences": 1
+  },
+  {
+    "value": "#e5e6e7",
+    "occurrences": 1
+  },
+  {
+    "value": "#2c3034",
+    "occurrences": 1
+  },
+  {
+    "value": "#323539",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(var(--bs-btn-focus-shadow-rgb)",
+    "occurrences": 1
+  },
+  {
+    "value": "#0b5ed7",
+    "occurrences": 1
+  },
+  {
+    "value": "#0a53be",
+    "occurrences": 1
+  },
+  {
+    "value": "#5c636a",
+    "occurrences": 1
+  },
+  {
+    "value": "#51585e",
+    "occurrences": 1
+  },
+  {
+    "value": "#157347",
+    "occurrences": 1
+  },
+  {
+    "value": "#13653f",
+    "occurrences": 1
+  },
+  {
+    "value": "#31d2f2",
+    "occurrences": 1
+  },
+  {
+    "value": "#3dd5f3",
+    "occurrences": 1
+  },
+  {
+    "value": "#ffca2c",
+    "occurrences": 1
+  },
+  {
+    "value": "#ffcd39",
+    "occurrences": 1
+  },
+  {
+    "value": "#bb2d3b",
+    "occurrences": 1
+  },
+  {
+    "value": "#a52834",
+    "occurrences": 1
+  },
+  {
+    "value": "#d3d4d5",
+    "occurrences": 1
+  },
+  {
+    "value": "#babbbc",
+    "occurrences": 1
+  },
+  {
+    "value": "#424649",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(255, 255, 255, .55)",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(255, 255, 255, .75)",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(255, 255, 255, .25)",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(255, 255, 255, .1)",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(0,0,0,.8)",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(var(--bs-secondary-bg-rgb)",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(var(--bs-tertiary-bg-rgb)",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(0, 0, 0, .4)",
+    "occurrences": 1
+  },
+  {
+    "value": "#f5f9ff",
+    "occurrences": 1
+  },
+  {
+    "value": "#d0e1fd",
+    "occurrences": 1
+  },
+  {
+    "value": "#abc9fb",
+    "occurrences": 1
+  },
+  {
+    "value": "#85b2f9",
+    "occurrences": 1
+  },
+  {
+    "value": "#609af8",
+    "occurrences": 1
+  },
+  {
+    "value": "#3b82f6",
+    "occurrences": 1
+  },
+  {
+    "value": "#326fd1",
+    "occurrences": 1
+  },
+  {
+    "value": "#295bac",
+    "occurrences": 1
+  },
+  {
+    "value": "#204887",
+    "occurrences": 1
+  },
+  {
+    "value": "#183462",
+    "occurrences": 1
+  },
+  {
+    "value": "#f4fcf7",
+    "occurrences": 1
+  },
+  {
+    "value": "#caf1d8",
+    "occurrences": 1
+  },
+  {
+    "value": "#a0e6ba",
+    "occurrences": 1
+  },
+  {
+    "value": "#76db9b",
+    "occurrences": 1
+  },
+  {
+    "value": "#4cd07d",
+    "occurrences": 1
+  },
+  {
+    "value": "#1da750",
+    "occurrences": 1
+  },
+  {
+    "value": "#188a42",
+    "occurrences": 1
+  },
+  {
+    "value": "#136c34",
+    "occurrences": 1
+  },
+  {
+    "value": "#0e4f26",
+    "occurrences": 1
+  },
+  {
+    "value": "#fefbf3",
+    "occurrences": 1
+  },
+  {
+    "value": "#faedc4",
+    "occurrences": 1
+  },
+  {
+    "value": "#f6de95",
+    "occurrences": 1
+  },
+  {
+    "value": "#f2d066",
+    "occurrences": 1
+  },
+  {
+    "value": "#eec137",
+    "occurrences": 1
+  },
+  {
+    "value": "#eab308",
+    "occurrences": 1
+  },
+  {
+    "value": "#c79807",
+    "occurrences": 1
+  },
+  {
+    "value": "#a47d06",
+    "occurrences": 1
+  },
+  {
+    "value": "#816204",
+    "occurrences": 1
+  },
+  {
+    "value": "#5e4803",
+    "occurrences": 1
+  },
+  {
+    "value": "#f3fbfd",
+    "occurrences": 1
+  },
+  {
+    "value": "#c3edf5",
+    "occurrences": 1
+  },
+  {
+    "value": "#94e0ed",
+    "occurrences": 1
+  },
+  {
+    "value": "#65d2e4",
+    "occurrences": 1
+  },
+  {
+    "value": "#35c4dc",
+    "occurrences": 1
+  },
+  {
+    "value": "#06b6d4",
+    "occurrences": 1
+  },
+  {
+    "value": "#059bb4",
+    "occurrences": 1
+  },
+  {
+    "value": "#047f94",
+    "occurrences": 1
+  },
+  {
+    "value": "#036475",
+    "occurrences": 1
+  },
+  {
+    "value": "#024955",
+    "occurrences": 1
+  },
+  {
+    "value": "#fef6fa",
+    "occurrences": 1
+  },
+  {
+    "value": "#fad3e7",
+    "occurrences": 1
+  },
+  {
+    "value": "#f7b0d3",
+    "occurrences": 1
+  },
+  {
+    "value": "#f38ec0",
+    "occurrences": 1
+  },
+  {
+    "value": "#f06bac",
+    "occurrences": 1
+  },
+  {
+    "value": "#ec4899",
+    "occurrences": 1
+  },
+  {
+    "value": "#c93d82",
+    "occurrences": 1
+  },
+  {
+    "value": "#a5326b",
+    "occurrences": 1
+  },
+  {
+    "value": "#822854",
+    "occurrences": 1
+  },
+  {
+    "value": "#5e1d3d",
+    "occurrences": 1
+  },
+  {
+    "value": "#f7f7fe",
+    "occurrences": 1
+  },
+  {
+    "value": "#dadafc",
+    "occurrences": 1
+  },
+  {
+    "value": "#bcbdf9",
+    "occurrences": 1
+  },
+  {
+    "value": "#9ea0f6",
+    "occurrences": 1
+  },
+  {
+    "value": "#8183f4",
+    "occurrences": 1
+  },
+  {
+    "value": "#6366f1",
+    "occurrences": 1
+  },
+  {
+    "value": "#5457cd",
+    "occurrences": 1
+  },
+  {
+    "value": "#4547a9",
+    "occurrences": 1
+  },
+  {
+    "value": "#363885",
+    "occurrences": 1
+  },
+  {
+    "value": "#282960",
+    "occurrences": 1
+  },
+  {
+    "value": "#f3fbfb",
+    "occurrences": 1
+  },
+  {
+    "value": "#c7eeea",
+    "occurrences": 1
+  },
+  {
+    "value": "#9ae0d9",
+    "occurrences": 1
+  },
+  {
+    "value": "#6dd3c8",
+    "occurrences": 1
+  },
+  {
+    "value": "#41c5b7",
+    "occurrences": 1
+  },
+  {
+    "value": "#14b8a6",
+    "occurrences": 1
+  },
+  {
+    "value": "#119c8d",
+    "occurrences": 1
+  },
+  {
+    "value": "#0e8174",
+    "occurrences": 1
+  },
+  {
+    "value": "#0b655b",
+    "occurrences": 1
+  },
+  {
+    "value": "#084a42",
+    "occurrences": 1
+  },
+  {
+    "value": "#fff8f3",
+    "occurrences": 1
+  },
+  {
+    "value": "#feddc7",
+    "occurrences": 1
+  },
+  {
+    "value": "#fcc39b",
+    "occurrences": 1
+  },
+  {
+    "value": "#fba86f",
+    "occurrences": 1
+  },
+  {
+    "value": "#fa8e42",
+    "occurrences": 1
+  },
+  {
+    "value": "#d46213",
+    "occurrences": 1
+  },
+  {
+    "value": "#ae510f",
+    "occurrences": 1
+  },
+  {
+    "value": "#893f0c",
+    "occurrences": 1
+  },
+  {
+    "value": "#642e09",
+    "occurrences": 1
+  },
+  {
+    "value": "#f7f8f9",
+    "occurrences": 1
+  },
+  {
+    "value": "#dadee3",
+    "occurrences": 1
+  },
+  {
+    "value": "#bcc3cd",
+    "occurrences": 1
+  },
+  {
+    "value": "#9fa9b7",
+    "occurrences": 1
+  },
+  {
+    "value": "#818ea1",
+    "occurrences": 1
+  },
+  {
+    "value": "#556376",
+    "occurrences": 1
+  },
+  {
+    "value": "#465161",
+    "occurrences": 1
+  },
+  {
+    "value": "#37404c",
+    "occurrences": 1
+  },
+  {
+    "value": "#282e38",
+    "occurrences": 1
+  },
+  {
+    "value": "#fbf7ff",
+    "occurrences": 1
+  },
+  {
+    "value": "#ead6fd",
+    "occurrences": 1
+  },
+  {
+    "value": "#dab6fc",
+    "occurrences": 1
+  },
+  {
+    "value": "#c996fa",
+    "occurrences": 1
+  },
+  {
+    "value": "#b975f9",
+    "occurrences": 1
+  },
+  {
+    "value": "#8f48d2",
+    "occurrences": 1
+  },
+  {
+    "value": "#763cad",
+    "occurrences": 1
+  },
+  {
+    "value": "#5c2f88",
+    "occurrences": 1
+  },
+  {
+    "value": "#432263",
+    "occurrences": 1
+  },
+  {
+    "value": "#fff5f5",
+    "occurrences": 1
+  },
+  {
+    "value": "#ffd0ce",
+    "occurrences": 1
+  },
+  {
+    "value": "#ffaca7",
+    "occurrences": 1
+  },
+  {
+    "value": "#ff8780",
+    "occurrences": 1
+  },
+  {
+    "value": "#ff6259",
+    "occurrences": 1
+  },
+  {
+    "value": "#ff3d32",
+    "occurrences": 1
+  },
+  {
+    "value": "#d9342b",
+    "occurrences": 1
+  },
+  {
+    "value": "#b32b23",
+    "occurrences": 1
+  },
+  {
+    "value": "#8c221c",
+    "occurrences": 1
+  },
+  {
+    "value": "#661814",
+    "occurrences": 1
+  },
+  {
+    "value": "#f3fcf9",
+    "occurrences": 1
+  },
+  {
+    "value": "#c6eee1",
+    "occurrences": 1
+  },
+  {
+    "value": "#98e1c9",
+    "occurrences": 1
+  },
+  {
+    "value": "#6bd4b1",
+    "occurrences": 1
+  },
+  {
+    "value": "#3dc699",
+    "occurrences": 1
+  },
+  {
+    "value": "#0e9d6e",
+    "occurrences": 1
+  },
+  {
+    "value": "#0b825a",
+    "occurrences": 1
+  },
+  {
+    "value": "#096647",
+    "occurrences": 1
+  },
+  {
+    "value": "#064a34",
+    "occurrences": 1
+  },
+  {
+    "value": "#ff0",
+    "occurrences": 1
+  },
+  {
+    "value": "#0f0",
+    "occurrences": 1
+  },
+  {
+    "value": "#0ff",
+    "occurrences": 1
+  },
+  {
+    "value": "#00f",
+    "occurrences": 1
+  },
+  {
+    "value": "#f0f",
+    "occurrences": 1
+  },
+  {
+    "value": "#323232",
+    "occurrences": 1
+  },
+  {
+    "value": "#191919",
+    "occurrences": 1
+  },
+  {
+    "value": "#79f1b8",
+    "occurrences": 1
+  },
+  {
+    "value": "#c1c1c1",
+    "occurrences": 1
+  },
+  {
+    "value": "#000000b3",
+    "occurrences": 1
+  },
+  {
+    "value": "#f59e0b",
+    "occurrences": 1
+  },
+  {
+    "value": "#71f3c8",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(255, 255, 255, .62)",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(255, 255, 255, .8)",
+    "occurrences": 1
+  },
+  {
+    "value": "#263247",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(53, 53, 66, .88)",
+    "occurrences": 1
+  },
+  {
+    "value": "rgba(132, 132, 145, .25)",
+    "occurrences": 1
+  }
+]

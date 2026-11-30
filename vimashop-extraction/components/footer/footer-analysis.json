@@ -1,0 +1,195 @@
+{
+  "cls": "ft-footer",
+  "rect": {
+    "w": 1225.6,
+    "h": 529.8,
+    "y": 6073.3
+  },
+  "backgroundColor": "rgba(0, 0, 0, 0)",
+  "color": "rgb(33, 37, 41)",
+  "paddingTop": "0px",
+  "paddingBottom": "0px",
+  "cols": [
+    {
+      "cls": "ft-wrap",
+      "rect": {
+        "w": 1225.6,
+        "h": 529.8
+      },
+      "bg": "rgba(0, 0, 0, 0)"
+    }
+  ],
+  "headings": [
+    {
+      "text": "فروشگاه اینترنتی ویماشاپ",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "text": "همراه با ما",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "text": "دسترسی سریع",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "text": "راهنمای فروشگاه",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "text": "در خبرنامه عضو شوید",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "text": "مجوز های فروشگاه",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(0, 0, 0)"
+    }
+  ],
+  "links": [
+    {
+      "text": "0211234567",
+      "href": "tel:0211234567"
+    },
+    {
+      "text": "",
+      "href": "https://car.vimascript.ir/"
+    },
+    {
+      "text": "صفحه نخست",
+      "href": "/"
+    },
+    {
+      "text": "مجله",
+      "href": "/blog"
+    },
+    {
+      "text": "فروشنده شوید",
+      "href": "/auth/seller/register"
+    },
+    {
+      "text": "قوانین و شرایط",
+      "href": "/page/terms"
+    },
+    {
+      "text": "راهنمای فروشندگان",
+      "href": "/page/seller-guide"
+    },
+    {
+      "text": "فروشنده شوید",
+      "href": "/auth/seller/register"
+    },
+    {
+      "text": "راهنمای فروشندگان",
+      "href": "/page/seller-guide"
+    },
+    {
+      "text": "قوانین و شرایط",
+      "href": "/page/terms"
+    },
+    {
+      "text": "پنل فروشندگان",
+      "href": "/seller/dashboard"
+    },
+    {
+      "text": "راهنمای فروشندگان",
+      "href": "/page/seller-guide"
+    },
+    {
+      "text": "قوانین و شرایط",
+      "href": "/page/terms"
+    },
+    {
+      "text": "تماس با ما",
+      "href": "/form/contact-us"
+    },
+    {
+      "text": "راهنمای خرید فروشگاه",
+      "href": "/salam"
+    },
+    {
+      "text": "ویماشاپ",
+      "href": "/"
+    },
+    {
+      "text": "",
+      "href": "https://instagram.com/vimashop"
+    },
+    {
+      "text": "",
+      "href": "https://telegram.org/vimashop"
+    },
+    {
+      "text": "",
+      "href": "https://x.com/vimashop"
+    },
+    {
+      "text": "",
+      "href": "https://facebook.com/vimashop"
+    }
+  ],
+  "imgs": [
+    {
+      "src": "https://car.vimascript.ir/media/library/2025-01-11/1/file.1736631603.77232.webp",
+      "alt": "فروشگاه اینترنتی ویماشاپ",
+      "w": 132,
+      "h": 40,
+      "natural": {
+        "w": 330,
+        "h": 100
+      }
+    },
+    {
+      "src": "https://car.vimascript.ir/img/temp/01.png",
+      "alt": "نماد مجوز",
+      "w": 70,
+      "h": 70,
+      "natural": {
+        "w": 150,
+        "h": 150
+      }
+    },
+    {
+      "src": "https://car.vimascript.ir/img/temp/02.png",
+      "alt": "نماد مجوز",
+      "w": 70,
+      "h": 70,
+      "natural": {
+        "w": 150,
+        "h": 150
+      }
+    },
+    {
+      "src": "https://car.vimascript.ir/img/temp/03.png",
+      "alt": "نماد مجوز",
+      "w": 70,
+      "h": 70,
+      "natural": {
+        "w": 150,
+        "h": 150
+      }
+    }
+  ],
+  "socialIcons": [
+    {
+      "href": "https://instagram.com/vimashop",
+      "cls": ""
+    },
+    {
+      "href": "https://telegram.org/vimashop",
+      "cls": ""
+    }
+  ],
+  "text": "0211234567روز های شنبه تا چهارشنبه از ساعت 8 الی 17 و روز پنجشنبه ساعت 8 الی 12فروشگاه اینترنتی ویماشاپلورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است، و برای شرایط فعلی تکنولوژی مورد نیاز، و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد، کتابهای زیادی در شصت و سه درصد گذشته حال و آینده، شناخت فراوان جامعه و متخصصان را می طلبد، تا با نرم افزارها شناخت بیشتری را برای طراحان رایانه ای علی الخصوص طراحان خلاقی، و فرهنگ پیشرو در زبان فارسی ایجاد کرد.بیشتر نشانی: ارومیه خیابان رسالت مجتمع عرشیا واحد 119 اداریهمراه با ماصفحه نخستمجلهفروشنده شویدقوانین و شرایطراهنمای فروشندگاندسترسی سریعفروشنده شویدراهنمای فروشندگانقوانین و شرایطپنل فروشندگانراهنمای فروشگاهراهنمای فروشندگانقوانین و شرایطتماس با ماراهنمای خرید فروشگاهدر خبرنامه عضو شویدعضویت مجوز های فروشگاهتمامی حقوق برای ویماشاپ محفوظ است - توسعه توسط ویماشاپ"
+}

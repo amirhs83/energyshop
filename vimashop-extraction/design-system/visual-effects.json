@@ -1,0 +1,142 @@
+{
+  "borderRadii": [
+    {
+      "element": "ورودی جست‌وجو",
+      "borderRadius": "15px"
+    },
+    {
+      "element": "دکمه عمومی",
+      "borderRadius": "14px"
+    },
+    {
+      "element": "لینک فوتر",
+      "borderRadius": "22px"
+    }
+  ],
+  "animations": [
+    {
+      "name": "jdpOpenAnimation",
+      "file": "source/stylesheets/jalalidatepicker-CnkDDczl.css"
+    },
+    {
+      "name": "jdpOpenAnimationMobile",
+      "file": "source/stylesheets/jalalidatepicker-CnkDDczl.css"
+    },
+    {
+      "name": "swiper-preloader-spin",
+      "file": "source/stylesheets/swiper-bundle-DrFcrWHL.css"
+    },
+    {
+      "name": "cube",
+      "file": "source/stylesheets/app-BMvuqEMP.css"
+    },
+    {
+      "name": "arrow",
+      "file": "source/stylesheets/app-BMvuqEMP.css"
+    },
+    {
+      "name": "arrow-btn",
+      "file": "source/stylesheets/app-BMvuqEMP.css"
+    },
+    {
+      "name": "circleLoop",
+      "file": "source/stylesheets/app-BMvuqEMP.css"
+    },
+    {
+      "name": "skeleton-loading",
+      "file": "source/stylesheets/app-BMvuqEMP.css"
+    },
+    {
+      "name": "skeleton-loading-dark",
+      "file": "source/stylesheets/app-BMvuqEMP.css"
+    },
+    {
+      "name": "skeleton-loading-super-dark",
+      "file": "source/stylesheets/app-BMvuqEMP.css"
+    },
+    {
+      "name": "spin",
+      "file": "source/stylesheets/app-BMvuqEMP.css"
+    },
+    {
+      "name": "blink",
+      "file": "source/stylesheets/app-BMvuqEMP.css"
+    },
+    {
+      "name": "supportPulse",
+      "file": "source/stylesheets/app-BMvuqEMP.css"
+    },
+    {
+      "name": "supportGlow",
+      "file": "source/stylesheets/app-BMvuqEMP.css"
+    },
+    {
+      "name": "pulseRing",
+      "file": "source/stylesheets/app-BMvuqEMP.css"
+    },
+    {
+      "name": "iconGentle",
+      "file": "source/stylesheets/app-BMvuqEMP.css"
+    },
+    {
+      "name": "progress-bar-stripes",
+      "file": "app-D-EwCfbR.css"
+    },
+    {
+      "name": "spinner-border",
+      "file": "app-D-EwCfbR.css"
+    },
+    {
+      "name": "spinner-grow",
+      "file": "app-D-EwCfbR.css"
+    },
+    {
+      "name": "placeholder-glow",
+      "file": "app-D-EwCfbR.css"
+    },
+    {
+      "name": "placeholder-wave",
+      "file": "app-D-EwCfbR.css"
+    },
+    {
+      "name": "p-component-overlay-enter-animation",
+      "file": "app-D-EwCfbR.css"
+    },
+    {
+      "name": "p-component-overlay-leave-animation",
+      "file": "app-D-EwCfbR.css"
+    },
+    {
+      "name": "dash-frame",
+      "file": "app-D-EwCfbR.css"
+    },
+    {
+      "name": "p-progressbar-indeterminate-anim",
+      "file": "app-D-EwCfbR.css"
+    },
+    {
+      "name": "p-progressbar-indeterminate-anim-short",
+      "file": "app-D-EwCfbR.css"
+    },
+    {
+      "name": "p-progress-spinner-rotate",
+      "file": "app-D-EwCfbR.css"
+    },
+    {
+      "name": "p-progress-spinner-dash",
+      "file": "app-D-EwCfbR.css"
+    },
+    {
+      "name": "p-progress-spinner-color",
+      "file": "app-D-EwCfbR.css"
+    },
+    {
+      "name": "ripple",
+      "file": "app-D-EwCfbR.css"
+    },
+    {
+      "name": "p-skeleton-animation",
+      "file": "app-D-EwCfbR.css"
+    }
+  ]
+}

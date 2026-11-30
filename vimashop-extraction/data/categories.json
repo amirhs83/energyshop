@@ -1,0 +1,66 @@
+{
+  "note": "دسته‌بندی‌های اسلایدر دسته‌بندی + سکشن لوازم مصرفی",
+  "count": 10,
+  "items": [
+    {
+      "text": "لوازم مصرفی خودرو",
+      "src": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736692318.70567.webp",
+      "href": "https://car.vimascript.ir/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D9%85%D8%B5%D8%B1%D9%81%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88",
+      "cls": "swiper-slide swiper-slide-active"
+    },
+    {
+      "text": "لوازم یدکی خودرو",
+      "src": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736692832.27250.webp",
+      "href": "https://car.vimascript.ir/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%DB%8C%D8%AF%DA%A9%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88",
+      "cls": "swiper-slide swiper-slide-next"
+    },
+    {
+      "text": "لوازم صوتی و تصویری",
+      "src": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736693475.55489.webp",
+      "href": "https://car.vimascript.ir/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D8%B5%D9%88%D8%AA%DB%8C-%D9%88-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%DB%8C",
+      "cls": "swiper-slide"
+    },
+    {
+      "text": "لوازم جانبی خودرو",
+      "src": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736693911.37304.webp",
+      "href": "https://car.vimascript.ir/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D8%AC%D8%A7%D9%86%D8%A8%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88",
+      "cls": "swiper-slide"
+    },
+    {
+      "text": "لوازم تزئینی خودرو",
+      "src": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736694290.47741.webp",
+      "href": "https://car.vimascript.ir/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D8%AA%D8%B2%D8%A6%DB%8C%D9%86%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88",
+      "cls": "swiper-slide"
+    },
+    {
+      "text": "چراغ خودرو",
+      "src": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736695480.47726.webp",
+      "href": "https://car.vimascript.ir/products?cat=%DA%86%D8%B1%D8%A7%D8%BA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88",
+      "cls": "swiper-slide"
+    },
+    {
+      "text": "لاستیک و رینک",
+      "src": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736695649.95983.webp",
+      "href": "https://car.vimascript.ir/products?cat=%D9%84%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9-%D9%88-%D8%B1%DB%8C%D9%86%DA%A9",
+      "cls": "swiper-slide"
+    },
+    {
+      "text": "لوازم موتور",
+      "src": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736695897.94864.webp",
+      "href": "https://car.vimascript.ir/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D9%85%D9%88%D8%AA%D9%88%D8%B1",
+      "cls": "swiper-slide"
+    },
+    {
+      "text": "لوازم جلوبندی",
+      "src": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736696287.10202.webp",
+      "href": "https://car.vimascript.ir/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D8%AC%D9%84%D9%88%D8%A8%D9%86%D8%AF%DB%8C",
+      "cls": "swiper-slide"
+    },
+    {
+      "text": "لوازم مکانیکی",
+      "src": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736696524.43615.webp",
+      "href": "https://car.vimascript.ir/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D9%85%DA%A9%D8%A7%D9%86%DB%8C%DA%A9%DB%8C",
+      "cls": "swiper-slide"
+    }
+  ]
+}

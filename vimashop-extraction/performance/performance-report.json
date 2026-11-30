@@ -1,0 +1,54 @@
+{
+  "measuredAt": "2026-11-30T14:40:21.360Z",
+  "viewport": "1920x1080, DPR 1, fresh context",
+  "network": "sandbox outbound",
+  "wallClock": {
+    "domLoadedMs": 4654,
+    "networkIdleMs": 7388
+  },
+  "navigationTiming": {
+    "dns": 279.5,
+    "tcp": 119.9,
+    "ttfb": 4166.9,
+    "htmlDownload": 362.3,
+    "domInteractive": 4531.3,
+    "domContentLoaded": 4651.4,
+    "loadEvent": 4669.1,
+    "transferSize": 53729
+  },
+  "paint": [
+    {
+      "name": "first-paint",
+      "time": 4412
+    },
+    {
+      "name": "first-contentful-paint",
+      "time": 4892
+    }
+  ],
+  "resources": {
+    "count": 125,
+    "byInitiatorType": {
+      "link": 16,
+      "script": 33,
+      "css": 10,
+      "img": 66
+    },
+    "totalTransferBytes": 2822860,
+    "scripts": 5,
+    "stylesheets": 16,
+    "iframes": 0
+  },
+  "images": {
+    "total": 221,
+    "lazy": 205,
+    "eager": 0,
+    "noLoadingAttr": 0,
+    "complete": 184
+  },
+  "cumulativeLayoutShift": 0.2749,
+  "notes": [
+    "سایت با چالش کوکی JS شروع می‌شود (_dgjsc) سپس reload انجام می‌شود؛ این رفتار بخشی از Load اولیه است.",
+    "اعداد Performance به شبکه sandbox وابسته‌اند؛ برای مقایسه باید در شرایط یکسان تکرار شود."
+  ]
+}

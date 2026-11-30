@@ -1,0 +1,77 @@
+{
+  "source": "min-width media queries استخراج‌شده از فایل‌های CSS واقعی (شامل هر دو فایل app css)",
+  "breakpoints": [
+    {
+      "px": 0,
+      "ruleCount": 1
+    },
+    {
+      "px": 120,
+      "ruleCount": 11
+    },
+    {
+      "px": 320,
+      "ruleCount": 4
+    },
+    {
+      "px": 350,
+      "ruleCount": 1
+    },
+    {
+      "px": 390,
+      "ruleCount": 2
+    },
+    {
+      "px": 400,
+      "ruleCount": 1
+    },
+    {
+      "px": 450,
+      "ruleCount": 1
+    },
+    {
+      "px": 480,
+      "ruleCount": 1
+    },
+    {
+      "px": 540,
+      "ruleCount": 1
+    },
+    {
+      "px": 576,
+      "ruleCount": 13
+    },
+    {
+      "px": 600,
+      "ruleCount": 1
+    },
+    {
+      "px": 768,
+      "ruleCount": 20
+    },
+    {
+      "px": 992,
+      "ruleCount": 16
+    },
+    {
+      "px": 993,
+      "ruleCount": 1
+    },
+    {
+      "px": 1150,
+      "ruleCount": 1
+    },
+    {
+      "px": 1200,
+      "ruleCount": 21
+    },
+    {
+      "px": 1300,
+      "ruleCount": 1
+    },
+    {
+      "px": 1400,
+      "ruleCount": 8
+    }
+  ]
+}

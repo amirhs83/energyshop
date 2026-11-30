@@ -1,0 +1,1732 @@
+{
+  "extractedAt": "2026-11-30T14:39:29.955Z",
+  "source": "https://car.vimascript.ir/",
+  "totalUnique": 88,
+  "items": [
+    {
+      "group": "logo",
+      "url": "https://car.vimascript.ir/media/library/2025-01-11/1/file.1736631603.77232.webp",
+      "alt": "فروشگاه اینترنتی ویماشاپ",
+      "natural": {
+        "w": 330,
+        "h": 100
+      },
+      "rendered": {
+        "w": 125.4,
+        "h": 38
+      },
+      "contextCls": "",
+      "href": "https://car.vimascript.ir/",
+      "downloaded": {
+        "file": "assets/logos/file.1736631603.77232.webp",
+        "bytes": 2652,
+        "sha256": "eec7090737aecfbfccb1dc1598cff02864dbabe096ac1a1a3979dc8fd2b945e2"
+      }
+    },
+    {
+      "group": "logo",
+      "url": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736704448.36439.webp",
+      "alt": "کمپرسور هوا فندکی کنزاکس مدل 5417",
+      "natural": {
+        "w": 800,
+        "h": 800
+      },
+      "rendered": {
+        "w": 0,
+        "h": 0
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/logos/file.1736704448.36439.webp",
+        "bytes": 18622,
+        "sha256": "bcca438e082a18a6684943c512019cbad1ee260dab8c4adab855110bcd1b5b2b"
+      }
+    },
+    {
+      "group": "logo",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736800627.32736.webp",
+      "alt": "دریل کنزاکس مدل KED-150",
+      "natural": {
+        "w": 800,
+        "h": 800
+      },
+      "rendered": {
+        "w": 0,
+        "h": 0
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/logos/file.1736800627.32736.webp",
+        "bytes": 17046,
+        "sha256": "78b8305e194df9bbd46dff80b508ab908327e83f90ee3c2d927679c256685d99"
+      }
+    },
+    {
+      "group": "logo",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736763925.55473.webp",
+      "alt": "چراغ خطر عقب چپ گروه پژوهش صنعت مدرن کد L1 مناسب برای دنا",
+      "natural": {
+        "w": 600,
+        "h": 600
+      },
+      "rendered": {
+        "w": 0,
+        "h": 0
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/logos/file.1736763925.55473.webp",
+        "bytes": 9394,
+        "sha256": "95948513f49fdd6a34e5f3abb32ab7de93d33b819caf15c81146cbdf775bfb44"
+      }
+    },
+    {
+      "group": "logo",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736801171.44215.webp",
+      "alt": "سمپاش کنزاکس مدل KPS-102 حجم 2 لیتر",
+      "natural": {
+        "w": 800,
+        "h": 800
+      },
+      "rendered": {
+        "w": 0,
+        "h": 0
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/logos/file.1736801171.44215.webp",
+        "bytes": 15648,
+        "sha256": "85ed5f2e7a2ea29c4dbeec5de8e87144ebef0d748395b149a24e7be0971fdd2f"
+      }
+    },
+    {
+      "group": "logo",
+      "url": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736708594.81208.webp",
+      "alt": "روغن موتور مدل پاور پلاس سوپر 10w40 SJ حجم 4 لیتر",
+      "natural": {
+        "w": 800,
+        "h": 800
+      },
+      "rendered": {
+        "w": 0,
+        "h": 0
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/logos/file.1736708594.81208.webp",
+        "bytes": 16702,
+        "sha256": "d3e2b3f07810198fd1b1d8bd5f5fdb1e8ea95daa60678ff48ae12af8af613a57"
+      }
+    },
+    {
+      "group": "logo",
+      "url": "https://car.vimascript.ir/media/library/2025-01-14/4/file.1736850732.24344.webp",
+      "alt": "پمپ هیدرولیک فرمان دیناپارت کد 103011 مناسب برای پژو 405 و سمند",
+      "natural": {
+        "w": 800,
+        "h": 800
+      },
+      "rendered": {
+        "w": 0,
+        "h": 0
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/logos/file.1736850732.24344.webp",
+        "bytes": 16840,
+        "sha256": "5e368959db7c3d0d77105c1dba4e48a8681e9b4d596840de7ae984c0c927f7a0"
+      }
+    },
+    {
+      "group": "logo",
+      "url": "https://car.vimascript.ir/img/temp/01.png",
+      "alt": "نماد مجوز",
+      "natural": {
+        "w": 150,
+        "h": 150
+      },
+      "rendered": {
+        "w": 70,
+        "h": 70
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/logos/01.png",
+        "bytes": 19151,
+        "sha256": "b902afa79f2d6e4c23fec263af9658cb4b1e20da774f6c3d65521498fb39ebc1"
+      }
+    },
+    {
+      "group": "logo",
+      "url": "https://car.vimascript.ir/img/temp/02.png",
+      "alt": "نماد مجوز",
+      "natural": {
+        "w": 150,
+        "h": 150
+      },
+      "rendered": {
+        "w": 70,
+        "h": 70
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/logos/02.png",
+        "bytes": 17263,
+        "sha256": "97362e61a570fe0462c42ec1f66bc8e317fe479757eebdba5e613366e07e8e5e"
+      }
+    },
+    {
+      "group": "banner-hero",
+      "url": "https://car.vimascript.ir/media/library/2025-01-14/1/file.1736860214.21292.webp",
+      "alt": "بنر انواع لوازم یدکی خودرو",
+      "natural": {
+        "w": 2880,
+        "h": 600
+      },
+      "rendered": {
+        "w": 0,
+        "h": 0
+      },
+      "contextCls": "d-none",
+      "href": null,
+      "downloaded": {
+        "file": "assets/banners/file.1736860214.21292.webp",
+        "bytes": 32232,
+        "sha256": "c7ad8c1c141c566206d68ba7c682f56dd3265f7b490f6d65939fa7c85418d4ed"
+      }
+    },
+    {
+      "group": "banner-hero",
+      "url": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736700859.41955.webp",
+      "alt": "انواع دریل های برقی و لوازم مکانیکی",
+      "natural": {
+        "w": 2880,
+        "h": 600
+      },
+      "rendered": {
+        "w": 0,
+        "h": 0
+      },
+      "contextCls": "d-none",
+      "href": null,
+      "downloaded": {
+        "file": "assets/banners/file.1736700859.41955.webp",
+        "bytes": 40402,
+        "sha256": "d927824a805a73e30e2e828653b529ebb4394afe9e96b9eb43d31ef3bab25c05"
+      }
+    },
+    {
+      "group": "banner-hero",
+      "url": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736700912.41917.webp",
+      "alt": "تخفیف های یلدایی",
+      "natural": {
+        "w": 2880,
+        "h": 600
+      },
+      "rendered": {
+        "w": 0,
+        "h": 0
+      },
+      "contextCls": "d-none",
+      "href": null,
+      "downloaded": {
+        "file": "assets/banners/file.1736700912.41917.webp",
+        "bytes": 13946,
+        "sha256": "bcb70621f84a62d1a6d29e3ba608eab10add93d74467329b217cd9d27fd60bab"
+      }
+    },
+    {
+      "group": "banner-middle",
+      "url": "https://car.vimascript.ir/media/library/2026-01-21/1/file.1768966309.85371.webp",
+      "alt": "تخفیف نوروزی",
+      "natural": {
+        "w": 2880,
+        "h": 100
+      },
+      "rendered": {
+        "w": 1920,
+        "h": 66.7
+      },
+      "contextCls": "w-100",
+      "href": "/products",
+      "downloaded": {
+        "file": "assets/banners/file.1768966309.85371.webp",
+        "bytes": 10644,
+        "sha256": "2bad812b4655cd83c7a507e37c1183b9f48040937d1035fd30b57c05755c30b0"
+      }
+    },
+    {
+      "group": "banner-middle",
+      "url": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736699119.52020.webp",
+      "alt": "تخفیف های نوروزی جدید - موبایل",
+      "natural": {
+        "w": 7000,
+        "h": 500
+      },
+      "rendered": {
+        "w": 0,
+        "h": 0
+      },
+      "contextCls": "w-100",
+      "href": "/products",
+      "downloaded": {
+        "file": "assets/banners/file.1736699119.52020.webp",
+        "bytes": 27744,
+        "sha256": "885e734772f3f71055c4f8333ceb373086c20b645b6084a39caea0094db3637e"
+      }
+    },
+    {
+      "group": "banner-middle",
+      "url": "https://car.vimascript.ir/media/library/2025-01-14/1/file.1736852801.27717.webp",
+      "alt": "48676786786",
+      "natural": {
+        "w": 1024,
+        "h": 340
+      },
+      "rendered": {
+        "w": 701,
+        "h": 232.8
+      },
+      "contextCls": "shadow-1",
+      "href": null,
+      "downloaded": {
+        "file": "assets/banners/file.1736852801.27717.webp",
+        "bytes": 9440,
+        "sha256": "76b7f8cee5b4bd45d7a18904f2108f5965587cb6f551b479eb66c271f94595f6"
+      }
+    },
+    {
+      "group": "banner-middle",
+      "url": "https://car.vimascript.ir/media/library/2025-01-14/1/file.1736853057.14332.webp",
+      "alt": "لوازم جلو بندی برلیانس h330",
+      "natural": {
+        "w": 1024,
+        "h": 340
+      },
+      "rendered": {
+        "w": 701,
+        "h": 232.8
+      },
+      "contextCls": "shadow-1",
+      "href": null,
+      "downloaded": {
+        "file": "assets/banners/file.1736853057.14332.webp",
+        "bytes": 8192,
+        "sha256": "afcadf2b033821b186341e8c54bcb3ea009e6119d235144e508c67743df5cc51"
+      }
+    },
+    {
+      "group": "banner-middle",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736792469.35879.webp",
+      "alt": "بنر 5485",
+      "natural": {
+        "w": 2500,
+        "h": 172
+      },
+      "rendered": {
+        "w": 1434,
+        "h": 98.7
+      },
+      "contextCls": "shadow-1 d-none d-sm-block",
+      "href": null,
+      "downloaded": {
+        "file": "assets/banners/file.1736792469.35879.webp",
+        "bytes": 22298,
+        "sha256": "eda85aefa77d55c89787a03fdb95b03d5112d04091802974dbba2b2efa1a68ff"
+      }
+    },
+    {
+      "group": "banner-middle",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736799203.62414.webp",
+      "alt": "بنر خرید یدکی از 548",
+      "natural": {
+        "w": 0,
+        "h": 0
+      },
+      "rendered": {
+        "w": 0,
+        "h": 0
+      },
+      "contextCls": "shadow-1 d-block d-sm-none",
+      "href": null,
+      "downloaded": {
+        "file": "assets/banners/file.1736799203.62414.webp",
+        "bytes": 12464,
+        "sha256": "58b50f7365a7db4799780279eb7adfd9547b0c48e1a3f1ef3731aed4b4b35b4e"
+      }
+    },
+    {
+      "group": "product",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736763925.55473.webp",
+      "alt": "چراغ خطر عقب چپ گروه پژوهش صنعت مدرن کد L1 مناسب برای دنا",
+      "natural": {
+        "w": 600,
+        "h": 600
+      },
+      "rendered": {
+        "w": 60,
+        "h": 60
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736763925.55473.webp",
+        "bytes": 9394,
+        "sha256": "95948513f49fdd6a34e5f3abb32ab7de93d33b819caf15c81146cbdf775bfb44"
+      }
+    },
+    {
+      "group": "product",
+      "url": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736710666.43273.webp",
+      "alt": "روغن موتور خودرو زادو مدل 20W50-SM-16000 EXTERA POWER حجم 5 لیتر",
+      "natural": {
+        "w": 800,
+        "h": 800
+      },
+      "rendered": {
+        "w": 60,
+        "h": 60
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736710666.43273.webp",
+        "bytes": 25126,
+        "sha256": "e0c896232cef838c93a67786ba3c520d663e53285e0d1fa2f6832775bf64e1c6"
+      }
+    },
+    {
+      "group": "product",
+      "url": "https://car.vimascript.ir/media/library/2025-01-14/4/file.1736850732.24344.webp",
+      "alt": "پمپ هیدرولیک فرمان دیناپارت کد 103011 مناسب برای پژو 405 و سمند",
+      "natural": {
+        "w": 800,
+        "h": 800
+      },
+      "rendered": {
+        "w": 60,
+        "h": 60
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736850732.24344.webp",
+        "bytes": 16840,
+        "sha256": "5e368959db7c3d0d77105c1dba4e48a8681e9b4d596840de7ae984c0c927f7a0"
+      }
+    },
+    {
+      "group": "product",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736781288.52956.webp",
+      "alt": "لامپ هدلایت خودرو کانپکس مدل M8 H7 بسته 2 عددی",
+      "natural": {
+        "w": 760,
+        "h": 760
+      },
+      "rendered": {
+        "w": 60,
+        "h": 60
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736781288.52956.webp",
+        "bytes": 16468,
+        "sha256": "ccadf0bf6650f780f997144d0edb11ea19cb98361cea859d7bc6da009704b0d4"
+      }
+    },
+    {
+      "group": "product",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736764235.15130.webp",
+      "alt": "چراغ جلو چپ مدرن مدل MD-28663 مناسب برای دنا پلاس",
+      "natural": {
+        "w": 800,
+        "h": 800
+      },
+      "rendered": {
+        "w": 60,
+        "h": 60
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736764235.15130.webp",
+        "bytes": 20756,
+        "sha256": "6097b7c0a1544381fa0616455596eeb1329160d47683c1ae7207d6fc6e7634ed"
+      }
+    },
+    {
+      "group": "product",
+      "url": "https://car.vimascript.ir/media/library/2025-01-14/3/file.1736850024.72548.webp",
+      "alt": "بلبرینگ چرخ جلو حامد مدل 198 مناسب برای 405 , Pars",
+      "natural": {
+        "w": 800,
+        "h": 800
+      },
+      "rendered": {
+        "w": 60,
+        "h": 60
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736850024.72548.webp",
+        "bytes": 13206,
+        "sha256": "bc3559c9ef6ea65b96fb1b1cd43be397a4eff70111bff1a1564f0adbadd1823c"
+      }
+    },
+    {
+      "group": "product",
+      "url": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736708594.81208.webp",
+      "alt": "روغن موتور مدل پاور پلاس سوپر 10w40 SJ حجم 4 لیتر",
+      "natural": {
+        "w": 800,
+        "h": 800
+      },
+      "rendered": {
+        "w": 60,
+        "h": 60
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736708594.81208.webp",
+        "bytes": 16702,
+        "sha256": "d3e2b3f07810198fd1b1d8bd5f5fdb1e8ea95daa60678ff48ae12af8af613a57"
+      }
+    },
+    {
+      "group": "product",
+      "url": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736710054.23797.webp",
+      "alt": "روغن موتور با کیفیت موتوسل مدل 10W40 SM حجم 4 لیتر",
+      "natural": {
+        "w": 800,
+        "h": 800
+      },
+      "rendered": {
+        "w": 60,
+        "h": 60
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736710054.23797.webp",
+        "bytes": 19272,
+        "sha256": "5fb13024fa20f32b2fac72069e2747d9e0efba9719a450ccf91d96ee730082ed"
+      }
+    },
+    {
+      "group": "product",
+      "url": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736711221.80403.webp",
+      "alt": "روغن موتور خودرو موتوسل مدل Kangaroo Plus SM 10W40 حجم 5 لیتر",
+      "natural": {
+        "w": 800,
+        "h": 800
+      },
+      "rendered": {
+        "w": 70,
+        "h": 70
+      },
+      "contextCls": "product--img shadow-smooth-1",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736711221.80403.webp",
+        "bytes": 15532,
+        "sha256": "d69fb2d4433738475df93d37ab4fbbaae46ef4ff190918f9e1c84dc3f4448495"
+      }
+    },
+    {
+      "group": "product",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736782692.52155.webp",
+      "alt": "هدلایت لامپ خودرو روشا مدل TP1 پایه H3 بسته دو عددی",
+      "natural": {
+        "w": 1000,
+        "h": 1000
+      },
+      "rendered": {
+        "w": 70,
+        "h": 70
+      },
+      "contextCls": "product--img",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736782692.52155.webp",
+        "bytes": 35230,
+        "sha256": "38bdba7089cb00b3cdad23ef2122fb05cf969d5d98b6e87dac8caa2e2c844c09"
+      }
+    },
+    {
+      "group": "product",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736783333.49271.webp",
+      "alt": "هدلایت لامپ خودرو اسمارت مدل M10 PRO پایه H7 بسته دو عددی",
+      "natural": {
+        "w": 800,
+        "h": 800
+      },
+      "rendered": {
+        "w": 70,
+        "h": 70
+      },
+      "contextCls": "product--img",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736783333.49271.webp",
+        "bytes": 29900,
+        "sha256": "8d9b991603a2575503147057f57416b7e036f3386c8f858aaa8edf4597ff2484"
+      }
+    },
+    {
+      "group": "product",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736764562.85996.webp",
+      "alt": "چراغ عقب چپ فن آوران پرتو الوند مدل salimpl مناسب برای پژو پارس ELX",
+      "natural": {
+        "w": 800,
+        "h": 800
+      },
+      "rendered": {
+        "w": 70,
+        "h": 70
+      },
+      "contextCls": "product--img",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736764562.85996.webp",
+        "bytes": 10558,
+        "sha256": "4740e8daf59bb3954d3a127153b953b84c03515670de16841ffa6b40bbad424b"
+      }
+    },
+    {
+      "group": "product",
+      "url": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736682474.76144.webp",
+      "alt": "بنر لیست محصوالات تخفیف دار",
+      "natural": {
+        "w": 260,
+        "h": 140
+      },
+      "rendered": {
+        "w": 180,
+        "h": 96.9
+      },
+      "contextCls": "d-md-block d-none mb-4",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736682474.76144.webp",
+        "bytes": 2842,
+        "sha256": "4411db273299329fb7ab1b5a0b59742dd123b5f344a34315b918a055a15a6300"
+      }
+    },
+    {
+      "group": "product",
+      "url": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736710364.28748.webp",
+      "alt": "روغن موتور اسپیدی آبی",
+      "natural": {
+        "w": 800,
+        "h": 800
+      },
+      "rendered": {
+        "w": 130,
+        "h": 130
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736710364.28748.webp",
+        "bytes": 16278,
+        "sha256": "82e04b4cd1338c8ab0a7ccff4076692d1a9fc0735e6469867fbafcd63924ede2"
+      }
+    },
+    {
+      "group": "product",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736800627.32736.webp",
+      "alt": "دریل 5485",
+      "natural": {
+        "w": 800,
+        "h": 800
+      },
+      "rendered": {
+        "w": 130,
+        "h": 130
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736800627.32736.webp",
+        "bytes": 17046,
+        "sha256": "78b8305e194df9bbd46dff80b508ab908327e83f90ee3c2d927679c256685d99"
+      }
+    },
+    {
+      "group": "product",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736802129.55888.webp",
+      "alt": "آچار بکس",
+      "natural": {
+        "w": 800,
+        "h": 800
+      },
+      "rendered": {
+        "w": 130,
+        "h": 130
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736802129.55888.webp",
+        "bytes": 16302,
+        "sha256": "8d90758c793b3fc963dd1e37ea81ab5f7b17c30cf2e43b39eda15f968045d728"
+      }
+    },
+    {
+      "group": "product",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736801171.44215.webp",
+      "alt": "سمپاش کنزاکس",
+      "natural": {
+        "w": 800,
+        "h": 800
+      },
+      "rendered": {
+        "w": 130,
+        "h": 130
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736801171.44215.webp",
+        "bytes": 15648,
+        "sha256": "85ed5f2e7a2ea29c4dbeec5de8e87144ebef0d748395b149a24e7be0971fdd2f"
+      }
+    },
+    {
+      "group": "product",
+      "url": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736714148.51039.webp",
+      "alt": "چرا خودرو سمند جمع ساز",
+      "natural": {
+        "w": 800,
+        "h": 800
+      },
+      "rendered": {
+        "w": 130,
+        "h": 130
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736714148.51039.webp",
+        "bytes": 15466,
+        "sha256": "cbe22dcb73456462772a1fd653a257974742cd9a9392a43622fbe7a24f5b5c84"
+      }
+    },
+    {
+      "group": "product",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736764333.52817.webp",
+      "alt": "چراغ جلو ساینا",
+      "natural": {
+        "w": 800,
+        "h": 800
+      },
+      "rendered": {
+        "w": 130,
+        "h": 130
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736764333.52817.webp",
+        "bytes": 24722,
+        "sha256": "d4f0ceba3be9d580a82dfc13fde69edf2ec303c81e06066191df29fb07364e76"
+      }
+    },
+    {
+      "group": "category",
+      "url": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736692318.70567.webp",
+      "alt": "لوازم مصرفی خودرو",
+      "natural": {
+        "w": 1333,
+        "h": 1333
+      },
+      "rendered": {
+        "w": 84.2,
+        "h": 84.2
+      },
+      "contextCls": "product-simple--img",
+      "href": null,
+      "downloaded": {
+        "file": "assets/category-images/file.1736692318.70567.webp",
+        "bytes": 114998,
+        "sha256": "fb357158a6042692b2a18ae0d14788e1a87888affb4f29de37749c5c76605e23"
+      }
+    },
+    {
+      "group": "category",
+      "url": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736692832.27250.webp",
+      "alt": "لوازم یدکی خودرو",
+      "natural": {
+        "w": 667,
+        "h": 667
+      },
+      "rendered": {
+        "w": 84.2,
+        "h": 84.2
+      },
+      "contextCls": "product-simple--img",
+      "href": null,
+      "downloaded": {
+        "file": "assets/category-images/file.1736692832.27250.webp",
+        "bytes": 30324,
+        "sha256": "d7fa27f2e95806dc791495e89b64e536dbed4925f4b090bcbc9a9b377ed68bb7"
+      }
+    },
+    {
+      "group": "category",
+      "url": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736693475.55489.webp",
+      "alt": "لوازم صوتی و تصویری",
+      "natural": {
+        "w": 600,
+        "h": 600
+      },
+      "rendered": {
+        "w": 84.2,
+        "h": 84.2
+      },
+      "contextCls": "product-simple--img",
+      "href": null,
+      "downloaded": {
+        "file": "assets/category-images/file.1736693475.55489.webp",
+        "bytes": 21020,
+        "sha256": "a8e8d203666e38e556a0057ead7f347f2254577c5f9bf1c8be857930d4c6f85d"
+      }
+    },
+    {
+      "group": "category",
+      "url": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736693911.37304.webp",
+      "alt": "لوازم جانبی خودرو",
+      "natural": {
+        "w": 2000,
+        "h": 2000
+      },
+      "rendered": {
+        "w": 84.2,
+        "h": 84.2
+      },
+      "contextCls": "product-simple--img",
+      "href": null,
+      "downloaded": {
+        "file": "assets/category-images/file.1736693911.37304.webp",
+        "bytes": 91608,
+        "sha256": "93dabdf795553420987a226c5be7907edaaa3740477bd45a7f59180f55e9f17d"
+      }
+    },
+    {
+      "group": "category",
+      "url": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736694290.47741.webp",
+      "alt": "لوازم تزئینی خودرو",
+      "natural": {
+        "w": 2000,
+        "h": 2000
+      },
+      "rendered": {
+        "w": 84.2,
+        "h": 84.2
+      },
+      "contextCls": "product-simple--img",
+      "href": null,
+      "downloaded": {
+        "file": "assets/category-images/file.1736694290.47741.webp",
+        "bytes": 94462,
+        "sha256": "6fc50a3709a1b0ceaf35b8c5079003ff871fa5d6d07d72cf69eb3bb82e1840be"
+      }
+    },
+    {
+      "group": "category",
+      "url": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736695480.47726.webp",
+      "alt": "چراغ خودرو",
+      "natural": {
+        "w": 560,
+        "h": 560
+      },
+      "rendered": {
+        "w": 84.2,
+        "h": 84.2
+      },
+      "contextCls": "product-simple--img",
+      "href": null,
+      "downloaded": {
+        "file": "assets/category-images/file.1736695480.47726.webp",
+        "bytes": 14974,
+        "sha256": "9e479f932047df149f486fee9e95254041f04e8650d1fb6492acd0a0b85e6f92"
+      }
+    },
+    {
+      "group": "category",
+      "url": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736695649.95983.webp",
+      "alt": "لاستیک و رینک",
+      "natural": {
+        "w": 340,
+        "h": 340
+      },
+      "rendered": {
+        "w": 84.2,
+        "h": 84.2
+      },
+      "contextCls": "product-simple--img",
+      "href": null,
+      "downloaded": {
+        "file": "assets/category-images/file.1736695649.95983.webp",
+        "bytes": 8866,
+        "sha256": "f646aa1e5cb55978f126b9f4aaf33180b125bf555c00fa93faaa07038d2f4aa4"
+      }
+    },
+    {
+      "group": "category",
+      "url": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736695897.94864.webp",
+      "alt": "لوازم موتور",
+      "natural": {
+        "w": 1899,
+        "h": 1899
+      },
+      "rendered": {
+        "w": 84.2,
+        "h": 84.2
+      },
+      "contextCls": "product-simple--img",
+      "href": null,
+      "downloaded": {
+        "file": "assets/category-images/file.1736695897.94864.webp",
+        "bytes": 91444,
+        "sha256": "b322e0ebe79f6f12b6db089265ae7aee5e494120b3a53ca64f73982fcff54559"
+      }
+    },
+    {
+      "group": "category",
+      "url": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736696287.10202.webp",
+      "alt": "لوازم جلوبندی",
+      "natural": {
+        "w": 826,
+        "h": 826
+      },
+      "rendered": {
+        "w": 84.2,
+        "h": 84.2
+      },
+      "contextCls": "product-simple--img",
+      "href": null,
+      "downloaded": {
+        "file": "assets/category-images/file.1736696287.10202.webp",
+        "bytes": 30148,
+        "sha256": "5a920cbea4fafd0988d99a1a15e85730079e72d0948d86a4dfa52dae72020156"
+      }
+    },
+    {
+      "group": "category",
+      "url": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736696524.43615.webp",
+      "alt": "لوازم مکانیکی",
+      "natural": {
+        "w": 500,
+        "h": 500
+      },
+      "rendered": {
+        "w": 84.2,
+        "h": 84.2
+      },
+      "contextCls": "product-simple--img",
+      "href": null,
+      "downloaded": {
+        "file": "assets/category-images/file.1736696524.43615.webp",
+        "bytes": 8256,
+        "sha256": "9f253c0c6ffe31c0740509e850680ad3b188ed4bdb5c930ec918c0c0a632dd99"
+      }
+    },
+    {
+      "group": "brand",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736780758.20040.webp",
+      "alt": "ساپکو",
+      "natural": {
+        "w": 0,
+        "h": 0
+      },
+      "rendered": {
+        "w": 0,
+        "h": 70
+      },
+      "contextCls": "brands-widget__img",
+      "href": "https://car.vimascript.ir/brand/%D8%B3%D8%A7%D9%BE%DA%A9%D9%88",
+      "downloaded": {
+        "file": "assets/logos/file.1736780758.20040.webp",
+        "bytes": 3972,
+        "sha256": "65974726f6365379250145b0654e038e72f8535f375a47454695ed2916092a98"
+      }
+    },
+    {
+      "group": "brand",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736767619.39314.webp",
+      "alt": "ایساکو",
+      "natural": {
+        "w": 0,
+        "h": 0
+      },
+      "rendered": {
+        "w": 0,
+        "h": 70
+      },
+      "contextCls": "brands-widget__img",
+      "href": "https://car.vimascript.ir/brand/%D8%A7%DB%8C%D8%B3%D8%A7%DA%A9%D9%88",
+      "downloaded": {
+        "file": "assets/logos/file.1736767619.39314.webp",
+        "bytes": 12022,
+        "sha256": "21b88d4c3c674bc81a68c8c0783ef86740ea468d7bbc5725bc5d2e054f6d02a3"
+      }
+    },
+    {
+      "group": "brand",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736780009.79829.webp",
+      "alt": "امیرنیا",
+      "natural": {
+        "w": 0,
+        "h": 0
+      },
+      "rendered": {
+        "w": 0,
+        "h": 70
+      },
+      "contextCls": "brands-widget__img",
+      "href": "https://car.vimascript.ir/brand/%D8%A7%D9%85%DB%8C%D8%B1%D9%86%DB%8C%D8%A7",
+      "downloaded": {
+        "file": "assets/logos/file.1736780009.79829.webp",
+        "bytes": 2300,
+        "sha256": "801015e802acac69fbe68257c820aba98d9d8075b828af7b283dae4cc79c3007"
+      }
+    },
+    {
+      "group": "brand",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736779878.54799.webp",
+      "alt": "پارس لنت",
+      "natural": {
+        "w": 0,
+        "h": 0
+      },
+      "rendered": {
+        "w": 0,
+        "h": 70
+      },
+      "contextCls": "brands-widget__img",
+      "href": "https://car.vimascript.ir/brand/%D9%BE%D8%A7%D8%B1%D8%B3-%D9%84%D9%86%D8%AA",
+      "downloaded": {
+        "file": "assets/logos/file.1736779878.54799.webp",
+        "bytes": 3996,
+        "sha256": "dd9a182b9dd5953566a2b429593b588049890ff4378d38f8d55538d4da694040"
+      }
+    },
+    {
+      "group": "brand",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736780507.74102.webp",
+      "alt": "ایده پارت",
+      "natural": {
+        "w": 0,
+        "h": 0
+      },
+      "rendered": {
+        "w": 0,
+        "h": 70
+      },
+      "contextCls": "brands-widget__img",
+      "href": "https://car.vimascript.ir/brand/%D8%A7%DB%8C%D8%AF%D9%87-%D9%BE%D8%A7%D8%B1%D8%AA",
+      "downloaded": {
+        "file": "assets/logos/file.1736780507.74102.webp",
+        "bytes": 7512,
+        "sha256": "b98fded7352b3e3be3d1f942a58fc360e325064055443eea0e841e6661eb0c2d"
+      }
+    },
+    {
+      "group": "brand",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736778668.43658.webp",
+      "alt": "اسپیدی",
+      "natural": {
+        "w": 0,
+        "h": 0
+      },
+      "rendered": {
+        "w": 0,
+        "h": 70
+      },
+      "contextCls": "brands-widget__img",
+      "href": "https://car.vimascript.ir/brand/%D8%A7%D8%B3%D9%BE%DB%8C%D8%AF%DB%8C",
+      "downloaded": {
+        "file": "assets/logos/file.1736778668.43658.webp",
+        "bytes": 864,
+        "sha256": "d92dd7a9c70e9c7014e7940442741f7cfd6500c6a7d4b830ed17a1451de2b598"
+      }
+    },
+    {
+      "group": "brand",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736779747.21865.webp",
+      "alt": "مادپارت",
+      "natural": {
+        "w": 0,
+        "h": 0
+      },
+      "rendered": {
+        "w": 0,
+        "h": 70
+      },
+      "contextCls": "brands-widget__img",
+      "href": "https://car.vimascript.ir/brand/%D9%85%D8%A7%D8%AF%D9%BE%D8%A7%D8%B1%D8%AA",
+      "downloaded": {
+        "file": "assets/logos/file.1736779747.21865.webp",
+        "bytes": 2800,
+        "sha256": "271f3f401ad00fecf7cb975bff4637d769d7be959246195c2f6965c9206e9c56"
+      }
+    },
+    {
+      "group": "brand",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736780368.27117.webp",
+      "alt": "وی پارت",
+      "natural": {
+        "w": 0,
+        "h": 0
+      },
+      "rendered": {
+        "w": 0,
+        "h": 70
+      },
+      "contextCls": "brands-widget__img",
+      "href": "https://car.vimascript.ir/brand/%D9%88%DB%8C-%D9%BE%D8%A7%D8%B1%D8%AA",
+      "downloaded": {
+        "file": "assets/logos/file.1736780368.27117.webp",
+        "bytes": 8168,
+        "sha256": "4aba6baa8c0f61b4a6462b3713cf4a13588b50a9f60a4c9a848be2e4fe4b72fe"
+      }
+    },
+    {
+      "group": "brand",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736780189.48830.webp",
+      "alt": "بتاسرامد",
+      "natural": {
+        "w": 0,
+        "h": 0
+      },
+      "rendered": {
+        "w": 0,
+        "h": 70
+      },
+      "contextCls": "brands-widget__img",
+      "href": "https://car.vimascript.ir/brand/%D8%A8%D8%AA%D8%A7%D8%B3%D8%B1%D8%A7%D9%85%D8%AF",
+      "downloaded": {
+        "file": "assets/logos/file.1736780189.48830.webp",
+        "bytes": 2420,
+        "sha256": "71a1f5c911d1c5a9c06f5e03ef150771d4bd9a5dd3c8fe11c19223cb9be7f0ed"
+      }
+    },
+    {
+      "group": "brand",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736769677.14146.webp",
+      "alt": "کنزاکس",
+      "natural": {
+        "w": 0,
+        "h": 0
+      },
+      "rendered": {
+        "w": 0,
+        "h": 70
+      },
+      "contextCls": "brands-widget__img",
+      "href": "https://car.vimascript.ir/brand/%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3",
+      "downloaded": {
+        "file": "assets/logos/file.1736769677.14146.webp",
+        "bytes": 2746,
+        "sha256": "67132da0f7510c3a33d4cac4ddd4ffaed2ec4fc67e90b397eeb4189203021a34"
+      }
+    },
+    {
+      "group": "brand",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736778216.39126.webp",
+      "alt": "والئو",
+      "natural": {
+        "w": 0,
+        "h": 0
+      },
+      "rendered": {
+        "w": 0,
+        "h": 70
+      },
+      "contextCls": "brands-widget__img",
+      "href": "https://car.vimascript.ir/brand/%D9%85%D8%A7%D8%AF%DA%A9%D9%88",
+      "downloaded": {
+        "file": "assets/logos/file.1736778216.39126.webp",
+        "bytes": 3346,
+        "sha256": "f2a86fa10feb5aab639a289b60f9af55fbb6c325cc922542810993abc3b5128a"
+      }
+    },
+    {
+      "group": "brand",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736777722.39255.webp",
+      "alt": "سایپا",
+      "natural": {
+        "w": 0,
+        "h": 0
+      },
+      "rendered": {
+        "w": 0,
+        "h": 70
+      },
+      "contextCls": "brands-widget__img",
+      "href": "https://car.vimascript.ir/brand/%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7",
+      "downloaded": {
+        "file": "assets/logos/file.1736777722.39255.webp",
+        "bytes": 4604,
+        "sha256": "f579c967a13c078c165b38e4198a26474dab7282cc64b82341a8e5e201856ce5"
+      }
+    },
+    {
+      "group": "brand",
+      "url": "https://car.vimascript.ir/media/library/2025-01-11/1/file.1736631603.77232.webp",
+      "alt": "فروشگاه اینترنتی ویماشاپ",
+      "natural": {
+        "w": 330,
+        "h": 100
+      },
+      "rendered": {
+        "w": 132,
+        "h": 40
+      },
+      "contextCls": "",
+      "href": "https://car.vimascript.ir/"
+    },
+    {
+      "group": "story",
+      "url": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736704448.36439.webp",
+      "alt": "کمپرسور هوا فندکی کنزاکس مدل 5417",
+      "natural": {
+        "w": 800,
+        "h": 800
+      },
+      "rendered": {
+        "w": 0,
+        "h": 0
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736704448.36439.webp",
+        "bytes": 18622,
+        "sha256": "bcca438e082a18a6684943c512019cbad1ee260dab8c4adab855110bcd1b5b2b"
+      }
+    },
+    {
+      "group": "story",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736800627.32736.webp",
+      "alt": "دریل کنزاکس مدل KED-150",
+      "natural": {
+        "w": 800,
+        "h": 800
+      },
+      "rendered": {
+        "w": 0,
+        "h": 0
+      },
+      "contextCls": "",
+      "href": null
+    },
+    {
+      "group": "story",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736763925.55473.webp",
+      "alt": "چراغ خطر عقب چپ گروه پژوهش صنعت مدرن کد L1 مناسب برای دنا",
+      "natural": {
+        "w": 600,
+        "h": 600
+      },
+      "rendered": {
+        "w": 0,
+        "h": 0
+      },
+      "contextCls": "",
+      "href": null
+    },
+    {
+      "group": "story",
+      "url": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736801171.44215.webp",
+      "alt": "سمپاش کنزاکس مدل KPS-102 حجم 2 لیتر",
+      "natural": {
+        "w": 800,
+        "h": 800
+      },
+      "rendered": {
+        "w": 0,
+        "h": 0
+      },
+      "contextCls": "",
+      "href": null
+    },
+    {
+      "group": "story",
+      "url": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736708594.81208.webp",
+      "alt": "روغن موتور مدل پاور پلاس سوپر 10w40 SJ حجم 4 لیتر",
+      "natural": {
+        "w": 800,
+        "h": 800
+      },
+      "rendered": {
+        "w": 0,
+        "h": 0
+      },
+      "contextCls": "",
+      "href": null
+    },
+    {
+      "group": "story",
+      "url": "https://car.vimascript.ir/media/library/2025-01-14/4/file.1736850732.24344.webp",
+      "alt": "پمپ هیدرولیک فرمان دیناپارت کد 103011 مناسب برای پژو 405 و سمند",
+      "natural": {
+        "w": 800,
+        "h": 800
+      },
+      "rendered": {
+        "w": 0,
+        "h": 0
+      },
+      "contextCls": "",
+      "href": null
+    },
+    {
+      "group": "story",
+      "url": "https://car.vimascript.ir/media/library/2025-01-15/1/file.1736941738.29238.webp",
+      "alt": "چراغ دنا عقب حالت اسپورت",
+      "natural": {
+        "w": 524,
+        "h": 818
+      },
+      "rendered": {
+        "w": 70,
+        "h": 70
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736941738.29238.webp",
+        "bytes": 8628,
+        "sha256": "dd7e2144837ee154b04aff92d8cb0a38103bf7e6723540abf22b82c56f6874cf"
+      }
+    },
+    {
+      "group": "story",
+      "url": "https://car.vimascript.ir/media/library/2025-01-15/1/file.1736941657.66176.webp",
+      "alt": "پژو 207 اسپورت",
+      "natural": {
+        "w": 600,
+        "h": 825
+      },
+      "rendered": {
+        "w": 70,
+        "h": 70
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736941657.66176.webp",
+        "bytes": 36340,
+        "sha256": "311487e5b9aff887414814c7c019157629a1f626c5ab6d96e8c25bee210c7dcc"
+      }
+    },
+    {
+      "group": "story",
+      "url": "https://car.vimascript.ir/media/library/2025-01-15/1/file.1736941338.11988.webp",
+      "alt": "استارت خودرو ها",
+      "natural": {
+        "w": 512,
+        "h": 512
+      },
+      "rendered": {
+        "w": 70,
+        "h": 70
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736941338.11988.webp",
+        "bytes": 5696,
+        "sha256": "f67574a7f25b004648b302ceaa6c108fea93c4b7e95b8aaaae55324e8c793f73"
+      }
+    },
+    {
+      "group": "story",
+      "url": "https://car.vimascript.ir/media/library/2025-01-15/1/file.1736941143.61678.webp",
+      "alt": "لوازم یدکی ماشین های خارجی",
+      "natural": {
+        "w": 719,
+        "h": 719
+      },
+      "rendered": {
+        "w": 70,
+        "h": 70
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736941143.61678.webp",
+        "bytes": 16228,
+        "sha256": "1c1e30bdfccb708467cef7f69994f3ae4b68ad4830983cad3ed4b2ea402369ed"
+      }
+    },
+    {
+      "group": "story",
+      "url": "https://car.vimascript.ir/media/library/2025-01-15/1/file.1736941036.72496.webp",
+      "alt": "رولز رویس مظهر زیبایی",
+      "natural": {
+        "w": 774,
+        "h": 774
+      },
+      "rendered": {
+        "w": 70,
+        "h": 70
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736941036.72496.webp",
+        "bytes": 11326,
+        "sha256": "e0a9e9c657cf6eed2a96011fd769902dbae39afe8645e18af9b490d7e8ae0a66"
+      }
+    },
+    {
+      "group": "story",
+      "url": "https://car.vimascript.ir/media/library/2025-01-15/1/file.1736939356.69287.webp",
+      "alt": "انبار ایساکو به زودی پز میشود",
+      "natural": {
+        "w": 411,
+        "h": 715
+      },
+      "rendered": {
+        "w": 70,
+        "h": 70
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736939356.69287.webp",
+        "bytes": 31426,
+        "sha256": "346847603dc3c2c2f951889c3c625630f3bf61e864f90db160402f7020905222"
+      }
+    },
+    {
+      "group": "story",
+      "url": "https://car.vimascript.ir/media/library/2025-01-15/1/file.1736939152.92573.webp",
+      "alt": "پژو اسپورت و قطعات یدکی",
+      "natural": {
+        "w": 198,
+        "h": 194
+      },
+      "rendered": {
+        "w": 70,
+        "h": 70
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736939152.92573.webp",
+        "bytes": 3814,
+        "sha256": "bd0150ee20ea2184a17bf9a4cd8410baf04c9fb40f4ac3f5c640e26cdc97302f"
+      }
+    },
+    {
+      "group": "story",
+      "url": "https://car.vimascript.ir/media/library/2025-01-15/1/file.1736938959.57257.webp",
+      "alt": "هیوندا فراتر از رویا",
+      "natural": {
+        "w": 192,
+        "h": 192
+      },
+      "rendered": {
+        "w": 70,
+        "h": 70
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736938959.57257.webp",
+        "bytes": 3796,
+        "sha256": "811096a37db31181d21d523bf5db68c5dfc5eccc78e9afdea911d7b7e93a9b00"
+      }
+    },
+    {
+      "group": "story",
+      "url": "https://car.vimascript.ir/media/library/2025-01-15/1/file.1736938724.58426.webp",
+      "alt": "آینه بغل های اسپورت",
+      "natural": {
+        "w": 499,
+        "h": 750
+      },
+      "rendered": {
+        "w": 70,
+        "h": 70
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736938724.58426.webp",
+        "bytes": 11790,
+        "sha256": "192a533ff14301fe03ffc055b9561c4275eda194208b1048d0d1187706ef542c"
+      }
+    },
+    {
+      "group": "story",
+      "url": "https://car.vimascript.ir/media/library/2025-01-15/1/file.1736938602.99187.webp",
+      "alt": "معرفی سدان جدید بازار",
+      "natural": {
+        "w": 750,
+        "h": 750
+      },
+      "rendered": {
+        "w": 70,
+        "h": 70
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736938602.99187.webp",
+        "bytes": 17826,
+        "sha256": "bf5f0962ec86c0cc8991cf8a4c5569e10fdda36816f88f945492a0beb19ac0f5"
+      }
+    },
+    {
+      "group": "story",
+      "url": "https://car.vimascript.ir/media/library/2025-01-15/1/file.1736938081.36617.webp",
+      "alt": "چراغ دنا حالت اسپورت",
+      "natural": {
+        "w": 255,
+        "h": 443
+      },
+      "rendered": {
+        "w": 70,
+        "h": 70
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736938081.36617.webp",
+        "bytes": 7232,
+        "sha256": "780653864482e0f590e8484c8a33c2f76f0c7d83700f453e8e6db2cbeb29bdc0"
+      }
+    },
+    {
+      "group": "story",
+      "url": "https://car.vimascript.ir/media/library/2025-01-15/1/file.1736937840.33755.webp",
+      "alt": "رینک و لاستیک",
+      "natural": {
+        "w": 450,
+        "h": 450
+      },
+      "rendered": {
+        "w": 70,
+        "h": 70
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736937840.33755.webp",
+        "bytes": 45236,
+        "sha256": "1eb20b2a8db9adb878f19c695fb1737ae6487fbe11fb7ac2047c3a816c249f20"
+      }
+    },
+    {
+      "group": "story",
+      "url": "https://car.vimascript.ir/media/library/2025-01-15/1/file.1736937526.66943.webp",
+      "alt": "روغن موتور اسپیدی",
+      "natural": {
+        "w": 257,
+        "h": 422
+      },
+      "rendered": {
+        "w": 70,
+        "h": 70
+      },
+      "contextCls": "",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736937526.66943.webp",
+        "bytes": 5364,
+        "sha256": "c5957f70e810d4ea13cc579cf2606b9141aa47ae3fe02a88c81adf39c972fc0b"
+      }
+    },
+    {
+      "group": "blog",
+      "url": "https://car.vimascript.ir/media/library/2025-01-14/1/file.1736863837.46593.webp",
+      "alt": "واتر پمپ چیست؟ (هرآنچه باید درباره آن بدانید)",
+      "natural": {
+        "w": 0,
+        "h": 0
+      },
+      "rendered": {
+        "w": 343.8,
+        "h": 200
+      },
+      "contextCls": "article-image--center-crop",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736863837.46593.webp",
+        "bytes": 27388,
+        "sha256": "05400f0b1049dc425378b592162105933756c00df37adb91cf495be0eca98d6e"
+      }
+    },
+    {
+      "group": "blog",
+      "url": "https://car.vimascript.ir/media/library/2025-01-11/1/file.1736631787.69467.webp",
+      "alt": "توحید زمانی",
+      "natural": {
+        "w": 0,
+        "h": 0
+      },
+      "rendered": {
+        "w": 18,
+        "h": 18
+      },
+      "contextCls": "article--meta-avatar shadow-1 me-2",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736631787.69467.webp",
+        "bytes": 5332,
+        "sha256": "8b999a88f3a7863e436258211e9319c0b13dd91ee15704b8ee3fbbf4efe7c06d"
+      }
+    },
+    {
+      "group": "blog",
+      "url": "https://car.vimascript.ir/media/library/2025-01-14/1/file.1736867341.98478.webp",
+      "alt": "بهترین هدلایت برای پژو پارس و پژو 405 چیست؟",
+      "natural": {
+        "w": 0,
+        "h": 0
+      },
+      "rendered": {
+        "w": 343.8,
+        "h": 200
+      },
+      "contextCls": "article-image--center-crop",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736867341.98478.webp",
+        "bytes": 10228,
+        "sha256": "da920e740fc1834fd58f9d1659ecb972942dd266bb0f33225ea39a23576c08f9"
+      }
+    },
+    {
+      "group": "blog",
+      "url": "https://car.vimascript.ir/img/temp/store-logo.png",
+      "alt": "مهرآفرین",
+      "natural": {
+        "w": 0,
+        "h": 0
+      },
+      "rendered": {
+        "w": 18,
+        "h": 18
+      },
+      "contextCls": "article--meta-avatar shadow-1 me-2",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/store-logo.png",
+        "bytes": 6565,
+        "sha256": "7fa02321dbda3f620de4a1d1abab107e9ca2c5ed9b309d7b518c5ea79051243c"
+      }
+    },
+    {
+      "group": "blog",
+      "url": "https://car.vimascript.ir/media/library/2025-01-14/1/file.1736863569.35553.webp",
+      "alt": "بهترین برندهای لنت ترمز پژو پارس کدام است؟",
+      "natural": {
+        "w": 0,
+        "h": 0
+      },
+      "rendered": {
+        "w": 343.8,
+        "h": 200
+      },
+      "contextCls": "article-image--center-crop",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736863569.35553.webp",
+        "bytes": 10542,
+        "sha256": "b0617eedea9e2fc8e74566d3765037e4101982409a5f6fd73b7e73465363c88f"
+      }
+    },
+    {
+      "group": "blog",
+      "url": "https://car.vimascript.ir/media/library/2025-01-14/1/file.1736865277.43179.webp",
+      "alt": "همه چیز درباره جلوگیری از ورود خاک به ماشین",
+      "natural": {
+        "w": 0,
+        "h": 0
+      },
+      "rendered": {
+        "w": 343.8,
+        "h": 200
+      },
+      "contextCls": "article-image--center-crop",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736865277.43179.webp",
+        "bytes": 11156,
+        "sha256": "8740bfad649c72400ae98be393c4b9e568dce9e6575f38a2ae48feb92fa8658e"
+      }
+    },
+    {
+      "group": "blog",
+      "url": "https://car.vimascript.ir/media/library/2025-01-14/1/file.1736866063.65293.webp",
+      "alt": "در صورت پاره شدن تسمه دینام چکار کنیم + خطرات پاره شدن تسمه دینام",
+      "natural": {
+        "w": 0,
+        "h": 0
+      },
+      "rendered": {
+        "w": 343.8,
+        "h": 200
+      },
+      "contextCls": "article-image--center-crop",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736866063.65293.webp",
+        "bytes": 10546,
+        "sha256": "df039f5d15d683170a3bc95f4358f39d7672a535cd6ec4d05a44c782aa18765e"
+      }
+    },
+    {
+      "group": "blog",
+      "url": "https://car.vimascript.ir/media/library/2025-01-14/1/file.1736862535.82765.webp",
+      "alt": "علائم خرابی کمک فنر + زمان مناسب برای تعویض آنها",
+      "natural": {
+        "w": 0,
+        "h": 0
+      },
+      "rendered": {
+        "w": 343.8,
+        "h": 200
+      },
+      "contextCls": "article-image--center-crop",
+      "href": null,
+      "downloaded": {
+        "file": "assets/product-images/file.1736862535.82765.webp",
+        "bytes": 31010,
+        "sha256": "9d1b920d8c03c12d891a568691fb7355347595bf45422eb63ae441c7b771932a"
+      }
+    },
+    {
+      "group": "trust-badge",
+      "url": "https://car.vimascript.ir/media/library/2025-01-11/1/file.1736631603.77232.webp",
+      "alt": "فروشگاه اینترنتی ویماشاپ",
+      "natural": {
+        "w": 330,
+        "h": 100
+      },
+      "rendered": {
+        "w": 132,
+        "h": 40
+      },
+      "contextCls": "",
+      "href": "https://car.vimascript.ir/"
+    }
+  ]
+}

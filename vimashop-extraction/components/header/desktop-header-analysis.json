@@ -1,0 +1,444 @@
+{
+  "headerRoot": {
+    "cls": "header-two",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 165.4
+    },
+    "cs": {
+      "display": "block",
+      "position": "static",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "boxShadow": "none",
+      "padding": "0px",
+      "borderRadius": "0px",
+      "height": "165.438px",
+      "top": "auto",
+      "zIndex": "auto",
+      "color": "rgb(33, 37, 41)",
+      "fontSize": "14px"
+    }
+  },
+  "topBanner": {
+    "cls": "top-banner-section d-md-block d-none",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 44.4
+    },
+    "cs": {
+      "display": "block",
+      "position": "static",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "boxShadow": "none",
+      "padding": "0px",
+      "borderRadius": "0px",
+      "height": "44.4375px",
+      "top": "auto",
+      "zIndex": "auto",
+      "color": "rgb(33, 37, 41)",
+      "fontSize": "0px"
+    },
+    "text": "",
+    "links": [
+      {
+        "href": "/products",
+        "text": ""
+      }
+    ],
+    "images": [
+      {
+        "src": "https://car.vimascript.ir/media/library/2026-01-21/1/file.1768966309.85371.webp",
+        "w": 1280,
+        "h": 44.4
+      }
+    ]
+  },
+  "pageHeader": {
+    "cls": "page-header d-md-block d-none",
+    "rect": {
+      "x": 0,
+      "y": 44.4,
+      "w": 1280,
+      "h": 121
+    },
+    "cs": {
+      "display": "block",
+      "position": "relative",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "boxShadow": "none",
+      "padding": "0px 16px",
+      "borderRadius": "0px",
+      "height": "121px",
+      "top": "0px",
+      "zIndex": "10",
+      "color": "rgb(33, 37, 41)",
+      "fontSize": "14px"
+    }
+  },
+  "logo": {
+    "src": "https://car.vimascript.ir/media/library/2025-01-11/1/file.1736631603.77232.webp",
+    "natural": {
+      "w": 330,
+      "h": 100
+    },
+    "rendered": {
+      "w": 125.4,
+      "h": 38
+    }
+  },
+  "search": {
+    "cls": "form-control search-field shadow-1 lts-05",
+    "placeholder": "جستجوی سراسری ...",
+    "rect": {
+      "w": 605.6,
+      "h": 50
+    },
+    "fontSize": "16px",
+    "borderRadius": "15px",
+    "backgroundColor": "rgb(235, 238, 243)",
+    "border": "0px none rgb(116, 119, 124)",
+    "color": "rgb(116, 119, 124)"
+  },
+  "navLinks": [
+    {
+      "text": "کمپرسور",
+      "href": "https://car.vimascript.ir/products?search=%DA%A9%D9%85%D9%BE%D8%B1%D8%B3%D9%88%D8%B1",
+      "cls": "",
+      "fontSize": "12px",
+      "fontWeight": "400"
+    },
+    {
+      "text": "روغن موتور",
+      "href": "https://car.vimascript.ir/products?search=%D8%B1%D9%88%D8%BA%D9%86%20%D9%85%D9%88%D8%AA%D9%88%D8%B1",
+      "cls": "",
+      "fontSize": "12px",
+      "fontWeight": "400"
+    },
+    {
+      "text": "موتور",
+      "href": "https://car.vimascript.ir/products?search=%D9%85%D9%88%D8%AA%D9%88%D8%B1",
+      "cls": "",
+      "fontSize": "12px",
+      "fontWeight": "400"
+    },
+    {
+      "text": "چراغ پژو پارس",
+      "href": "https://car.vimascript.ir/products?search=%DA%86%D8%B1%D8%A7%D8%BA%20%D9%BE%DA%98%D9%88%20%D9%BE%D8%A7%D8%B1%D8%B3",
+      "cls": "",
+      "fontSize": "12px",
+      "fontWeight": "400"
+    },
+    {
+      "text": "کنزاکس",
+      "href": "https://car.vimascript.ir/products?search=%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3",
+      "cls": "",
+      "fontSize": "12px",
+      "fontWeight": "400"
+    },
+    {
+      "text": "J7 Prime",
+      "href": "https://car.vimascript.ir/products?search=J7%20Prime",
+      "cls": "",
+      "fontSize": "12px",
+      "fontWeight": "400"
+    },
+    {
+      "text": "لوازم مصرفی خودرو",
+      "href": "https://car.vimascript.ir/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D9%85%D8%B5%D8%B1%D9%81%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88",
+      "cls": "with-child",
+      "fontSize": "14px",
+      "fontWeight": "500"
+    },
+    {
+      "text": "روغن موتور",
+      "href": "https://car.vimascript.ir/products?cat=%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1",
+      "cls": "with-child",
+      "fontSize": "14px",
+      "fontWeight": "500"
+    },
+    {
+      "text": "روغن موتور خودرو",
+      "href": "https://car.vimascript.ir/products?cat=%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88",
+      "cls": "",
+      "fontSize": "14px",
+      "fontWeight": "400"
+    },
+    {
+      "text": "روغن موتورسیکلت",
+      "href": "https://car.vimascript.ir/products?cat=%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1%D8%B3%DB%8C%DA%A9%D9%84%D8%AA",
+      "cls": "",
+      "fontSize": "14px",
+      "fontWeight": "400"
+    },
+    {
+      "text": "فیلتر ها",
+      "href": "https://car.vimascript.ir/products?cat=%D9%81%DB%8C%D9%84%D8%AA%D8%B1-%D9%87%D8%A7",
+      "cls": "",
+      "fontSize": "14px",
+      "fontWeight": "500"
+    },
+    {
+      "text": "قطعات سرویسی",
+      "href": "https://car.vimascript.ir/products?cat=%D9%82%D8%B7%D8%B9%D8%A7%D8%AA-%D8%B3%D8%B1%D9%88%DB%8C%D8%B3%DB%8C",
+      "cls": "",
+      "fontSize": "14px",
+      "fontWeight": "500"
+    },
+    {
+      "text": "روغن گیربکس",
+      "href": "https://car.vimascript.ir/products?cat=%D8%B1%D9%88%D8%BA%D9%86-%DA%AF%DB%8C%D8%B1%D8%A8%DA%A9%D8%B3",
+      "cls": "",
+      "fontSize": "14px",
+      "fontWeight": "500"
+    },
+    {
+      "text": "روغن هیدرولیک",
+      "href": "https://car.vimascript.ir/products?cat=%D8%B1%D9%88%D8%BA%D9%86-%D9%87%DB%8C%D8%AF%D8%B1%D9%88%D9%84%DB%8C%DA%A9",
+      "cls": "",
+      "fontSize": "14px",
+      "fontWeight": "500"
+    },
+    {
+      "text": "ضدیخ و آب رادیاتور",
+      "href": "https://car.vimascript.ir/products?cat=%D8%B6%D8%AF%DB%8C%D8%AE-%D9%88-%D8%A2%D8%A8-%D8%B1%D8%A7%D8%AF%DB%8C%D8%A7%D8%AA%D9%88%D8%B1",
+      "cls": "",
+      "fontSize": "14px",
+      "fontWeight": "500"
+    },
+    {
+      "text": "باتری",
+      "href": "https://car.vimascript.ir/products?cat=%D8%A8%D8%A7%D8%AA%D8%B1%DB%8C",
+      "cls": "",
+      "fontSize": "14px",
+      "fontWeight": "500"
+    },
+    {
+      "text": "لاستیک",
+      "href": "https://car.vimascript.ir/products?cat=%D9%84%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9",
+      "cls": "",
+      "fontSize": "14px",
+      "fontWeight": "500"
+    },
+    {
+      "text": "مکمل سوخت و روغن",
+      "href": "https://car.vimascript.ir/products?cat=%D9%85%DA%A9%D9%85%D9%84-%D8%B3%D9%88%D8%AE%D8%AA-%D9%88-%D8%B1%D9%88%D8%BA%D9%86",
+      "cls": "",
+      "fontSize": "14px",
+      "fontWeight": "500"
+    },
+    {
+      "text": "واکس و پولیش",
+      "href": "https://car.vimascript.ir/products?cat=%D9%88%D8%A7%DA%A9%D8%B3-%D9%88-%D9%BE%D9%88%D9%84%DB%8C%D8%B4",
+      "cls": "",
+      "fontSize": "14px",
+      "fontWeight": "500"
+    },
+    {
+      "text": "لوازم نظافت خودرو",
+      "href": "https://car.vimascript.ir/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D9%86%D8%B8%D8%A7%D9%81%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88",
+      "cls": "",
+      "fontSize": "14px",
+      "fontWeight": "500"
+    },
+    {
+      "text": "لوازم یدکی خودرو",
+      "href": "https://car.vimascript.ir/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%DB%8C%D8%AF%DA%A9%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88",
+      "cls": "with-child",
+      "fontSize": "14px",
+      "fontWeight": "500"
+    },
+    {
+      "text": "لوازم بدنه",
+      "href": "https://car.vimascript.ir/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D8%A8%D8%AF%D9%86%D9%87",
+      "cls": "",
+      "fontSize": "14px",
+      "fontWeight": "500"
+    },
+    {
+      "text": "چراغ",
+      "href": "https://car.vimascript.ir/products?cat=%DA%86%D8%B1%D8%A7%D8%BA",
+      "cls": "",
+      "fontSize": "14px",
+      "fontWeight": "500"
+    },
+    {
+      "text": "آینه جانبی",
+      "href": "https://car.vimascript.ir/products?cat=%D8%A2%DB%8C%D9%86%D9%87-%D8%AC%D8%A7%D9%86%D8%A8%DB%8C",
+      "cls": "",
+      "fontSize": "14px",
+      "fontWeight": "500"
+    },
+    {
+      "text": "لوازم جلوبندی و تعلیق",
+      "href": "https://car.vimascript.ir/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D8%AC%D9%84%D9%88%D8%A8%D9%86%D8%AF%DB%8C-%D9%88-%D8%AA%D8%B9%D9%84%DB%8C%D9%82",
+      "cls": "",
+      "fontSize": "14px",
+      "fontWeight": "500"
+    },
+    {
+      "text": "لوازم الکترونیکی",
+      "href": "https://car.vimascript.ir/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9%DB%8C",
+      "cls": "",
+      "fontSize": "14px",
+      "fontWeight": "500"
+    },
+    {
+      "text": "هدلایت",
+      "href": "https://car.vimascript.ir/products?cat=%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA",
+      "cls": "",
+      "fontSize": "14px",
+      "fontWeight": "500"
+    },
+    {
+      "text": "لوازم صوتی و تصویری",
+      "href": "https://car.vimascript.ir/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D8%B5%D9%88%D8%AA%DB%8C-%D9%88-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%DB%8C",
+      "cls": "with-child",
+      "fontSize": "14px",
+      "fontWeight": "500"
+    },
+    {
+      "text": "سیستم صوتی کامل",
+      "href": "https://car.vimascript.ir/products?cat=%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D8%B5%D9%88%D8%AA%DB%8C-%DA%A9%D8%A7%D9%85%D9%84",
+      "cls": "",
+      "fontSize": "14px",
+      "fontWeight": "500"
+    },
+    {
+      "text": "باند و ساب ووفر",
+      "href": "https://car.vimascript.ir/products?cat=%D8%A8%D8%A7%D9%86%D8%AF-%D9%88-%D8%B3%D8%A7%D8%A8-%D9%88%D9%88%D9%81%D8%B1",
+      "cls": "",
+      "fontSize": "14px",
+      "fontWeight": "500"
+    }
+  ],
+  "icons": [
+    {
+      "cls": "user-helper--user-account-link el-center",
+      "href": "https://car.vimascript.ir/login",
+      "text": "",
+      "rect": {
+        "w": 20,
+        "h": 30
+      }
+    },
+    {
+      "cls": "user-helper--shoping-cart-link btn btn-primary lts-05",
+      "href": "https://car.vimascript.ir/cart",
+      "text": "سبد خرید 0",
+      "rect": {
+        "w": 109.8,
+        "h": 31
+      }
+    },
+    {
+      "cls": "lts-05",
+      "href": "/auth/seller/register",
+      "text": "فروشنده شوید",
+      "rect": {
+        "w": 126,
+        "h": 40
+      }
+    }
+  ],
+  "headerImages": [
+    {
+      "src": "https://car.vimascript.ir/media/library/2025-01-11/1/file.1736631603.77232.webp",
+      "alt": "فروشگاه اینترنتی ویماشاپ",
+      "w": 125.4,
+      "h": 38
+    },
+    {
+      "src": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736704448.36439.webp",
+      "alt": "کمپرسور هوا فندکی کنزاکس مدل 5417",
+      "w": 0,
+      "h": 0
+    },
+    {
+      "src": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736800627.32736.webp",
+      "alt": "دریل کنزاکس مدل KED-150",
+      "w": 0,
+      "h": 0
+    },
+    {
+      "src": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736763925.55473.webp",
+      "alt": "چراغ خطر عقب چپ گروه پژوهش صنعت مدرن کد L1 مناسب برای دنا",
+      "w": 0,
+      "h": 0
+    },
+    {
+      "src": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736801171.44215.webp",
+      "alt": "سمپاش کنزاکس مدل KPS-102 حجم 2 لیتر",
+      "w": 0,
+      "h": 0
+    },
+    {
+      "src": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736708594.81208.webp",
+      "alt": "روغن موتور مدل پاور پلاس سوپر 10w40 SJ حجم 4 لیتر",
+      "w": 0,
+      "h": 0
+    },
+    {
+      "src": "https://car.vimascript.ir/media/library/2025-01-14/4/file.1736850732.24344.webp",
+      "alt": "پمپ هیدرولیک فرمان دیناپارت کد 103011 مناسب برای پژو 405 و سمند",
+      "w": 0,
+      "h": 0
+    }
+  ],
+  "headerIcons": [
+    {
+      "tag": "i",
+      "cls": "ri-eye-line me-2",
+      "text": ""
+    },
+    {
+      "tag": "i",
+      "cls": "ri-arrow-left-s-line",
+      "text": ""
+    },
+    {
+      "tag": "i",
+      "cls": "ri-arrow-right-s-line",
+      "text": ""
+    },
+    {
+      "tag": "i",
+      "cls": "ri-fire-line me-2 text-warning",
+      "text": ""
+    },
+    {
+      "tag": "i",
+      "cls": "ri-arrow-left-s-line",
+      "text": ""
+    },
+    {
+      "tag": "i",
+      "cls": "ri-moon-line",
+      "text": ""
+    },
+    {
+      "tag": "i",
+      "cls": "ri-user-6-fill",
+      "text": ""
+    },
+    {
+      "tag": "i",
+      "cls": "ri-menu-4-line",
+      "text": ""
+    },
+    {
+      "tag": "i",
+      "cls": "ri-customer-service-2-fill",
+      "text": ""
+    }
+  ],
+  "cartBadge": {
+    "text": "",
+    "cls": "user-helper user-helper--user-account el-center",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(33, 37, 41)"
+  }
+}

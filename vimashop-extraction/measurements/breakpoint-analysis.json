@@ -1,0 +1,547 @@
+{
+  "note": "رفتار واقعی صفحه در عرض‌های مختلف (رفتار مرورگر + CSS). Bootstrap breakpoints: 576/768/992/1200/1400",
+  "scans": [
+    {
+      "pageW": 320,
+      "desktopHeaderVisible": false,
+      "mobileHeaderVisible": true,
+      "bottomNavVisible": true,
+      "containerWidth": 320,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "12px",
+      "sampleCardWidth": 256,
+      "bodyW": 320
+    },
+    {
+      "pageW": 360,
+      "desktopHeaderVisible": false,
+      "mobileHeaderVisible": true,
+      "bottomNavVisible": true,
+      "containerWidth": 360,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "12px",
+      "sampleCardWidth": 146.5,
+      "bodyW": 360
+    },
+    {
+      "pageW": 375,
+      "desktopHeaderVisible": false,
+      "mobileHeaderVisible": true,
+      "bottomNavVisible": true,
+      "containerWidth": 375,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "12px",
+      "sampleCardWidth": 154,
+      "bodyW": 375
+    },
+    {
+      "pageW": 390,
+      "desktopHeaderVisible": false,
+      "mobileHeaderVisible": true,
+      "bottomNavVisible": true,
+      "containerWidth": 390,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "12px",
+      "sampleCardWidth": 161.5,
+      "bodyW": 390
+    },
+    {
+      "pageW": 414,
+      "desktopHeaderVisible": false,
+      "mobileHeaderVisible": true,
+      "bottomNavVisible": true,
+      "containerWidth": 414,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "12px",
+      "sampleCardWidth": 173.5,
+      "bodyW": 414
+    },
+    {
+      "pageW": 430,
+      "desktopHeaderVisible": false,
+      "mobileHeaderVisible": true,
+      "bottomNavVisible": true,
+      "containerWidth": 430,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "12px",
+      "sampleCardWidth": 181.5,
+      "bodyW": 430
+    },
+    {
+      "pageW": 440,
+      "desktopHeaderVisible": false,
+      "mobileHeaderVisible": true,
+      "bottomNavVisible": true,
+      "containerWidth": 440,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "12px",
+      "sampleCardWidth": 176.5,
+      "bodyW": 440
+    },
+    {
+      "pageW": 500,
+      "desktopHeaderVisible": false,
+      "mobileHeaderVisible": true,
+      "bottomNavVisible": true,
+      "containerWidth": 500,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "12px",
+      "sampleCardWidth": 206.5,
+      "bodyW": 500
+    },
+    {
+      "pageW": 576,
+      "desktopHeaderVisible": false,
+      "mobileHeaderVisible": true,
+      "bottomNavVisible": true,
+      "containerWidth": 576,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "12px",
+      "sampleCardWidth": 244.5,
+      "bodyW": 576
+    },
+    {
+      "pageW": 577,
+      "desktopHeaderVisible": false,
+      "mobileHeaderVisible": true,
+      "bottomNavVisible": true,
+      "containerWidth": 577,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "12px",
+      "sampleCardWidth": 245,
+      "bodyW": 577
+    },
+    {
+      "pageW": 600,
+      "desktopHeaderVisible": false,
+      "mobileHeaderVisible": true,
+      "bottomNavVisible": true,
+      "containerWidth": 600,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "12px",
+      "sampleCardWidth": 170,
+      "bodyW": 600
+    },
+    {
+      "pageW": 700,
+      "desktopHeaderVisible": false,
+      "mobileHeaderVisible": true,
+      "bottomNavVisible": true,
+      "containerWidth": 700,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "12px",
+      "sampleCardWidth": 203.3,
+      "bodyW": 700
+    },
+    {
+      "pageW": 767,
+      "desktopHeaderVisible": false,
+      "mobileHeaderVisible": true,
+      "bottomNavVisible": true,
+      "containerWidth": 767,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "12px",
+      "sampleCardWidth": 225.7,
+      "bodyW": 767
+    },
+    {
+      "pageW": 768,
+      "desktopHeaderVisible": true,
+      "mobileHeaderVisible": false,
+      "bottomNavVisible": false,
+      "containerWidth": 768,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "27.2px",
+      "sampleCardWidth": 161.3,
+      "bodyW": 768
+    },
+    {
+      "pageW": 769,
+      "desktopHeaderVisible": true,
+      "mobileHeaderVisible": false,
+      "bottomNavVisible": false,
+      "containerWidth": 769,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "27.2px",
+      "sampleCardWidth": 161.5,
+      "bodyW": 769
+    },
+    {
+      "pageW": 780,
+      "desktopHeaderVisible": true,
+      "mobileHeaderVisible": false,
+      "bottomNavVisible": false,
+      "containerWidth": 780,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "27.2px",
+      "sampleCardWidth": 164.3,
+      "bodyW": 780
+    },
+    {
+      "pageW": 800,
+      "desktopHeaderVisible": true,
+      "mobileHeaderVisible": false,
+      "bottomNavVisible": false,
+      "containerWidth": 800,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "27.2px",
+      "sampleCardWidth": 169.3,
+      "bodyW": 800
+    },
+    {
+      "pageW": 834,
+      "desktopHeaderVisible": true,
+      "mobileHeaderVisible": false,
+      "bottomNavVisible": false,
+      "containerWidth": 834,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "27.2px",
+      "sampleCardWidth": 177.8,
+      "bodyW": 834
+    },
+    {
+      "pageW": 900,
+      "desktopHeaderVisible": true,
+      "mobileHeaderVisible": false,
+      "bottomNavVisible": false,
+      "containerWidth": 900,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "27.2px",
+      "sampleCardWidth": 194.3,
+      "bodyW": 900
+    },
+    {
+      "pageW": 991,
+      "desktopHeaderVisible": true,
+      "mobileHeaderVisible": false,
+      "bottomNavVisible": false,
+      "containerWidth": 991,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "27.2px",
+      "sampleCardWidth": 217,
+      "bodyW": 991
+    },
+    {
+      "pageW": 992,
+      "desktopHeaderVisible": true,
+      "mobileHeaderVisible": false,
+      "bottomNavVisible": false,
+      "containerWidth": 992,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "27.2px",
+      "sampleCardWidth": 173.2,
+      "bodyW": 992
+    },
+    {
+      "pageW": 1024,
+      "desktopHeaderVisible": true,
+      "mobileHeaderVisible": false,
+      "bottomNavVisible": false,
+      "containerWidth": 1024,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "27.2px",
+      "sampleCardWidth": 179.6,
+      "bodyW": 1024
+    },
+    {
+      "pageW": 1100,
+      "desktopHeaderVisible": true,
+      "mobileHeaderVisible": false,
+      "bottomNavVisible": false,
+      "containerWidth": 1100,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "27.2px",
+      "sampleCardWidth": 194.8,
+      "bodyW": 1100
+    },
+    {
+      "pageW": 1199,
+      "desktopHeaderVisible": true,
+      "mobileHeaderVisible": false,
+      "bottomNavVisible": false,
+      "containerWidth": 1199,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "27.2px",
+      "sampleCardWidth": 214.6,
+      "bodyW": 1199
+    },
+    {
+      "pageW": 1200,
+      "desktopHeaderVisible": true,
+      "mobileHeaderVisible": false,
+      "bottomNavVisible": false,
+      "containerWidth": 1200,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "27.2px",
+      "sampleCardWidth": 214.8,
+      "bodyW": 1200
+    },
+    {
+      "pageW": 1280,
+      "desktopHeaderVisible": true,
+      "mobileHeaderVisible": false,
+      "bottomNavVisible": false,
+      "containerWidth": 1280,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "27.2px",
+      "sampleCardWidth": 191.8,
+      "bodyW": 1280
+    },
+    {
+      "pageW": 1366,
+      "desktopHeaderVisible": true,
+      "mobileHeaderVisible": false,
+      "bottomNavVisible": false,
+      "containerWidth": 1366,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "27.2px",
+      "sampleCardWidth": 206.2,
+      "bodyW": 1366
+    },
+    {
+      "pageW": 1440,
+      "desktopHeaderVisible": true,
+      "mobileHeaderVisible": false,
+      "bottomNavVisible": false,
+      "containerWidth": 1440,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "27.2px",
+      "sampleCardWidth": 218.5,
+      "bodyW": 1440
+    },
+    {
+      "pageW": 1600,
+      "desktopHeaderVisible": true,
+      "mobileHeaderVisible": false,
+      "bottomNavVisible": false,
+      "containerWidth": 1450,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "12px",
+      "sampleCardWidth": 225.2,
+      "bodyW": 1600
+    },
+    {
+      "pageW": 1920,
+      "desktopHeaderVisible": true,
+      "mobileHeaderVisible": false,
+      "bottomNavVisible": false,
+      "containerWidth": 1450,
+      "containerMaxWidth": "1450px",
+      "containerPadding": "12px",
+      "sampleCardWidth": 225.2,
+      "bodyW": 1920
+    }
+  ],
+  "detectedTransitions": [
+    {
+      "between": [
+        320,
+        360
+      ],
+      "what": "container width 320→360"
+    },
+    {
+      "between": [
+        360,
+        375
+      ],
+      "what": "container width 360→375"
+    },
+    {
+      "between": [
+        375,
+        390
+      ],
+      "what": "container width 375→390"
+    },
+    {
+      "between": [
+        390,
+        414
+      ],
+      "what": "container width 390→414"
+    },
+    {
+      "between": [
+        414,
+        430
+      ],
+      "what": "container width 414→430"
+    },
+    {
+      "between": [
+        430,
+        440
+      ],
+      "what": "container width 430→440"
+    },
+    {
+      "between": [
+        440,
+        500
+      ],
+      "what": "container width 440→500"
+    },
+    {
+      "between": [
+        500,
+        576
+      ],
+      "what": "container width 500→576"
+    },
+    {
+      "between": [
+        576,
+        577
+      ],
+      "what": "container width 576→577"
+    },
+    {
+      "between": [
+        577,
+        600
+      ],
+      "what": "container width 577→600"
+    },
+    {
+      "between": [
+        600,
+        700
+      ],
+      "what": "container width 600→700"
+    },
+    {
+      "between": [
+        700,
+        767
+      ],
+      "what": "container width 700→767"
+    },
+    {
+      "between": [
+        767,
+        768
+      ],
+      "what": "desktopHeader visibility false→true"
+    },
+    {
+      "between": [
+        767,
+        768
+      ],
+      "what": "bottomNav visibility true→false"
+    },
+    {
+      "between": [
+        767,
+        768
+      ],
+      "what": "container width 767→768"
+    },
+    {
+      "between": [
+        768,
+        769
+      ],
+      "what": "container width 768→769"
+    },
+    {
+      "between": [
+        769,
+        780
+      ],
+      "what": "container width 769→780"
+    },
+    {
+      "between": [
+        780,
+        800
+      ],
+      "what": "container width 780→800"
+    },
+    {
+      "between": [
+        800,
+        834
+      ],
+      "what": "container width 800→834"
+    },
+    {
+      "between": [
+        834,
+        900
+      ],
+      "what": "container width 834→900"
+    },
+    {
+      "between": [
+        900,
+        991
+      ],
+      "what": "container width 900→991"
+    },
+    {
+      "between": [
+        991,
+        992
+      ],
+      "what": "container width 991→992"
+    },
+    {
+      "between": [
+        992,
+        1024
+      ],
+      "what": "container width 992→1024"
+    },
+    {
+      "between": [
+        1024,
+        1100
+      ],
+      "what": "container width 1024→1100"
+    },
+    {
+      "between": [
+        1100,
+        1199
+      ],
+      "what": "container width 1100→1199"
+    },
+    {
+      "between": [
+        1199,
+        1200
+      ],
+      "what": "container width 1199→1200"
+    },
+    {
+      "between": [
+        1200,
+        1280
+      ],
+      "what": "container width 1200→1280"
+    },
+    {
+      "between": [
+        1280,
+        1366
+      ],
+      "what": "container width 1280→1366"
+    },
+    {
+      "between": [
+        1366,
+        1440
+      ],
+      "what": "container width 1366→1440"
+    },
+    {
+      "between": [
+        1440,
+        1600
+      ],
+      "what": "container width 1440→1450"
+    }
+  ]
+}

@@ -1,0 +1,397 @@
+{
+  "amazing": {
+    "selector": ".amazing-product--card",
+    "count": 3,
+    "variants": [
+      {
+        "classes": "card amazing-product--card shadow-1",
+        "rect": {
+          "x": 12,
+          "y": 1013.1,
+          "w": 366,
+          "h": 412
+        },
+        "computed": {
+          "display": "flex",
+          "flexDirection": "column",
+          "padding": "0px",
+          "borderRadius": "20px",
+          "border": "0px none rgb(33, 37, 41)",
+          "boxShadow": "rgba(0, 0, 0, 0) 0px 3px 5px 0px",
+          "backgroundColor": "rgb(232, 236, 240)",
+          "gap": "normal"
+        },
+        "image": {
+          "src": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736682474.76144.webp",
+          "natural": {
+            "w": 0,
+            "h": 0
+          },
+          "rendered": {
+            "w": 0,
+            "h": 0
+          },
+          "objectFit": "fill"
+        },
+        "title": {
+          "text": "لامپ هدلایت خودرو کانپکس مدل M8 H7 بسته 2 عددی",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "lineHeight": "21.6px",
+          "color": "rgb(33, 37, 41)",
+          "webkitLineClamp": "none",
+          "overflow": "hidden"
+        },
+        "price": {
+          "text": "1,200,000",
+          "fontSize": "12px",
+          "fontWeight": "500",
+          "color": "rgb(196, 203, 214)"
+        },
+        "discount": {
+          "text": "8",
+          "backgroundColor": "rgb(248, 162, 3)",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "12px",
+          "borderRadius": "12px 12px 12px 4px"
+        }
+      }
+    ]
+  },
+  "smart": {
+    "selector": ".smart-product--card",
+    "count": 1,
+    "variants": [
+      {
+        "classes": "smart-product--card",
+        "rect": {
+          "x": 12,
+          "y": 2148.8,
+          "w": 366,
+          "h": 533.7
+        },
+        "computed": {
+          "display": "block",
+          "flexDirection": "row",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(33, 37, 41)",
+          "boxShadow": "none",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "gap": "normal"
+        },
+        "image": {
+          "src": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736710054.23797.webp",
+          "natural": {
+            "w": 800,
+            "h": 800
+          },
+          "rendered": {
+            "w": 100,
+            "h": 100
+          },
+          "objectFit": "fill"
+        },
+        "title": {
+          "text": "روغن موتور",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "22.5px",
+          "color": "rgb(33, 37, 41)",
+          "webkitLineClamp": "none",
+          "overflow": "visible"
+        },
+        "price": {
+          "text": "750,000",
+          "fontSize": "14px",
+          "fontWeight": "700",
+          "color": "rgb(28, 28, 37)"
+        },
+        "discount": {
+          "text": "6",
+          "backgroundColor": "rgb(248, 162, 3)",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "12px",
+          "borderRadius": "12px 12px 12px 4px"
+        }
+      }
+    ]
+  },
+  "related": {
+    "selector": ".related-product-container .card",
+    "count": 15,
+    "variants": [
+      {
+        "classes": "card product",
+        "rect": {
+          "x": 196.5,
+          "y": 1686.4,
+          "w": 161.5,
+          "h": 304
+        },
+        "computed": {
+          "display": "flex",
+          "flexDirection": "column",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(33, 37, 41)",
+          "boxShadow": "none",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "gap": "normal"
+        },
+        "image": {
+          "src": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736713100.43916.webp",
+          "natural": {
+            "w": 800,
+            "h": 800
+          },
+          "rendered": {
+            "w": 130,
+            "h": 130
+          },
+          "objectFit": "fill"
+        },
+        "title": {
+          "text": "روغن موتور پتروناس  مدل 800 SyntiumEU کد 885869 حجم 4 لیتر",
+          "fontSize": "13px",
+          "fontWeight": "500",
+          "lineHeight": "21.6px",
+          "color": "rgb(33, 37, 41)",
+          "webkitLineClamp": "none",
+          "overflow": "hidden"
+        },
+        "price": {
+          "text": "950,000",
+          "fontSize": "14px",
+          "fontWeight": "700",
+          "color": "rgb(28, 28, 37)"
+        },
+        "discount": null
+      }
+    ]
+  },
+  "single-slider": {
+    "selector": ".single-product-slider .card",
+    "count": 9,
+    "variants": [
+      {
+        "classes": "card product",
+        "rect": {
+          "x": 197.5,
+          "y": 5154.7,
+          "w": 180.5,
+          "h": 331
+        },
+        "computed": {
+          "display": "flex",
+          "flexDirection": "column",
+          "padding": "0px",
+          "borderRadius": "30px",
+          "border": "0px none rgb(33, 37, 41)",
+          "boxShadow": "none",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "gap": "normal"
+        },
+        "image": {
+          "src": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736801623.63624.webp",
+          "natural": {
+            "w": 800,
+            "h": 800
+          },
+          "rendered": {
+            "w": 130,
+            "h": 130
+          },
+          "objectFit": "fill"
+        },
+        "title": {
+          "text": "کمپرسور هوا کنزاکس مدل KAC-13 مدل چندکاره اتوماتیک",
+          "fontSize": "12px",
+          "fontWeight": "500",
+          "lineHeight": "21.6px",
+          "color": "rgb(33, 37, 41)",
+          "webkitLineClamp": "none",
+          "overflow": "hidden"
+        },
+        "price": {
+          "text": "2,690,000",
+          "fontSize": "12px",
+          "fontWeight": "300",
+          "color": "rgb(196, 203, 214)"
+        },
+        "discount": {
+          "text": "5",
+          "backgroundColor": "rgb(248, 162, 3)",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "11px",
+          "borderRadius": "12px 12px 12px 4px"
+        }
+      }
+    ]
+  },
+  "story": {
+    "selector": ".story-product",
+    "count": 8,
+    "variants": [
+      {
+        "classes": "story-product card",
+        "rect": {
+          "x": 10,
+          "y": 6651,
+          "w": 370,
+          "h": 72
+        },
+        "computed": {
+          "display": "flex",
+          "flexDirection": "column",
+          "padding": "0px",
+          "borderRadius": "10px",
+          "border": "0px none rgb(33, 37, 41)",
+          "boxShadow": "none",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "gap": "normal"
+        },
+        "image": {
+          "src": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736763925.55473.webp",
+          "natural": {
+            "w": 600,
+            "h": 600
+          },
+          "rendered": {
+            "w": 60,
+            "h": 60
+          },
+          "objectFit": "cover"
+        },
+        "title": {
+          "text": "چراغ خطر عقب چپ گروه پژوهش صنعت مدرن کد L1 مناسب برای دنا",
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "lineHeight": "15px",
+          "color": "rgb(28, 28, 37)",
+          "webkitLineClamp": "none",
+          "overflow": "hidden"
+        },
+        "price": {
+          "text": "700,000",
+          "fontSize": "14px",
+          "fontWeight": "700",
+          "color": "rgb(28, 28, 37)"
+        },
+        "discount": {
+          "text": "8",
+          "backgroundColor": "rgb(248, 162, 3)",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "11px",
+          "borderRadius": "12px 12px 12px 4px"
+        }
+      }
+    ]
+  },
+  "sm-product-list": {
+    "selector": ".sm-product-list-type-1",
+    "count": 1,
+    "variants": [
+      {
+        "classes": "col-lg-4 d-flex sm-product-list-type-1",
+        "rect": {
+          "x": 0,
+          "y": 421.8,
+          "w": 390,
+          "h": 299.2
+        },
+        "computed": {
+          "display": "flex",
+          "flexDirection": "column",
+          "padding": "0px 12px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(33, 37, 41)",
+          "boxShadow": "none",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "gap": "normal"
+        },
+        "image": {
+          "src": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736714148.51039.webp",
+          "natural": {
+            "w": 800,
+            "h": 800
+          },
+          "rendered": {
+            "w": 70,
+            "h": 70
+          },
+          "objectFit": "fill"
+        },
+        "title": {
+          "text": "چراغ عقب چپ جمع ساز مدل JT123B مناسب برای سمند",
+          "fontSize": "14px",
+          "fontWeight": "400",
+          "lineHeight": "16.8px",
+          "color": "rgb(33, 37, 41)",
+          "webkitLineClamp": "none",
+          "overflow": "hidden"
+        },
+        "price": {
+          "text": "360,000",
+          "fontSize": "16px",
+          "fontWeight": "900",
+          "color": "rgb(0, 96, 255)"
+        },
+        "discount": null
+      }
+    ]
+  },
+  "column": {
+    "selector": ".column-product-container .card",
+    "count": 24,
+    "variants": [
+      {
+        "classes": "card product-horizontal",
+        "rect": {
+          "x": 12.5,
+          "y": 3036.2,
+          "w": 365,
+          "h": 132
+        },
+        "computed": {
+          "display": "flex",
+          "flexDirection": "column",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(33, 37, 41)",
+          "boxShadow": "none",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "gap": "normal"
+        },
+        "image": {
+          "src": "https://car.vimascript.ir/media/library/2025-01-14/3/file.1736850024.72548.webp",
+          "natural": {
+            "w": 800,
+            "h": 800
+          },
+          "rendered": {
+            "w": 65,
+            "h": 65
+          },
+          "objectFit": "fill"
+        },
+        "title": {
+          "text": "بلبرینگ چرخ جلو حامد مدل 198 مناسب برای 405 , Pars",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "lineHeight": "24px",
+          "color": "rgb(33, 37, 41)",
+          "webkitLineClamp": "none",
+          "overflow": "hidden"
+        },
+        "price": {
+          "text": "115,000",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "color": "rgb(28, 28, 37)"
+        },
+        "discount": null
+      }
+    ]
+  }
+}

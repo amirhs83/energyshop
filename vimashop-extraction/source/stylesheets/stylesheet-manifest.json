@@ -1,0 +1,55 @@
+{
+  "order": [
+    {
+      "url": "https://car.vimascript.ir/build/assets/app-D-EwCfbR.css",
+      "file": "source/stylesheets/app-D-EwCfbR.css",
+      "bytes": 484217
+    },
+    {
+      "url": "https://car.vimascript.ir/build/assets/MainLayout-CBLEixBb.css",
+      "file": "source/stylesheets/MainLayout-CBLEixBb.css",
+      "bytes": 1983
+    },
+    {
+      "url": "https://car.vimascript.ir/build/assets/jalalidatepicker-CnkDDczl.css",
+      "file": "source/stylesheets/jalalidatepicker-CnkDDczl.css",
+      "bytes": 7246
+    },
+    {
+      "url": "https://car.vimascript.ir/build/assets/swiper-bundle-DrFcrWHL.css",
+      "file": "source/stylesheets/swiper-bundle-DrFcrWHL.css",
+      "bytes": 17783
+    },
+    {
+      "url": "https://car.vimascript.ir/build/assets/app-BMvuqEMP.css",
+      "file": "source/stylesheets/app-BMvuqEMP.css",
+      "bytes": 624728
+    },
+    {
+      "url": "https://car.vimascript.ir/build/assets/simplebar-CLu9E2VE.css",
+      "file": "source/stylesheets/simplebar-CLu9E2VE.css",
+      "bytes": 3068
+    },
+    {
+      "url": "https://car.vimascript.ir/build/assets/useToastify-Dbbx3F5k.css",
+      "file": "source/stylesheets/useToastify-Dbbx3F5k.css",
+      "bytes": 1143
+    },
+    {
+      "url": "https://car.vimascript.ir/build/assets/ProductList8-BQMpddH2.css",
+      "file": "source/stylesheets/ProductList8-BQMpddH2.css",
+      "bytes": 5756
+    },
+    {
+      "url": "https://car.vimascript.ir/build/assets/BrandList3-DmjvSObd.css",
+      "file": "source/stylesheets/BrandList3-DmjvSObd.css",
+      "bytes": 5230
+    },
+    {
+      "url": "https://car.vimascript.ir/build/assets/FooterType4-DvISOQud.css",
+      "file": "source/stylesheets/FooterType4-DvISOQud.css",
+      "bytes": 10925
+    }
+  ],
+  "note": "ترتیب بارگذاری مطابق ترتیب تگ‌های link در DOM"
+}

@@ -1,0 +1,1228 @@
+{
+  "generatedAt": "2026-11-30T15:09:21.435Z",
+  "source": "https://car.vimascript.ir/",
+  "totalFiles": 305,
+  "totalBytes": 71796673,
+  "files": [
+    {
+      "path": "ENVIRONMENT.json",
+      "bytes": 533
+    },
+    {
+      "path": "EXTRACTION_REPORT.md",
+      "bytes": 13094
+    },
+    {
+      "path": "IMPLEMENTATION_HANDOFF.md",
+      "bytes": 11141
+    },
+    {
+      "path": "LIMITATIONS.md",
+      "bytes": 4532
+    },
+    {
+      "path": "README.md",
+      "bytes": 8341
+    },
+    {
+      "path": "TECHNOLOGY_REPORT.json",
+      "bytes": 2812
+    },
+    {
+      "path": "TECHNOLOGY_REPORT.md",
+      "bytes": 4485
+    },
+    {
+      "path": "VALIDATION_REPORT.md",
+      "bytes": 4377
+    },
+    {
+      "path": "assets/asset-manifest.json",
+      "bytes": 50473
+    },
+    {
+      "path": "assets/banners/file.1736699119.52020.webp",
+      "bytes": 27744
+    },
+    {
+      "path": "assets/banners/file.1736700859.41955.webp",
+      "bytes": 40402
+    },
+    {
+      "path": "assets/banners/file.1736700912.41917.webp",
+      "bytes": 13946
+    },
+    {
+      "path": "assets/banners/file.1736792469.35879.webp",
+      "bytes": 22298
+    },
+    {
+      "path": "assets/banners/file.1736799203.62414.webp",
+      "bytes": 12464
+    },
+    {
+      "path": "assets/banners/file.1736852801.27717.webp",
+      "bytes": 9440
+    },
+    {
+      "path": "assets/banners/file.1736853057.14332.webp",
+      "bytes": 8192
+    },
+    {
+      "path": "assets/banners/file.1736860214.21292.webp",
+      "bytes": 32232
+    },
+    {
+      "path": "assets/banners/file.1768966309.85371.webp",
+      "bytes": 10644
+    },
+    {
+      "path": "assets/category-images/file.1736692318.70567.webp",
+      "bytes": 114998
+    },
+    {
+      "path": "assets/category-images/file.1736692832.27250.webp",
+      "bytes": 30324
+    },
+    {
+      "path": "assets/category-images/file.1736693475.55489.webp",
+      "bytes": 21020
+    },
+    {
+      "path": "assets/category-images/file.1736693911.37304.webp",
+      "bytes": 91608
+    },
+    {
+      "path": "assets/category-images/file.1736694290.47741.webp",
+      "bytes": 94462
+    },
+    {
+      "path": "assets/category-images/file.1736695480.47726.webp",
+      "bytes": 14974
+    },
+    {
+      "path": "assets/category-images/file.1736695649.95983.webp",
+      "bytes": 8866
+    },
+    {
+      "path": "assets/category-images/file.1736695897.94864.webp",
+      "bytes": 91444
+    },
+    {
+      "path": "assets/category-images/file.1736696287.10202.webp",
+      "bytes": 30148
+    },
+    {
+      "path": "assets/category-images/file.1736696524.43615.webp",
+      "bytes": 8256
+    },
+    {
+      "path": "assets/fonts/AdobeClean-black-C3x6gr8l.otf",
+      "bytes": 256508
+    },
+    {
+      "path": "assets/fonts/AdobeClean-bold-DrurWkA_.otf",
+      "bytes": 254136
+    },
+    {
+      "path": "assets/fonts/AdobeClean-extrabold-CtY_ADcM.otf",
+      "bytes": 256680
+    },
+    {
+      "path": "assets/fonts/AdobeClean-light-CL1ir4LS.otf",
+      "bytes": 246852
+    },
+    {
+      "path": "assets/fonts/AdobeClean-medium-S6kEzhKL.otf",
+      "bytes": 246940
+    },
+    {
+      "path": "assets/fonts/AdobeClean-regular-CVsq5gF7.otf",
+      "bytes": 249900
+    },
+    {
+      "path": "assets/fonts/IRANYekanX-Bold-4UP0kO0V.woff",
+      "bytes": 37356
+    },
+    {
+      "path": "assets/fonts/IRANYekanX-Bold-B3EUfDkF.woff2",
+      "bytes": 28820
+    },
+    {
+      "path": "assets/fonts/IRANYekanX-ExtraBold-Dyyvs8EZ.woff",
+      "bytes": 37224
+    },
+    {
+      "path": "assets/fonts/IRANYekanX-ExtraBold-fw30B3KT.woff2",
+      "bytes": 28696
+    },
+    {
+      "path": "assets/fonts/IRANYekanX-Light-C_vNjDuv.woff",
+      "bytes": 36752
+    },
+    {
+      "path": "assets/fonts/IRANYekanX-Light-CiT9B-t6.woff2",
+      "bytes": 28184
+    },
+    {
+      "path": "assets/fonts/IRANYekanX-Medium-CXpkHuLl.woff",
+      "bytes": 37176
+    },
+    {
+      "path": "assets/fonts/IRANYekanX-Medium-sNcE5o7O.woff2",
+      "bytes": 28720
+    },
+    {
+      "path": "assets/fonts/IRANYekanX-Regular-DSgknM3V.woff2",
+      "bytes": 26292
+    },
+    {
+      "path": "assets/fonts/IRANYekanX-Regular-DpO9CZdz.woff",
+      "bytes": 34640
+    },
+    {
+      "path": "assets/fonts/font-manifest.json",
+      "bytes": 7969
+    },
+    {
+      "path": "assets/fonts/remixicon-BVOYbT3K.woff2",
+      "bytes": 163200
+    },
+    {
+      "path": "assets/fonts/remixicon-D9ZyeRwQ.ttf",
+      "bytes": 525572
+    },
+    {
+      "path": "assets/fonts/remixicon-DUK49BtM.eot",
+      "bytes": 525744
+    },
+    {
+      "path": "assets/fonts/remixicon-DfzPQSMi.woff",
+      "bytes": 224116
+    },
+    {
+      "path": "assets/fonts/remixicon-ncU_JTfY.svg",
+      "bytes": 2460531
+    },
+    {
+      "path": "assets/logos/01.png",
+      "bytes": 19151
+    },
+    {
+      "path": "assets/logos/02.png",
+      "bytes": 17263
+    },
+    {
+      "path": "assets/logos/file.1736631603.77232.webp",
+      "bytes": 2652
+    },
+    {
+      "path": "assets/logos/file.1736704448.36439.webp",
+      "bytes": 18622
+    },
+    {
+      "path": "assets/logos/file.1736708594.81208.webp",
+      "bytes": 16702
+    },
+    {
+      "path": "assets/logos/file.1736763925.55473.webp",
+      "bytes": 9394
+    },
+    {
+      "path": "assets/logos/file.1736767619.39314.webp",
+      "bytes": 12022
+    },
+    {
+      "path": "assets/logos/file.1736769677.14146.webp",
+      "bytes": 2746
+    },
+    {
+      "path": "assets/logos/file.1736777722.39255.webp",
+      "bytes": 4604
+    },
+    {
+      "path": "assets/logos/file.1736778216.39126.webp",
+      "bytes": 3346
+    },
+    {
+      "path": "assets/logos/file.1736778668.43658.webp",
+      "bytes": 864
+    },
+    {
+      "path": "assets/logos/file.1736779747.21865.webp",
+      "bytes": 2800
+    },
+    {
+      "path": "assets/logos/file.1736779878.54799.webp",
+      "bytes": 3996
+    },
+    {
+      "path": "assets/logos/file.1736780009.79829.webp",
+      "bytes": 2300
+    },
+    {
+      "path": "assets/logos/file.1736780189.48830.webp",
+      "bytes": 2420
+    },
+    {
+      "path": "assets/logos/file.1736780368.27117.webp",
+      "bytes": 8168
+    },
+    {
+      "path": "assets/logos/file.1736780507.74102.webp",
+      "bytes": 7512
+    },
+    {
+      "path": "assets/logos/file.1736780758.20040.webp",
+      "bytes": 3972
+    },
+    {
+      "path": "assets/logos/file.1736800627.32736.webp",
+      "bytes": 17046
+    },
+    {
+      "path": "assets/logos/file.1736801171.44215.webp",
+      "bytes": 15648
+    },
+    {
+      "path": "assets/logos/file.1736850732.24344.webp",
+      "bytes": 16840
+    },
+    {
+      "path": "assets/product-images/file.1736631787.69467.webp",
+      "bytes": 5332
+    },
+    {
+      "path": "assets/product-images/file.1736682474.76144.webp",
+      "bytes": 2842
+    },
+    {
+      "path": "assets/product-images/file.1736704448.36439.webp",
+      "bytes": 18622
+    },
+    {
+      "path": "assets/product-images/file.1736708594.81208.webp",
+      "bytes": 16702
+    },
+    {
+      "path": "assets/product-images/file.1736710054.23797.webp",
+      "bytes": 19272
+    },
+    {
+      "path": "assets/product-images/file.1736710364.28748.webp",
+      "bytes": 16278
+    },
+    {
+      "path": "assets/product-images/file.1736710666.43273.webp",
+      "bytes": 25126
+    },
+    {
+      "path": "assets/product-images/file.1736711221.80403.webp",
+      "bytes": 15532
+    },
+    {
+      "path": "assets/product-images/file.1736714148.51039.webp",
+      "bytes": 15466
+    },
+    {
+      "path": "assets/product-images/file.1736763925.55473.webp",
+      "bytes": 9394
+    },
+    {
+      "path": "assets/product-images/file.1736764235.15130.webp",
+      "bytes": 20756
+    },
+    {
+      "path": "assets/product-images/file.1736764333.52817.webp",
+      "bytes": 24722
+    },
+    {
+      "path": "assets/product-images/file.1736764562.85996.webp",
+      "bytes": 10558
+    },
+    {
+      "path": "assets/product-images/file.1736781288.52956.webp",
+      "bytes": 16468
+    },
+    {
+      "path": "assets/product-images/file.1736782692.52155.webp",
+      "bytes": 35230
+    },
+    {
+      "path": "assets/product-images/file.1736783333.49271.webp",
+      "bytes": 29900
+    },
+    {
+      "path": "assets/product-images/file.1736800627.32736.webp",
+      "bytes": 17046
+    },
+    {
+      "path": "assets/product-images/file.1736801171.44215.webp",
+      "bytes": 15648
+    },
+    {
+      "path": "assets/product-images/file.1736802129.55888.webp",
+      "bytes": 16302
+    },
+    {
+      "path": "assets/product-images/file.1736850024.72548.webp",
+      "bytes": 13206
+    },
+    {
+      "path": "assets/product-images/file.1736850732.24344.webp",
+      "bytes": 16840
+    },
+    {
+      "path": "assets/product-images/file.1736862535.82765.webp",
+      "bytes": 31010
+    },
+    {
+      "path": "assets/product-images/file.1736863569.35553.webp",
+      "bytes": 10542
+    },
+    {
+      "path": "assets/product-images/file.1736863837.46593.webp",
+      "bytes": 27388
+    },
+    {
+      "path": "assets/product-images/file.1736865277.43179.webp",
+      "bytes": 11156
+    },
+    {
+      "path": "assets/product-images/file.1736866063.65293.webp",
+      "bytes": 10546
+    },
+    {
+      "path": "assets/product-images/file.1736867341.98478.webp",
+      "bytes": 10228
+    },
+    {
+      "path": "assets/product-images/file.1736937526.66943.webp",
+      "bytes": 5364
+    },
+    {
+      "path": "assets/product-images/file.1736937840.33755.webp",
+      "bytes": 45236
+    },
+    {
+      "path": "assets/product-images/file.1736938081.36617.webp",
+      "bytes": 7232
+    },
+    {
+      "path": "assets/product-images/file.1736938602.99187.webp",
+      "bytes": 17826
+    },
+    {
+      "path": "assets/product-images/file.1736938724.58426.webp",
+      "bytes": 11790
+    },
+    {
+      "path": "assets/product-images/file.1736938959.57257.webp",
+      "bytes": 3796
+    },
+    {
+      "path": "assets/product-images/file.1736939152.92573.webp",
+      "bytes": 3814
+    },
+    {
+      "path": "assets/product-images/file.1736939356.69287.webp",
+      "bytes": 31426
+    },
+    {
+      "path": "assets/product-images/file.1736941036.72496.webp",
+      "bytes": 11326
+    },
+    {
+      "path": "assets/product-images/file.1736941143.61678.webp",
+      "bytes": 16228
+    },
+    {
+      "path": "assets/product-images/file.1736941338.11988.webp",
+      "bytes": 5696
+    },
+    {
+      "path": "assets/product-images/file.1736941657.66176.webp",
+      "bytes": 36340
+    },
+    {
+      "path": "assets/product-images/file.1736941738.29238.webp",
+      "bytes": 8628
+    },
+    {
+      "path": "assets/product-images/store-logo.png",
+      "bytes": 6565
+    },
+    {
+      "path": "behavior/interactions.json",
+      "bytes": 2582
+    },
+    {
+      "path": "behavior/loading-states.json",
+      "bytes": 311
+    },
+    {
+      "path": "behavior/mobile-drawer.json",
+      "bytes": 1639
+    },
+    {
+      "path": "behavior/mobile-navigation-open.json",
+      "bytes": 3446
+    },
+    {
+      "path": "behavior/mobile-navigation-panel.json",
+      "bytes": 2408
+    },
+    {
+      "path": "behavior/navigation.json",
+      "bytes": 949
+    },
+    {
+      "path": "behavior/rtl-analysis.json",
+      "bytes": 791
+    },
+    {
+      "path": "behavior/search.json",
+      "bytes": 922
+    },
+    {
+      "path": "behavior/sliders.json",
+      "bytes": 18257
+    },
+    {
+      "path": "behavior/sticky-step0.json",
+      "bytes": 76
+    },
+    {
+      "path": "behavior/sticky-step900.json",
+      "bytes": 117
+    },
+    {
+      "path": "components/banners/banners-analysis.json",
+      "bytes": 2899
+    },
+    {
+      "path": "components/component-index.json",
+      "bytes": 7231
+    },
+    {
+      "path": "components/floating-elements/desktop-floating-support.png",
+      "bytes": 3438
+    },
+    {
+      "path": "components/footer/footer-analysis.json",
+      "bytes": 5654
+    },
+    {
+      "path": "components/header/desktop-header-analysis.json",
+      "bytes": 12786
+    },
+    {
+      "path": "components/header/desktop-header-dom-structure.json",
+      "bytes": 2878
+    },
+    {
+      "path": "components/header/mobile-bottom-navigation.json",
+      "bytes": 2479
+    },
+    {
+      "path": "components/header/mobile-header-analysis.json",
+      "bytes": 7561
+    },
+    {
+      "path": "components/navigation/archive-products-button.json",
+      "bytes": 448
+    },
+    {
+      "path": "components/navigation/mega-menu-open.json",
+      "bytes": 14801
+    },
+    {
+      "path": "components/product-cards/desktop-card-analysis.json",
+      "bytes": 16067
+    },
+    {
+      "path": "components/product-cards/mobile-card-analysis.json",
+      "bytes": 10782
+    },
+    {
+      "path": "data/api-endpoints.json",
+      "bytes": 140
+    },
+    {
+      "path": "data/banners.json",
+      "bytes": 16042
+    },
+    {
+      "path": "data/categories.json",
+      "bytes": 3376
+    },
+    {
+      "path": "data/homepage-inventory.json",
+      "bytes": 19237
+    },
+    {
+      "path": "data/homepage-snapshot.json",
+      "bytes": 47448
+    },
+    {
+      "path": "data/network-manifest.json",
+      "bytes": 39512
+    },
+    {
+      "path": "data/products.json",
+      "bytes": 26949
+    },
+    {
+      "path": "data/top-level-structure.json",
+      "bytes": 2162
+    },
+    {
+      "path": "design-system/animations.json",
+      "bytes": 2606
+    },
+    {
+      "path": "design-system/borders.json",
+      "bytes": 414
+    },
+    {
+      "path": "design-system/breakpoints.json",
+      "bytes": 1089
+    },
+    {
+      "path": "design-system/colors-css-usage.json",
+      "bytes": 40865
+    },
+    {
+      "path": "design-system/colors.json",
+      "bytes": 8903
+    },
+    {
+      "path": "design-system/computed-styles-key-elements.json",
+      "bytes": 23091
+    },
+    {
+      "path": "design-system/containers.json",
+      "bytes": 21673
+    },
+    {
+      "path": "design-system/css-variables.json",
+      "bytes": 74718
+    },
+    {
+      "path": "design-system/font-faces.json",
+      "bytes": 5860
+    },
+    {
+      "path": "design-system/grid.json",
+      "bytes": 174
+    },
+    {
+      "path": "design-system/shadows.json",
+      "bytes": 20
+    },
+    {
+      "path": "design-system/spacing.json",
+      "bytes": 184
+    },
+    {
+      "path": "design-system/typography-usage.json",
+      "bytes": 703
+    },
+    {
+      "path": "design-system/typography.json",
+      "bytes": 7027
+    },
+    {
+      "path": "design-system/visual-effects.json",
+      "bytes": 3150
+    },
+    {
+      "path": "design-system/z-index.json",
+      "bytes": 102
+    },
+    {
+      "path": "extraction-manifest.json",
+      "bytes": 28401
+    },
+    {
+      "path": "measurements/breakpoint-analysis.json",
+      "bytes": 12198
+    },
+    {
+      "path": "measurements/desktop/desktop-1024x768-cards.json",
+      "bytes": 1281
+    },
+    {
+      "path": "measurements/desktop/desktop-1024x768-measurements.json",
+      "bytes": 24044
+    },
+    {
+      "path": "measurements/desktop/desktop-1280x800-cards.json",
+      "bytes": 1287
+    },
+    {
+      "path": "measurements/desktop/desktop-1280x800-measurements.json",
+      "bytes": 24100
+    },
+    {
+      "path": "measurements/desktop/desktop-1366x768-cards.json",
+      "bytes": 1287
+    },
+    {
+      "path": "measurements/desktop/desktop-1366x768-measurements.json",
+      "bytes": 24040
+    },
+    {
+      "path": "measurements/desktop/desktop-1440x900-cards.json",
+      "bytes": 1287
+    },
+    {
+      "path": "measurements/desktop/desktop-1440x900-measurements.json",
+      "bytes": 24044
+    },
+    {
+      "path": "measurements/desktop/desktop-1920x1080-cards.json",
+      "bytes": 1283
+    },
+    {
+      "path": "measurements/desktop/desktop-1920x1080-measurements.json",
+      "bytes": 24060
+    },
+    {
+      "path": "measurements/mobile/mobile-360x800-cards.json",
+      "bytes": 1277
+    },
+    {
+      "path": "measurements/mobile/mobile-360x800-measurements.json",
+      "bytes": 23878
+    },
+    {
+      "path": "measurements/mobile/mobile-375x812-cards.json",
+      "bytes": 1273
+    },
+    {
+      "path": "measurements/mobile/mobile-375x812-measurements.json",
+      "bytes": 23907
+    },
+    {
+      "path": "measurements/mobile/mobile-390x844-cards.json",
+      "bytes": 1277
+    },
+    {
+      "path": "measurements/mobile/mobile-390x844-measurements.json",
+      "bytes": 23807
+    },
+    {
+      "path": "measurements/mobile/mobile-414x896-cards.json",
+      "bytes": 1277
+    },
+    {
+      "path": "measurements/mobile/mobile-414x896-measurements.json",
+      "bytes": 23839
+    },
+    {
+      "path": "measurements/mobile/mobile-430x932-cards.json",
+      "bytes": 1277
+    },
+    {
+      "path": "measurements/mobile/mobile-430x932-measurements.json",
+      "bytes": 23855
+    },
+    {
+      "path": "measurements/mobile/mobile-440x956-cards.json",
+      "bytes": 1277
+    },
+    {
+      "path": "measurements/mobile/mobile-440x956-measurements.json",
+      "bytes": 23879
+    },
+    {
+      "path": "measurements/tablet/tablet-768x1024-cards.json",
+      "bytes": 1285
+    },
+    {
+      "path": "measurements/tablet/tablet-768x1024-measurements.json",
+      "bytes": 24057
+    },
+    {
+      "path": "measurements/tablet/tablet-834x1194-cards.json",
+      "bytes": 1285
+    },
+    {
+      "path": "measurements/tablet/tablet-834x1194-measurements.json",
+      "bytes": 23967
+    },
+    {
+      "path": "performance/loading-analysis.md",
+      "bytes": 2033
+    },
+    {
+      "path": "performance/performance-report.json",
+      "bytes": 1302
+    },
+    {
+      "path": "screenshots/components/desktop-blog-section.png",
+      "bytes": 301854
+    },
+    {
+      "path": "screenshots/components/desktop-brands-slider.png",
+      "bytes": 22872
+    },
+    {
+      "path": "screenshots/components/desktop-categories-slider.png",
+      "bytes": 76770
+    },
+    {
+      "path": "screenshots/components/desktop-floating-support.png",
+      "bytes": 3438
+    },
+    {
+      "path": "screenshots/components/desktop-footer.png",
+      "bytes": 80373
+    },
+    {
+      "path": "screenshots/components/desktop-header-full.png",
+      "bytes": 87120
+    },
+    {
+      "path": "screenshots/components/desktop-hero-slider.png",
+      "bytes": 116502
+    },
+    {
+      "path": "screenshots/components/desktop-page-header.png",
+      "bytes": 22146
+    },
+    {
+      "path": "screenshots/components/desktop-product-card-amazing.png",
+      "bytes": 114594
+    },
+    {
+      "path": "screenshots/components/desktop-product-card-column.png",
+      "bytes": 9792
+    },
+    {
+      "path": "screenshots/components/desktop-product-card-discounted.png",
+      "bytes": 115143
+    },
+    {
+      "path": "screenshots/components/desktop-product-card-hover.png",
+      "bytes": 22912
+    },
+    {
+      "path": "screenshots/components/desktop-product-card-related.png",
+      "bytes": 2180
+    },
+    {
+      "path": "screenshots/components/desktop-product-card-smart.png",
+      "bytes": 129600
+    },
+    {
+      "path": "screenshots/components/desktop-sm-product-list.png",
+      "bytes": 26084
+    },
+    {
+      "path": "screenshots/components/desktop-top-banner.png",
+      "bytes": 64647
+    },
+    {
+      "path": "screenshots/desktop/desktop-1024x768-fullpage.png",
+      "bytes": 1620987
+    },
+    {
+      "path": "screenshots/desktop/desktop-1280x800-fullpage.png",
+      "bytes": 1914323
+    },
+    {
+      "path": "screenshots/desktop/desktop-1366x768-fullpage.png",
+      "bytes": 2269314
+    },
+    {
+      "path": "screenshots/desktop/desktop-1440x900-fullpage.png",
+      "bytes": 2012042
+    },
+    {
+      "path": "screenshots/desktop/desktop-1920x1080-fullpage.png",
+      "bytes": 2494484
+    },
+    {
+      "path": "screenshots/first-fold/desktop-1024x768-first-fold.png",
+      "bytes": 369092
+    },
+    {
+      "path": "screenshots/first-fold/desktop-1280x800-first-fold.png",
+      "bytes": 456733
+    },
+    {
+      "path": "screenshots/first-fold/desktop-1366x768-first-fold.png",
+      "bytes": 449225
+    },
+    {
+      "path": "screenshots/first-fold/desktop-1440x900-first-fold.png",
+      "bytes": 537550
+    },
+    {
+      "path": "screenshots/first-fold/desktop-1920x1080-first-fold.png",
+      "bytes": 650028
+    },
+    {
+      "path": "screenshots/first-fold/mobile-360x800-first-fold.png",
+      "bytes": 453182
+    },
+    {
+      "path": "screenshots/first-fold/mobile-375x812-first-fold.png",
+      "bytes": 524596
+    },
+    {
+      "path": "screenshots/first-fold/mobile-390x844-first-fold.png",
+      "bytes": 475333
+    },
+    {
+      "path": "screenshots/first-fold/mobile-414x896-first-fold.png",
+      "bytes": 229703
+    },
+    {
+      "path": "screenshots/first-fold/mobile-430x932-first-fold.png",
+      "bytes": 419005
+    },
+    {
+      "path": "screenshots/first-fold/mobile-440x956-first-fold.png",
+      "bytes": 509322
+    },
+    {
+      "path": "screenshots/first-fold/tablet-768x1024-first-fold.png",
+      "bytes": 651346
+    },
+    {
+      "path": "screenshots/first-fold/tablet-834x1194-first-fold.png",
+      "bytes": 1119559
+    },
+    {
+      "path": "screenshots/interactions/mobile-360x800-navigation-open.png",
+      "bytes": 540431
+    },
+    {
+      "path": "screenshots/interactions/mobile-375x812-navigation-open.png",
+      "bytes": 615947
+    },
+    {
+      "path": "screenshots/interactions/mobile-390x844-navigation-open.png",
+      "bytes": 628578
+    },
+    {
+      "path": "screenshots/interactions/mobile-414x896-navigation-open.png",
+      "bytes": 406322
+    },
+    {
+      "path": "screenshots/interactions/mobile-430x932-navigation-open.png",
+      "bytes": 779472
+    },
+    {
+      "path": "screenshots/interactions/mobile-440x956-navigation-open.png",
+      "bytes": 845499
+    },
+    {
+      "path": "screenshots/interactions/tablet-768x1024-navigation-open.png",
+      "bytes": 653640
+    },
+    {
+      "path": "screenshots/mobile/mobile-360x800-fullpage.png",
+      "bytes": 3737927
+    },
+    {
+      "path": "screenshots/mobile/mobile-375x812-fullpage.png",
+      "bytes": 5350478
+    },
+    {
+      "path": "screenshots/mobile/mobile-390x844-fullpage.png",
+      "bytes": 5227193
+    },
+    {
+      "path": "screenshots/mobile/mobile-414x896-fullpage.png",
+      "bytes": 2998352
+    },
+    {
+      "path": "screenshots/mobile/mobile-430x932-fullpage.png",
+      "bytes": 5433406
+    },
+    {
+      "path": "screenshots/mobile/mobile-440x956-fullpage.png",
+      "bytes": 5519492
+    },
+    {
+      "path": "screenshots/screenshot-manifest.json",
+      "bytes": 13238
+    },
+    {
+      "path": "screenshots/tablet/tablet-768x1024-fullpage.png",
+      "bytes": 4718919
+    },
+    {
+      "path": "screenshots/tablet/tablet-834x1194-fullpage.png",
+      "bytes": 4878081
+    },
+    {
+      "path": "screenshots/viewer-desktop.png",
+      "bytes": 112028
+    },
+    {
+      "path": "screenshots/viewer-mobile.png",
+      "bytes": 49250
+    },
+    {
+      "path": "screenshots/viewer-shots-tab.png",
+      "bytes": 215831
+    },
+    {
+      "path": "scripts/breakpoint-analysis.js",
+      "bytes": 4188
+    },
+    {
+      "path": "scripts/capture-screenshots.js",
+      "bytes": 8479
+    },
+    {
+      "path": "scripts/deep-mobile.js",
+      "bytes": 8908
+    },
+    {
+      "path": "scripts/eval-to-file.sh",
+      "bytes": 628
+    },
+    {
+      "path": "scripts/evals/archive-menu.js",
+      "bytes": 750
+    },
+    {
+      "path": "scripts/evals/banners.js",
+      "bytes": 944
+    },
+    {
+      "path": "scripts/evals/bottom-nav.js",
+      "bytes": 1514
+    },
+    {
+      "path": "scripts/evals/drawer-open.js",
+      "bytes": 1535
+    },
+    {
+      "path": "scripts/evals/drawer-open2.js",
+      "bytes": 1863
+    },
+    {
+      "path": "scripts/evals/drawer-open3.js",
+      "bytes": 1042
+    },
+    {
+      "path": "scripts/evals/footer.js",
+      "bytes": 1906
+    },
+    {
+      "path": "scripts/evals/header-desktop.js",
+      "bytes": 4013
+    },
+    {
+      "path": "scripts/evals/header-nav-structure.js",
+      "bytes": 594
+    },
+    {
+      "path": "scripts/evals/mega-menu.js",
+      "bytes": 1386
+    },
+    {
+      "path": "scripts/evals/rtl-analysis.js",
+      "bytes": 3150
+    },
+    {
+      "path": "scripts/evals/sliders.js",
+      "bytes": 1751
+    },
+    {
+      "path": "scripts/evals/snapshot.js",
+      "bytes": 4788
+    },
+    {
+      "path": "scripts/evals/sticky.js",
+      "bytes": 1115
+    },
+    {
+      "path": "scripts/extract-assets.js",
+      "bytes": 5082
+    },
+    {
+      "path": "scripts/extract-css.js",
+      "bytes": 11067
+    },
+    {
+      "path": "scripts/extract-dom-sections.js",
+      "bytes": 2736
+    },
+    {
+      "path": "scripts/extract-measurements.js",
+      "bytes": 29776
+    },
+    {
+      "path": "scripts/extract-performance.js",
+      "bytes": 4914
+    },
+    {
+      "path": "scripts/extract.js",
+      "bytes": 9280
+    },
+    {
+      "path": "scripts/generate-tokens.js",
+      "bytes": 5257
+    },
+    {
+      "path": "scripts/measure-viewport.js",
+      "bytes": 5941
+    },
+    {
+      "path": "scripts/merge-css-analysis.js",
+      "bytes": 4264
+    },
+    {
+      "path": "scripts/retry-css.js",
+      "bytes": 1979
+    },
+    {
+      "path": "source/dom-sections/00-header-two.html",
+      "bytes": 23770
+    },
+    {
+      "path": "source/dom-sections/97-bottom-navigation-bar.html",
+      "bytes": 756
+    },
+    {
+      "path": "source/dom-sections/98-support-floating-button.html",
+      "bytes": 1210
+    },
+    {
+      "path": "source/dom-sections/99-footer.html",
+      "bytes": 7308
+    },
+    {
+      "path": "source/dom-sections/section-00-container.html",
+      "bytes": 39753
+    },
+    {
+      "path": "source/dom-sections/section-01-container.html",
+      "bytes": 6829
+    },
+    {
+      "path": "source/dom-sections/section-02-container-banner-middle-2th.html",
+      "bytes": 585
+    },
+    {
+      "path": "source/dom-sections/section-03-container-amazing-product-container.html",
+      "bytes": 24095
+    },
+    {
+      "path": "source/dom-sections/section-04-container.html",
+      "bytes": 7587
+    },
+    {
+      "path": "source/dom-sections/section-05-container.html",
+      "bytes": 16036
+    },
+    {
+      "path": "source/dom-sections/section-06-container-banner-middle-1th.html",
+      "bytes": 559
+    },
+    {
+      "path": "source/dom-sections/section-07-container-smart-product-container.html",
+      "bytes": 26837
+    },
+    {
+      "path": "source/dom-sections/section-08-container.html",
+      "bytes": 23384
+    },
+    {
+      "path": "source/dom-sections/section-09-container-column-product-container.html",
+      "bytes": 20444
+    },
+    {
+      "path": "source/dom-sections/section-10-container-amazing-product-container.html",
+      "bytes": 16438
+    },
+    {
+      "path": "source/dom-sections/section-11-container.html",
+      "bytes": 17707
+    },
+    {
+      "path": "source/dom-sections/section-12-container-column-product-container.html",
+      "bytes": 20302
+    },
+    {
+      "path": "source/dom-sections/section-13-container-amazing-product-container.html",
+      "bytes": 22000
+    },
+    {
+      "path": "source/dom-sections/section-14-container.html",
+      "bytes": 14677
+    },
+    {
+      "path": "source/dom-sections/section-15-container-blog-article-image-box-contain.html",
+      "bytes": 23403
+    },
+    {
+      "path": "source/dom-sections/section-16-container.html",
+      "bytes": 9032
+    },
+    {
+      "path": "source/original-response.html",
+      "bytes": 897
+    },
+    {
+      "path": "source/public-scripts/scripts-list.json",
+      "bytes": 2619
+    },
+    {
+      "path": "source/rendered-dom.html",
+      "bytes": 873120
+    },
+    {
+      "path": "source/stylesheets/BrandList3-DmjvSObd.css",
+      "bytes": 5230
+    },
+    {
+      "path": "source/stylesheets/FooterType4-DvISOQud.css",
+      "bytes": 10925
+    },
+    {
+      "path": "source/stylesheets/MainLayout-CBLEixBb.css",
+      "bytes": 1983
+    },
+    {
+      "path": "source/stylesheets/ProductList8-BQMpddH2.css",
+      "bytes": 5756
+    },
+    {
+      "path": "source/stylesheets/app-BMvuqEMP.css",
+      "bytes": 630621
+    },
+    {
+      "path": "source/stylesheets/app-D-EwCfbR.css",
+      "bytes": 484217
+    },
+    {
+      "path": "source/stylesheets/jalalidatepicker-CnkDDczl.css",
+      "bytes": 7246
+    },
+    {
+      "path": "source/stylesheets/simplebar-CLu9E2VE.css",
+      "bytes": 3068
+    },
+    {
+      "path": "source/stylesheets/stylesheet-manifest.json",
+      "bytes": 1832
+    },
+    {
+      "path": "source/stylesheets/swiper-bundle-DrFcrWHL.css",
+      "bytes": 17783
+    },
+    {
+      "path": "source/stylesheets/useToastify-Dbbx3F5k.css",
+      "bytes": 1143
+    }
+  ]
+}
