@@ -1,0 +1,21 @@
+{
+  "totalMapped": 81,
+  "localOk": 81,
+  "missing": [],
+  "htmlCorrupted": [],
+  "fontsLocal": 26,
+  "fetchedDuringStage3": [
+    "img/temp/01.png",
+    "img/temp/02.png",
+    "img/temp/03.png",
+    "img/temp/store-logo.png",
+    "fonts/toman-D-K3lGL1.svg",
+    "fonts/toman_red-CV8QeJ0t.svg",
+    "fonts/pattern-one-DdwoGMO_.png",
+    "fonts/wallet-pattern-*.png",
+    "~20 additional product images referenced by section DOMs"
+  ],
+  "rateLimited": [
+    "assets/product-images/file.1736800164.56400.webp (absolute reference URL used)"
+  ]
+}

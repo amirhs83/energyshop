@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "category.schema.json",
+  "title": "Category — data/categories.json (۱۰ رکورد، ترتیب واقعی)",
+  "type": "object",
+  "required": ["text", "src", "href", "cls"],
+  "additionalProperties": false,
+  "properties": {
+    "text": { "type": "string", "minLength": 1, "description": "نام فارسی واقعی", "x-actualValues": ["لوازم مصرفی خودرو", "لوازم یدکی خودرو", "لوازم صوتی و تصویری", "لوازم جانبی خودرو", "لوازم تزئینی خودرو", "چراغ خودرو", "لاستیک و رینک", "لوازم موتور", "لوازم جلوبندی", "لوازم مکانیکی"] },
+    "src": { "type": "string", "pattern": "^https://.*\\.webp$" },
+    "href": { "type": "string", "pattern": "^https://car\\.vimascript\\.ir/products\\?cat=", "description": "الگوی واقعی — در بازسازی به مسیر محلی remap می‌شود" },
+    "cls": { "type": "string", "description": "swiper-slide classes واقعی" }
+  },
+  "x-render": { "imageCircle": 109, "sliderId": "SLD-07", "gap": 15 },
+  "x-source": "vimashop-extraction/data/categories.json"
+}

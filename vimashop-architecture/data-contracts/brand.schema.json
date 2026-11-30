@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "brand.schema.json",
+  "title": "Brand — brandImages در banners.json / asset-manifest (۱۲ رکورد)",
+  "type": "object",
+  "required": ["src", "alt", "renderedH", "href"],
+  "additionalProperties": false,
+  "properties": {
+    "src": { "type": "string", "pattern": "^https://.*\\.webp$" },
+    "alt": { "type": "string", "x-actualValuesInOrder": ["بتاسرامد", "کنزاکس", "والئو", "سایپا", "ساپکو", "ایساکو", "امیرنیا", "پارس لنت", "ایده پارت", "اسپیدی", "مادپارت", "وی پارت"] },
+    "renderedH": { "type": "number", "const": 70 },
+    "href": { "type": "string", "pattern": "^https://car\\.vimascript\\.ir/brand/", "note": "مطابق مرجع؛ در بازسازی remap" }
+  },
+  "x-render": { "sliderId": "SLD-16", "slideWidth": 158, "logoHeight": 70, "contextCls": "brands-widget__img" },
+  "x-source": "vimashop-extraction/data/banners.json#brandImages"
+}

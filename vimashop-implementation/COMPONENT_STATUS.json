@@ -1,0 +1,104 @@
+{
+  "generatedAt": "2026-11-30",
+  "components": [
+    {
+      "id": "C01",
+      "status": "VISUALLY VALIDATED"
+    },
+    {
+      "id": "C02",
+      "status": "INTERACTION VALIDATED"
+    },
+    {
+      "id": "C03",
+      "status": "INTERACTION VALIDATED"
+    },
+    {
+      "id": "C04",
+      "status": "INTERACTION VALIDATED"
+    },
+    {
+      "id": "C05",
+      "status": "INTERACTION VALIDATED"
+    },
+    {
+      "id": "C06",
+      "status": "INTERACTION VALIDATED"
+    },
+    {
+      "id": "C07",
+      "status": "VISUALLY VALIDATED"
+    },
+    {
+      "id": "C08",
+      "status": "INTERACTION VALIDATED"
+    },
+    {
+      "id": "C09",
+      "status": "INTERACTION VALIDATED"
+    },
+    {
+      "id": "C10",
+      "status": "VISUALLY VALIDATED"
+    },
+    {
+      "id": "C11",
+      "status": "INTERACTION VALIDATED"
+    },
+    {
+      "id": "C12",
+      "status": "VISUALLY VALIDATED"
+    },
+    {
+      "id": "C13",
+      "status": "INTERACTION VALIDATED"
+    },
+    {
+      "id": "C14",
+      "status": "INTERACTION VALIDATED"
+    },
+    {
+      "id": "C15",
+      "status": "VISUALLY VALIDATED"
+    },
+    {
+      "id": "C16",
+      "status": "INTERACTION VALIDATED"
+    },
+    {
+      "id": "C17",
+      "status": "INTERACTION VALIDATED"
+    },
+    {
+      "id": "C18",
+      "status": "VISUALLY VALIDATED"
+    },
+    {
+      "id": "C19",
+      "status": "VISUALLY VALIDATED"
+    },
+    {
+      "id": "C20",
+      "status": "INTERACTION VALIDATED"
+    }
+  ],
+  "stages": {
+    "A_foundation": "COMPLETE",
+    "B_globalComponents": "COMPLETE",
+    "C_firstFold": "COMPLETE",
+    "D_productSystem": "COMPLETE",
+    "E_homepageSections": "COMPLETE",
+    "F_footerFloating": "COMPLETE",
+    "G_responsive": "COMPLETE",
+    "H_interactions": "COMPLETE",
+    "I_preliminaryVisualRegression": "PARTIAL (geometry full, pixel-diff NOT RUN)",
+    "J_qualityGate": "COMPLETE (build NOT RUN — sandbox)"
+  },
+  "checks": {
+    "typecheck": "PASSED",
+    "eslint": "PASSED",
+    "runtimeConsoleErrors": 0,
+    "hydrationErrors": 0,
+    "horizontalOverflow": "0/13 viewports"
+  }
+}

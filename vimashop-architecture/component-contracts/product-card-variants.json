@@ -1,0 +1,76 @@
+{
+  "$schema-note": "هفت واریانت کارت محصول — منبع: product-cards/desktop-card-analysis.json (@1280) + mobile-card-analysis.json (@390) + desktop-1920x1080-cards.json (@1920)",
+  "sharedDataContract": {
+    "fields": ["title", "url", "image", "imageNatural{w,h}", "prices[{cls,text}]", "discountText", "availabilityText", "cardClass"],
+    "priceFormatting": "Latin digits + comma, left-aligned in RTL, unit svg toman",
+    "noPriceLabel": "استعلام موجودی",
+    "internalFields": ["_section", "_slot", "_variant"]
+  },
+  "variants": [
+    {
+      "id": "V1", "name": "AmazingProductCard", "selector": ".card.amazing-product--card.shadow-1",
+      "countInPage": 28, "sections": ["S03(10)", "S10(8)", "S13(10)"],
+      "desktop": { "size": "165.2x358", "bg": "inline per-instance (rgb(232,236,240) sample)", "radius": 20, "shadow": "shadow-1 0 3px 5px rgba(0,0,0,.03)", "controllerImage": "180x96.9 d-md-block d-none mb-4", "title": "14px/400/24 maxH46 (hidden in viewport-row)", "price": "12px/500 rgb(196,203,214)" },
+      "mobile": { "size": "366x412", "title": "14px/500/21.6" },
+      "discountBadge": { "bg": "rgb(248,162,3)", "color": "#fff", "fontSize": 12, "radius": "12px 12px 12px 4px" },
+      "screenshot": "screenshots/components/desktop-product-card-amazing.png"
+    },
+    {
+      "id": "V2", "name": "SmartProductCard", "selector": ".smart-product--card",
+      "countInPage": 4, "sections": ["S07"],
+      "desktop": { "size": "396.7w (1426 full @1920)", "bg": "transparent", "radius": 0, "shadow": "none", "image": "100x100 r15 product--img ms-0", "title": "15px/700/22.5", "price": "14px/700 rgb(28,28,37)" },
+      "mobile": { "size": "366x533.7" },
+      "screenshot": "screenshots/components/desktop-product-card-smart.png"
+    },
+    {
+      "id": "V3", "name": "RelatedSimpleProductCard", "selector": ".related-product-container .card",
+      "countInPage": 15, "sections": ["S05", "S14 (grids)"],
+      "desktop": { "size": "225.2x292 @1920 (191.8x292 @1280)", "bg": "white", "radius": 0, "shadow": "none (hover documented)", "image": "130x130 r15 object-fit:fill lazy", "title": "13px/500/21.6 maxH46 overflow-hidden align-start", "price": "old 12px/500 #c4cbd6 + now 14px/700 rgb(28,28,37)" },
+      "mobile": { "size": "161.5x304", "image": "130x130" },
+      "discountBadge": { "cls": ".discount-percent.bg-secondary.shadow-1 + i.ri-percent-fill" },
+      "hover": { "titleColor": "#3ecaf6", "shadow": "documented via screenshot; exact value Unverified" },
+      "screenshot": "screenshots/components/desktop-product-card-related.png"
+    },
+    {
+      "id": "V4", "name": "SingleProductSliderCard", "selector": ".single-product-slider .card",
+      "countInPage": 9, "sections": ["S11"],
+      "desktop": { "size": "273.2x390 @1920 (233.2 @1280)", "radius": 30, "image": "180x180 r15", "title": "14px/400/24 maxH55 centered", "price": "13px/300 rgb(196,203,214)" },
+      "mobile": { "size": "180.5x331", "image": "130x130" },
+      "badgeSpecial": { "text": "محصول ویژه", "bg": "rgb(217,220,233)", "color": "rgb(122,125,134)", "fontSize": 11, "radius": "0 25px 25px" },
+      "screenshot": "screenshots/components/desktop-product-card-discounted.png (related capture)"
+    },
+    {
+      "id": "V5", "name": "StoryProductCard", "selector": ".story-product",
+      "countInPage": 8, "sections": ["S00 (story modal context)"],
+      "desktop": { "size": "400x72", "radius": 10, "image": "60x60 r10 cover", "title": "13px/400/15", "price": "14px/700 rgb(28,28,37)" },
+      "mobile": { "size": "370x72" },
+      "storyBar": { "circle": 102.2, "ring": "colored", "sliderConfigId": "SLD-02" },
+      "modal": { "size": "420x740", "effect": "fade", "interaction": "Unverified — static in phase 1" },
+      "screenshot": "fullpage (component shot Timeout)"
+    },
+    {
+      "id": "V6", "name": "SmProductListCard", "selector": ".sm-product-list-type-1",
+      "countInPage": 1, "sections": ["S08"],
+      "desktop": { "size": "483.3x301.7 @1920 (416.5 @1280)", "bg": "transparent", "padding": "0 12px", "image": "70x70 r20 shadow-smooth-1", "title": "14px/400/16.8", "price": "16px/900 rgb(0,96,255)" },
+      "mobile": { "size": "390x299.2 full-bleed" },
+      "hover": { "image": "opacity .9 + radius 50px", "title": "opacity .7" },
+      "screenshot": "screenshots/components/desktop-sm-product-list.png"
+    },
+    {
+      "id": "V7", "name": "ColumnProductCard", "selector": ".column-product-container .card",
+      "countInPage": 24, "sections": ["S09(12)", "S12(12)"],
+      "desktop": { "size": "355.5x132 @1920 (305.4x132 @1280)", "bg": "white", "radius": 0, "layout": "horizontal: image right 65x65 r15, info left", "title": "14px/500/24", "price": "15px/700 rgb(28,28,37)" },
+      "mobile": { "size": "365x132" },
+      "hover": { "titleColor": "#3ecaf6" },
+      "screenshot": "screenshots/components/desktop-product-card-column.png"
+    }
+  ],
+  "states": [
+    { "id": "normal", "rule": "price-now bold, no badge", "count": "15 records discountText:null" },
+    { "id": "discounted", "rule": "percent badge + old price line-through + price-now", "values": ["3","5","6","8","9","11","13","16","18","19","20"] },
+    { "id": "noPublicPrice", "rule": "«استعلام موجودی» with cls fs-8", "count": 9 },
+    { "id": "specialProduct", "rule": "badge «محصول ویژه» (V4 styling)", "count": 1 },
+    { "id": "longTitle", "rule": "maxH 46px (V3) / 55px (V4) overflow hidden" },
+    { "id": "hover", "rule": "title → #3ecaf6; shadow documented screenshot-only" }
+  ]
+}

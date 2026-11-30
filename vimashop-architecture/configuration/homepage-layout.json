@@ -1,0 +1,32 @@
+{
+  "$schema-note": "Layout صفحه اصلی — ترکیب HOMEPAGE_ARCHITECTURE و section-map برای مصرف مرحله پیاده‌سازی",
+  "shell": { "bodyClass": "light", "bodyBg": "rgb(242,245,252)", "font": "IRANYekanX", "direction": "rtl", "htmlLang": "fa", "wrapper": "page-wrapper (flex)" },
+  "renderOrder": [
+    "HEADER-01 CampaignBanner",
+    "HEADER-02 DesktopHeader|MobilHeader (@768 switch)",
+    "S00 StoriesCarousel",
+    "S01 HeroSlider+FlashOffersBox",
+    "S02 DoubleBannerSection",
+    "S03 AmazingOffersSection#1 «محصولات تخفیف دار» (10 slides)",
+    "S04 CategoryCarousel «لوازم مصرفی خودرو» (10 slides)",
+    "S05 RelatedProductsGrid#1 «روغن موتور»",
+    "S06 SingleBannerSection",
+    "S07 SmartProductsSection (4 slides)",
+    "S08 TimedOffersSection (smList + related#1 8 slides + related 12 slides)",
+    "S09 ColumnProductsSection#1 «محبوب ترین محصولات» (12 cards)",
+    "S10 AmazingOffersSection#2 «محصولات ویژه» (8 slides)",
+    "S11 SingleProductCarousel «لوازم مکانیکی» (9 slides)",
+    "S12 ColumnProductsSection#2 «پربازدید ترین محصولات» (12 cards)",
+    "S13 AmazingOffersSection#3 «پرفروش ترین محصولات» (10 slides)",
+    "S14 RelatedProductsGrid#2 «هدلایت»",
+    "S15 BlogArticlesCarousel «مقالات تصادفی» (12 slides)",
+    "S16 BrandsCarousel «برند ها» (12 slides)",
+    "FOOTER SiteFooter (5 columns)",
+    "FLOAT FloatingSupportButton (fixed)",
+    "MOBILE-NAV MobileBottomNavigation (fixed, ≤767)"
+  ],
+  "fullBleedSections": ["S03", "S10", "S13", "S15"],
+  "timerSections": ["S01 (flash)", "S03", "S10", "S13"],
+  "moreLinkSections": { "style": "cyan #3ecaf6", "badgeBg": "rgb(0,96,255)" },
+  "acceptanceHeight": { "desktop1920": 6725, "mobile390": 10035, "tablet834": 8091 }
+}

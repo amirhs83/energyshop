@@ -1,0 +1,79 @@
+{
+  "$schema-note": "۱۴ استوری یکتا — Dedupe از ۲۸ رکورد homepage-snapshot.stories (رکوردهای 14..27 تکرار آلوده متن همسایه هستند)",
+  "derivedFrom": "vimashop-extraction/data/homepage-snapshot.json#stories",
+  "inputCount": 28,
+  "uniqueCount": 14,
+  "pollutionExample": "چراغ دنا عقب حالت اسپورت2 سال پیش18چراغ خطر عقب دنا چراغ خطر",
+  "stories": [
+    {
+      "text": "چراغ دنا عقب حالت اسپورت",
+      "src": "https://car.vimascript.ir/media/library/2025-01-15/1/file.1736941738.29238.webp",
+      "href": null
+    },
+    {
+      "text": "پژو 207 اسپورت",
+      "src": "https://car.vimascript.ir/media/library/2025-01-15/1/file.1736941657.66176.webp",
+      "href": null
+    },
+    {
+      "text": "استارت خودرو ها",
+      "src": "https://car.vimascript.ir/media/library/2025-01-15/1/file.1736941338.11988.webp",
+      "href": null
+    },
+    {
+      "text": "لوازم یدکی ماشین های خارجی",
+      "src": "https://car.vimascript.ir/media/library/2025-01-15/1/file.1736941143.61678.webp",
+      "href": null
+    },
+    {
+      "text": "رولز رویس مظهر زیبایی",
+      "src": "https://car.vimascript.ir/media/library/2025-01-15/1/file.1736941036.72496.webp",
+      "href": null
+    },
+    {
+      "text": "انبار ایساکو به زودی پز میشود",
+      "src": "https://car.vimascript.ir/media/library/2025-01-15/1/file.1736939356.69287.webp",
+      "href": null
+    },
+    {
+      "text": "پژو اسپورت و قطعات یدکی",
+      "src": "https://car.vimascript.ir/media/library/2025-01-15/1/file.1736939152.92573.webp",
+      "href": null
+    },
+    {
+      "text": "هیوندا فراتر از رویا",
+      "src": "https://car.vimascript.ir/media/library/2025-01-15/1/file.1736938959.57257.webp",
+      "href": null
+    },
+    {
+      "text": "آینه بغل های اسپورت",
+      "src": "https://car.vimascript.ir/media/library/2025-01-15/1/file.1736938724.58426.webp",
+      "href": null
+    },
+    {
+      "text": "معرفی سدان جدید بازار",
+      "src": "https://car.vimascript.ir/media/library/2025-01-15/1/file.1736938602.99187.webp",
+      "href": null
+    },
+    {
+      "text": "چراغ دنا حالت اسپورت",
+      "src": "https://car.vimascript.ir/media/library/2025-01-15/1/file.1736938081.36617.webp",
+      "href": null
+    },
+    {
+      "text": "رینک و لاستیک",
+      "src": "https://car.vimascript.ir/media/library/2025-01-15/1/file.1736937840.33755.webp",
+      "href": null
+    },
+    {
+      "text": "روغن موتور اسپیدی",
+      "src": "https://car.vimascript.ir/media/library/2025-01-15/1/file.1736937526.66943.webp",
+      "href": null
+    },
+    {
+      "text": "روغن موتور خودرو های سایپا",
+      "src": "https://car.vimascript.ir/media/library/2025-01-12/1/file.1736710054.23797.webp",
+      "href": null
+    }
+  ]
+}

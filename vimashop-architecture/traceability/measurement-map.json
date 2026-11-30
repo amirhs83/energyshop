@@ -1,0 +1,167 @@
+{
+  "$schema-note": "نقشه اندازه‌گیری‌ها — تولیدشده از measurements/ (۱۳ Viewport × ۲ فایل + breakpoint-analysis)",
+  "viewports": [
+    {
+      "file": "vimashop-extraction/measurements/desktop/desktop-1024x768-cards.json",
+      "device": "desktop",
+      "viewport": "1024x768",
+      "kind": "cards"
+    },
+    {
+      "file": "vimashop-extraction/measurements/desktop/desktop-1024x768-measurements.json",
+      "device": "desktop",
+      "viewport": "1024x768",
+      "kind": "sections"
+    },
+    {
+      "file": "vimashop-extraction/measurements/desktop/desktop-1280x800-cards.json",
+      "device": "desktop",
+      "viewport": "1280x800",
+      "kind": "cards"
+    },
+    {
+      "file": "vimashop-extraction/measurements/desktop/desktop-1280x800-measurements.json",
+      "device": "desktop",
+      "viewport": "1280x800",
+      "kind": "sections"
+    },
+    {
+      "file": "vimashop-extraction/measurements/desktop/desktop-1366x768-cards.json",
+      "device": "desktop",
+      "viewport": "1366x768",
+      "kind": "cards"
+    },
+    {
+      "file": "vimashop-extraction/measurements/desktop/desktop-1366x768-measurements.json",
+      "device": "desktop",
+      "viewport": "1366x768",
+      "kind": "sections"
+    },
+    {
+      "file": "vimashop-extraction/measurements/desktop/desktop-1440x900-cards.json",
+      "device": "desktop",
+      "viewport": "1440x900",
+      "kind": "cards"
+    },
+    {
+      "file": "vimashop-extraction/measurements/desktop/desktop-1440x900-measurements.json",
+      "device": "desktop",
+      "viewport": "1440x900",
+      "kind": "sections"
+    },
+    {
+      "file": "vimashop-extraction/measurements/desktop/desktop-1920x1080-cards.json",
+      "device": "desktop",
+      "viewport": "1920x1080",
+      "kind": "cards"
+    },
+    {
+      "file": "vimashop-extraction/measurements/desktop/desktop-1920x1080-measurements.json",
+      "device": "desktop",
+      "viewport": "1920x1080",
+      "kind": "sections"
+    },
+    {
+      "file": "vimashop-extraction/measurements/mobile/mobile-360x800-cards.json",
+      "device": "mobile",
+      "viewport": "360x800",
+      "kind": "cards"
+    },
+    {
+      "file": "vimashop-extraction/measurements/mobile/mobile-360x800-measurements.json",
+      "device": "mobile",
+      "viewport": "360x800",
+      "kind": "sections"
+    },
+    {
+      "file": "vimashop-extraction/measurements/mobile/mobile-375x812-cards.json",
+      "device": "mobile",
+      "viewport": "375x812",
+      "kind": "cards"
+    },
+    {
+      "file": "vimashop-extraction/measurements/mobile/mobile-375x812-measurements.json",
+      "device": "mobile",
+      "viewport": "375x812",
+      "kind": "sections"
+    },
+    {
+      "file": "vimashop-extraction/measurements/mobile/mobile-390x844-cards.json",
+      "device": "mobile",
+      "viewport": "390x844",
+      "kind": "cards"
+    },
+    {
+      "file": "vimashop-extraction/measurements/mobile/mobile-390x844-measurements.json",
+      "device": "mobile",
+      "viewport": "390x844",
+      "kind": "sections"
+    },
+    {
+      "file": "vimashop-extraction/measurements/mobile/mobile-414x896-cards.json",
+      "device": "mobile",
+      "viewport": "414x896",
+      "kind": "cards"
+    },
+    {
+      "file": "vimashop-extraction/measurements/mobile/mobile-414x896-measurements.json",
+      "device": "mobile",
+      "viewport": "414x896",
+      "kind": "sections"
+    },
+    {
+      "file": "vimashop-extraction/measurements/mobile/mobile-430x932-cards.json",
+      "device": "mobile",
+      "viewport": "430x932",
+      "kind": "cards"
+    },
+    {
+      "file": "vimashop-extraction/measurements/mobile/mobile-430x932-measurements.json",
+      "device": "mobile",
+      "viewport": "430x932",
+      "kind": "sections"
+    },
+    {
+      "file": "vimashop-extraction/measurements/mobile/mobile-440x956-cards.json",
+      "device": "mobile",
+      "viewport": "440x956",
+      "kind": "cards"
+    },
+    {
+      "file": "vimashop-extraction/measurements/mobile/mobile-440x956-measurements.json",
+      "device": "mobile",
+      "viewport": "440x956",
+      "kind": "sections"
+    },
+    {
+      "file": "vimashop-extraction/measurements/tablet/tablet-768x1024-cards.json",
+      "device": "tablet",
+      "viewport": "768x1024",
+      "kind": "cards"
+    },
+    {
+      "file": "vimashop-extraction/measurements/tablet/tablet-768x1024-measurements.json",
+      "device": "tablet",
+      "viewport": "768x1024",
+      "kind": "sections"
+    },
+    {
+      "file": "vimashop-extraction/measurements/tablet/tablet-834x1194-cards.json",
+      "device": "tablet",
+      "viewport": "834x1194",
+      "kind": "cards"
+    },
+    {
+      "file": "vimashop-extraction/measurements/tablet/tablet-834x1194-measurements.json",
+      "device": "tablet",
+      "viewport": "834x1194",
+      "kind": "sections"
+    }
+  ],
+  "breakpointScan": {
+    "file": "vimashop-extraction/measurements/breakpoint-analysis.json",
+    "widths": 30,
+    "foundSwitch": "767→768"
+  },
+  "usage": "هر مقدار هندسی معماری باید به یکی از این فایل‌ها trace شود — آستانه ±1px ثابت‌ها / ±2px فرعی‌ها"
+}

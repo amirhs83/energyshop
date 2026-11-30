@@ -1,0 +1,29 @@
+{
+  "$schema-note": "نقشه شواهد: هر تصمیم معماری → فایل استخراج + سلکتور مرجع + وضعیت (Extracted Fact / Proposed Architecture Decision / Unverified Requirement)",
+  "requirements": [
+    { "id": "REQ-001", "component": "C02", "decision": "هدر غیر-sticky", "type": "Extracted Fact", "source": "behavior/sticky-step0.json + sticky-step900.json", "selector": "header-two", "verification": "VERIFIED" },
+    { "id": "REQ-002", "component": "C01/C02", "decision": "بنر کمپین h=66.7 @1920 / 44.4 @1280 / 26.7 @768", "type": "Extracted Fact", "source": "design-system/containers.json", "verification": "VERIFIED" },
+    { "id": "REQ-003", "component": "C02", "decision": "جستجو 605.6x50، 16px/500، r15، bg rgb(235,238,243)", "type": "Extracted Fact", "source": "computed-styles-key-elements.json#search", "verification": "VERIFIED", "conflictResolved": "search.json 14px رد شد" },
+    { "id": "REQ-004", "component": "C02", "decision": "آرشیو محصولات = route navigation", "type": "Extracted Fact", "source": "behavior/interactions.json#I04", "verification": "VERIFIED" },
+    { "id": "REQ-005", "component": "C03", "decision": "dropdown 160x257.5، r18، translateY42، بدون overlay/scroll-lock", "type": "Extracted Fact", "source": "behavior/mobile-navigation-panel.json", "verification": "VERIFIED" },
+    { "id": "REQ-006", "component": "C19", "decision": "۵ آیتم، خانه active، 71.5px، z1000", "type": "Extracted Fact", "source": "components/header/mobile-bottom-navigation.json + 97-bottom-navigation-bar.html", "verification": "VERIFIED", "conflictResolved": "activeCls extractor رد شد" },
+    { "id": "REQ-007", "component": "C20", "decision": "58x58/55x55 fixed z9999، انیمیشن‌های pulse/glow", "type": "Extracted Fact", "source": "measurements + design-system/animations.json", "verification": "VERIFIED" },
+    { "id": "REQ-008", "component": "C04", "decision": "۱۴ استوری یکتا (Dedupe از ۲۸)", "type": "Proposed Architecture Decision", "source": "behavior/sliders.json#2 + data/homepage-snapshot.json#stories", "verification": "VERIFIED-DERIVED" },
+    { "id": "REQ-009", "component": "C05", "decision": "۳ اسلاید fade، loop، autoplay 7000، pagination clickable", "type": "Extracted Fact", "source": "behavior/sliders.json#5", "verification": "VERIFIED" },
+    { "id": "REQ-010", "component": "C09", "decision": "کارت amazing 165.2x358 r20 bg inline per-instance", "type": "Extracted Fact", "source": "product-cards/desktop-card-analysis.json + rendered-dom", "verification": "VERIFIED" },
+    { "id": "REQ-011", "component": "cards", "decision": "قیمت چپ‌چین با اعداد لاتین + کاما در RTL", "type": "Extracted Fact", "source": "behavior/rtl-analysis.json (priceAlign left, hasPersianDigits false)", "verification": "VERIFIED" },
+    { "id": "REQ-012", "component": "cards", "decision": "«استعلام موجودی» برای بدون قیمت", "type": "Extracted Fact", "source": "data/homepage-snapshot.json (9 occurrences)", "verification": "VERIFIED" },
+    { "id": "REQ-013", "component": "C08", "decision": "۱۰ دسته با تصویر دایره 109px، SPV10@1250", "type": "Extracted Fact", "source": "data/categories.json + sliders.json#7", "verification": "VERIFIED" },
+    { "id": "REQ-014", "component": "C18", "decision": "فوتر ۵ ستون col-lg-3/2/2/2/3 + خبرنامه + ۳ مجوز", "type": "Extracted Fact", "source": "99-footer.html + footer-analysis.json", "verification": "VERIFIED", "conflictResolved": "«۴ ستونه» گزارش رد شد" },
+    { "id": "REQ-015", "component": "global", "decision": "کانتینر 1450/12؛ 27.2px در 768–1440؛ cap از 1600", "type": "Extracted Fact", "source": "containers.json + breakpoint-analysis.json", "verification": "VERIFIED" },
+    { "id": "REQ-016", "component": "global", "decision": "html dir=rtl (مرجع: dir=ltr + RTL از CSS)", "type": "Proposed Architecture Decision", "source": "behavior/rtl-analysis.json + IMPLEMENTATION_HANDOFF", "verification": "PARTIALLY VERIFIED — رفتار با rtl-analysis سنجیده می‌شود" },
+    { "id": "REQ-017", "component": "C16/C17/C13/C11", "decision": "هاور سایه کارت", "type": "Unverified Requirement", "source": "interactions.json#I02 + screenshot", "verification": "UNVERIFIED VALUE" },
+    { "id": "REQ-018", "component": "global", "decision": "Dark Mode کامل", "type": "Unverified Requirement", "source": "interactions.json#I06 (فقط body#light)", "verification": "UNVERIFIED — پیاده‌سازی نمی‌شود" },
+    { "id": "REQ-019", "component": "S00", "decision": "مودال استوری تعاملی", "type": "Unverified Requirement", "source": "sliders.json#3 (فقط geometry)", "verification": "UNVERIFIED — static در فاز ۱" },
+    { "id": "REQ-020", "component": "S08", "decision": "نسبت دقیق ستون sm-list + related", "type": "Unverified Requirement", "source": "—", "verification": "NEEDS VERIFICATION via screenshot" },
+    { "id": "REQ-021", "component": "C05", "decision": "href سه hero-slide", "type": "Unverified Requirement", "source": "asset-manifest (d-none در کپچر)", "verification": "UNVERIFIED" },
+    { "id": "REQ-022", "component": "global", "decision": "فونت IRANYekanX بدون تغییر", "type": "Extracted Fact + ریسک مجوز", "source": "font-faces.json + font-manifest.json", "verification": "VERIFIED — LICENSE PENDING" },
+    { "id": "REQ-023", "component": "S01", "decision": "پیشنهادات لحظه‌ای = باکس کنار هیرو (component-335511)", "type": "Extracted Fact", "source": "homepage-inventory.json", "verification": "VERIFIED" },
+    { "id": "REQ-024", "component": "S15", "decision": "۱۰ مقاله رندر + placement واقعی snapshot (۹ رکورد + هدر)", "type": "Extracted Fact", "source": "homepage-snapshot.json#blogs + sliders.json#15", "verification": "VERIFIED-DERIVED" }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "$schema-note": "ماتریس تست بصری — ۳۵ ست مقایسه؛ مرجع: screenshots/screenshot-manifest.json",
+  "preconditions": { "browser": "Chromium (Playwright 1.57+)", "fonts": "document.fonts.ready", "images": "complete", "sliderState": "freeze slide 0", "timer": "mask documented" },
+  "comparisons": [
+    { "id": "VIS-001", "target": "Full Homepage", "viewports": ["360x800", "375x812", "390x844", "414x896", "430x932", "440x956", "768x1024", "834x1194", "1024x768", "1280x800", "1366x768", "1440x900", "1920x1080"], "reference": "screenshots/{desktop,tablet,mobile}/*-fullpage.png", "threshold": "geometry ±1px constants / ±2px secondary" },
+    { "id": "VIS-002", "target": "First Fold", "viewports": ["همه ۱۳"], "reference": "screenshots/first-fold/*" },
+    { "id": "VIS-003", "target": "Desktop Header", "viewports": ["1920", "1280"], "reference": "components/desktop-header-full.png, desktop-page-header.png" },
+    { "id": "VIS-004", "target": "Mobile Header", "viewports": ["390"], "reference": "mobile fullpage crop" },
+    { "id": "VIS-005", "target": "Mobile Menu باز", "viewports": ["390"], "reference": "interactions/mobile-390x844-navigation-open.png" },
+    { "id": "VIS-006", "target": "Stories", "viewports": ["1920", "390"], "reference": "fullpage crop" },
+    { "id": "VIS-007", "target": "Hero Slider", "viewports": ["1920"], "reference": "components/desktop-hero-slider.png" },
+    { "id": "VIS-008", "target": "Banners (top/middle2th/middle1th)", "viewports": ["1920", "390"], "reference": "components/desktop-top-banner.png + fullpage crop" },
+    { "id": "VIS-009", "target": "کارت amazing", "viewports": ["1920", "390"], "reference": "components/desktop-product-card-amazing.png" },
+    { "id": "VIS-010", "target": "کارت smart", "viewports": ["1920"], "reference": "components/desktop-product-card-smart.png" },
+    { "id": "VIS-011", "target": "کارت related", "viewports": ["1920", "390"], "reference": "components/desktop-product-card-related.png" },
+    { "id": "VIS-012", "target": "کارت column", "viewports": ["1920"], "reference": "components/desktop-product-card-column.png" },
+    { "id": "VIS-013", "target": "sm-product-list", "viewports": ["1920"], "reference": "components/desktop-sm-product-list.png" },
+    { "id": "VIS-014", "target": "کارت discounted", "viewports": ["1920"], "reference": "components/desktop-product-card-discounted.png" },
+    { "id": "VIS-015", "target": "hover کارت", "viewports": ["1920"], "reference": "components/desktop-product-card-hover.png", "note": "مقدار سایه Unverified — مقایسه چشمی" },
+    { "id": "VIS-016", "target": "Categories", "viewports": ["1920"], "reference": "components/desktop-categories-slider.png" },
+    { "id": "VIS-017", "target": "Blog", "viewports": ["1920"], "reference": "components/desktop-blog-section.png" },
+    { "id": "VIS-018", "target": "Brands", "viewports": ["1920"], "reference": "components/desktop-brands-slider.png" },
+    { "id": "VIS-019", "target": "Footer", "viewports": ["1920", "390"], "reference": "components/desktop-footer.png + fullpage crop" },
+    { "id": "VIS-020", "target": "Floating Support", "viewports": ["1920", "390"], "reference": "components/desktop-floating-support.png" },
+    { "id": "VIS-021", "target": "Bottom Navigation", "viewports": ["390"], "reference": "mobile fullpage crop" }
+  ],
+  "acceptedMasks": ["countdown digits", "active slide index (frozen instead)", "anti-aliasing edges"],
+  "forbiddenMasks": ["layout shifts", "spacing differences", "font differences", "missing elements"]
+}

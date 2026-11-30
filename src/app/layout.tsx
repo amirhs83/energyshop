@@ -1,12 +1,16 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
-import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: "مرجع مهندسی معکوس صفحه اصلی ویماشاپ",
+  title: "فروشگاه اینترنتی ویماشاپ",
   description:
-    "استخراج کامل، مستند و مبتنی بر شواهد از صفحه اصلی car.vimascript.ir — DOM، CSS، اندازه‌گیری‌ها، تایپوگرافی، رنگ‌ها، کارت محصولات، اسلایدرها و اسکرین‌شات‌های مرجع.",
-  robots: { index: false },
+    "خرید انواع لوازم یدکی، لوازم مصرفی و لوازم جانبی خودرو با بهترین قیمت از فروشگاه اینترنتی ویماشاپ",
+  robots: { index: false, follow: false },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
 };
 
 export default function RootLayout({
@@ -15,11 +19,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="fa" dir="rtl" suppressHydrationWarning>
-      <body className="antialiased">
-        {children}
-        <Toaster />
-      </body>
+    <html lang="fa" dir="rtl">
+      <body id="light">{children}</body>
     </html>
   );
 }

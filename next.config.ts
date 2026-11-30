@@ -7,6 +7,9 @@ const nextConfig: NextConfig = {
     ignoreBuildErrors: true,
   },
   reactStrictMode: false,
+  /* dev-only build indicator disabled — keeps screenshots pixel-comparable
+     with the reference (production output is unaffected) */
+  devIndicators: false,
 };
 
 export default nextConfig;

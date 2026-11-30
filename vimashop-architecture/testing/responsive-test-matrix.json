@@ -1,0 +1,19 @@
+{
+  "$schema-note": "ماتریس تست ریسپانسیو — هر Viewport × ابعاد کنترل",
+  "viewports": [
+    { "w": 360, "h": 800, "dpr": 3, "checks": { "pageHeight": 9926, "headerRoot": 140.7, "containerPadding": 12, "headerMode": "mobile", "bottomNav": true, "floating": "55x55 r20", "columns": { "amazing": 2, "related": 2, "smart": 1, "categories": 4, "brands": 3, "blog": 1, "stories": 4 } } },
+    { "w": 375, "h": 812, "dpr": 3, "checks": { "pageHeight": 9948, "headerRoot": 141.8, "containerPadding": 12, "headerMode": "mobile", "bottomNav": true } },
+    { "w": 390, "h": 844, "dpr": 3, "checks": { "pageHeight": 10035, "headerRoot": 142.8, "containerPadding": 12, "headerMode": "mobile", "bottomNav": true, "cardDims": { "amazing": "366x412", "smart": "366x533.7", "related": "161.5x304", "single": "180.5x331", "column": "365x132" } } },
+    { "w": 414, "h": 896, "dpr": 2, "checks": { "pageHeight": 10062, "headerRoot": 144.6, "containerPadding": 12, "headerMode": "mobile" } },
+    { "w": 430, "h": 932, "dpr": 3, "checks": { "pageHeight": 10091, "headerRoot": 145.7, "containerPadding": 12, "headerMode": "mobile" } },
+    { "w": 440, "h": 956, "dpr": 3, "checks": { "pageHeight": 10114, "headerRoot": 146.4, "containerPadding": 12, "headerMode": "mobile" } },
+    { "w": 768, "h": 1024, "dpr": 2, "checks": { "pageHeight": 8077, "headerRoot": 187.7, "navBar": 161, "containerPadding": 27.2, "headerMode": "desktop", "bottomNav": false, "columns": { "amazing": 4, "related": 4, "smart": 2, "categories": 6, "brands": 5, "blog": 3, "stories": 7 } } },
+    { "w": 834, "h": 1194, "dpr": 2, "checks": { "pageHeight": 8091, "headerRoot": 190, "navBar": 161, "containerPadding": 27.2, "headerMode": "desktop", "columnsStackHeight": 863 } },
+    { "w": 1024, "h": 768, "dpr": 1, "checks": { "pageHeight": 6572, "headerRoot": 156.5, "navBar": 121, "containerPadding": 27.2, "footerHeight": 566.8 } },
+    { "w": 1280, "h": 800, "dpr": 1, "checks": { "pageHeight": 6618, "headerRoot": 165.4, "navBar": 121, "containerPadding": 27.2, "footerHeight": 529.8 } },
+    { "w": 1366, "h": 768, "dpr": 1, "checks": { "pageHeight": 6658, "headerRoot": 168.4, "navBar": 121, "containerPadding": 27.2 } },
+    { "w": 1440, "h": 900, "dpr": 1, "checks": { "pageHeight": 6692, "headerRoot": 171, "navBar": 121, "containerPadding": 27.2 } },
+    { "w": 1920, "h": 1080, "dpr": 1, "checks": { "pageHeight": 6725, "headerRoot": 187.7, "navBar": 121, "containerWidth": 1450, "containerMargin": 235, "containerPadding": 12, "footerHeight": 529.8, "heroSlideWidth": 809, "floating": "58x58 r28", "cardDims": { "amazing": "165.2x358", "smart": "1426x549.7", "related": "225.2x292", "single": "273.2x390", "story": "400x72", "smList": "483.3x301.7", "column": "355.5x132" } } }
+  ],
+  "overflowCheck": { "widths": [320, 360, 375, 390, 414, 430, 440, 500, 576, 577, 600, 700, 767, 768, 769, 780, 800, 834, 900, 991, 992, 1024, 1100, 1199, 1200, 1280, 1366, 1440, 1600, 1920], "expected": "scrollWidth <= clientWidth در همه" }
+}

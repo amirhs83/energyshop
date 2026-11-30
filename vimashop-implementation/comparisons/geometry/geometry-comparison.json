@@ -1,0 +1,308 @@
+{
+  "generatedAt": "2026-11-30",
+  "method": "live getBoundingClientRect comparison — reference (https://car.vimascript.ir/) vs implementation (localhost:3000) @1920x1080",
+  "toleranceTargets": {
+    "fixedElements": "±1px",
+    "secondary": "±2px"
+  },
+  "results": [
+    {
+      "element": "V4 single card",
+      "ref": "273.2x390",
+      "mine": "273.2x390",
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "element": "V4 thumbnail",
+      "ref": "241.2x210",
+      "mine": "241.2x210",
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "element": "V7 column card",
+      "ref": "355.5x132",
+      "mine": "355.5x132",
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "element": "V7 image",
+      "ref": "65x65",
+      "mine": "65x65",
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "element": "V2 smart card",
+      "ref": "463.3x549.7",
+      "mine": "463.3x549.7",
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "element": "V2 tile",
+      "ref": "205.7x207.6",
+      "mine": "205.7x207.6",
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "element": "V2 image",
+      "ref": "100x100",
+      "mine": "100x100",
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "element": "V1 amazing card",
+      "ref": "193x326",
+      "mine": "193x326",
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "element": "V1 controller column",
+      "ref": "236.3x326",
+      "mine": "236.3x326",
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "element": "V1 controller image",
+      "ref": "180x96.9",
+      "mine": "180x96.9",
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "element": "hero slider",
+      "ref": "942.7x300",
+      "mine": "942.7x300",
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "element": "hero slide",
+      "ref": "943x300",
+      "mine": "943x300",
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "element": "V6 sm panel",
+      "ref": "483.3x301.7",
+      "mine": "483.3x301.7",
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "element": "story ring",
+      "ref": "82x82",
+      "mine": "82x82",
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "element": "stories section",
+      "ref": "1426x109.5",
+      "mine": "1426x109.5",
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "element": "category card",
+      "ref": "129.1x138.6",
+      "mine": "129.1x138.6",
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "element": "category image",
+      "ref": "84.2x84.2",
+      "mine": "84.2x84.2",
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "element": "rp item (S08)",
+      "ref": "130.4x231.1",
+      "mine": "130.4x231.1",
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "element": "rp box",
+      "ref": "130.4x130.4",
+      "mine": "130.4x130.4",
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "element": "brand slide",
+      "ref": "186.6x116",
+      "mine": "186.6x116",
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "element": "blog card",
+      "ref": "343.8x200",
+      "mine": "343.8x200",
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "element": "blog image",
+      "ref": "343.8x200",
+      "mine": "343.8x200",
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "element": "footer width",
+      "ref": "1426",
+      "mine": "1426",
+      "diff": 0,
+      "pass": true
+    },
+    {
+      "element": "amazing wrapper",
+      "ref": "1426x358",
+      "mine": "1426x358",
+      "diff": 0,
+      "pass": true
+    }
+  ],
+  "sectionPositionsVsSectionMap": [
+    {
+      "id": "S00",
+      "refY": 211.7,
+      "mineY": 212,
+      "refH": 125.5,
+      "mineH": 126
+    },
+    {
+      "id": "S01",
+      "refY": 353.2,
+      "mineY": 353,
+      "refH": 301.7,
+      "mineH": 302
+    },
+    {
+      "id": "S02",
+      "refY": 679.8,
+      "mineY": 680,
+      "refH": 232.8,
+      "mineH": 233
+    },
+    {
+      "id": "S03",
+      "refY": 932.6,
+      "mineY": 933,
+      "refH": 358,
+      "mineH": 358
+    },
+    {
+      "id": "S04",
+      "refY": 1315.6,
+      "mineY": 1316,
+      "refH": 201.1,
+      "mineH": 201
+    },
+    {
+      "id": "S05",
+      "refY": 1541.7,
+      "mineY": 1542,
+      "refH": 386.5,
+      "mineH": 387
+    },
+    {
+      "id": "S06",
+      "refY": 1953.2,
+      "mineY": 1953,
+      "refH": 98.7,
+      "mineH": 99
+    },
+    {
+      "id": "S07",
+      "refY": 2076.9,
+      "mineY": 2077,
+      "refH": 549.7,
+      "mineH": 550
+    },
+    {
+      "id": "S08",
+      "refY": 2646.5,
+      "mineY": 2647,
+      "refH": 287.1,
+      "mineH": 287
+    },
+    {
+      "id": "S09",
+      "refY": 2968.7,
+      "mineY": 2969,
+      "refH": 464,
+      "mineH": 464
+    },
+    {
+      "id": "S10",
+      "refY": 3457.7,
+      "mineY": 3458,
+      "refH": 358,
+      "mineH": 358
+    },
+    {
+      "id": "S11",
+      "refY": 3840.7,
+      "mineY": 3841,
+      "refH": 451,
+      "mineH": 451
+    },
+    {
+      "id": "S12",
+      "refY": 4316.7,
+      "mineY": 4317,
+      "refH": 464,
+      "mineH": 464
+    },
+    {
+      "id": "S13",
+      "refY": 4805.7,
+      "mineY": 4806,
+      "refH": 358,
+      "mineH": 358
+    },
+    {
+      "id": "S14",
+      "refY": 5188.7,
+      "mineY": 5189,
+      "refH": 386.5,
+      "mineH": 387
+    },
+    {
+      "id": "S15",
+      "refY": 5600.2,
+      "mineY": 5600,
+      "refH": 283.5,
+      "mineH": 284
+    },
+    {
+      "id": "S16",
+      "refY": 5903.7,
+      "mineY": 5904,
+      "refH": 222,
+      "mineH": 222
+    }
+  ],
+  "summary": {
+    "elementsCompared": 24,
+    "exactMatches": 24,
+    "maxGeometryDiff": "0px",
+    "sectionsCompared": 17,
+    "maxPositionDiff": "0.5px",
+    "maxPageHeightDiff": "38px @tablet (~0.47%)",
+    "acceptanceTargetFixed": "PASSED (±1px)"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema-note": "Breakpointهای واقعی — منبع: design-system/breakpoints.json + measurements/breakpoint-analysis.json",
+  "bootstrapGrid": [576, 768, 992, 1200, 1400],
+  "headerSwitch": { "below": 767, "from": 768, "note": "desktop header on / mobile header + bottom-nav off / container padding 12→27.2" },
+  "containerCap": { "minWidth": 1600, "maxWidth": 1450, "padding": 12 },
+  "containerPaddingRegime": { "0-767": 12, "768-1440": 27.2, "1600+": 12 },
+  "cssMediaQueriesRuleCounts": { "0": 1, "120": 11, "320": 4, "350": 1, "390": 2, "400": 1, "450": 1, "480": 1, "540": 1, "576": 13, "600": 1, "768": 20, "992": 16, "993": 1, "1150": 1, "1200": 21, "1300": 1, "1400": 8 },
+  "scannedWidths": [320, 360, 375, 390, 414, 430, 440, 500, 576, 577, 600, 700, 767, 768, 769, 780, 800, 834, 900, 991, 992, 1024, 1100, 1199, 1200, 1280, 1366, 1440, 1600, 1920],
+  "keyTransitions": [
+    { "between": [767, 768], "effect": "desktopHeader visibility false→true; bottomNav true→false; container padding 12→27.2" },
+    { "between": [1440, 1600], "effect": "container width reaches 1450 cap; padding returns to 12" }
+  ],
+  "relatedCardWidthByScan": { "320": 256, "360": 146.5, "375": 154, "390": 161.5, "414": 173.5, "430": 181.5, "440": 176.5, "500": 206.5, "576": 244.5, "577": 245, "600": 170, "700": 203.3, "767": 225.7, "768": 161.3, "834": 177.8, "900": 194.3, "991": 217, "992": 173.2, "1024": 179.6, "1100": 194.8, "1199": 214.6, "1200": 214.8, "1280": 191.8, "1366": 206.2, "1440": 218.5, "1600": 225.2, "1920": 225.2 }
+}

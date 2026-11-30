@@ -1,0 +1,46 @@
+{
+  "$schema-note": "نقشه وابستگی کامپوننت‌ها — Data flows از DataProvider؛ هیچ وابستگی سکشن‌به‌سکشن",
+  "layers": {
+    "data": ["snapshots/*.json", "providers/homepage-provider.ts", "schemas/*.ts"],
+    "shared": ["SwiperSlider", "CountdownTimer", "PriceBlock", "DiscountBadge", "SectionHeader", "AssetMap"],
+    "sections": ["Homepage sections S00–S16"],
+    "global": ["CampaignBanner", "DesktopHeader", "MobileHeader", "SiteFooter", "FloatingSupportButton", "MobileBottomNavigation"]
+  },
+  "dependencies": {
+    "SwiperSlider": ["swiper/react (Swiper 11)", "configuration/slider-configurations.json"],
+    "CountdownTimer": ["state/useCountdownTimer"],
+    "PriceBlock": ["schemas/Product.prices", "utilities/formatPrice"],
+    "CampaignBanner": ["AssetMap#banner-middle[0..1]", "data/banners.json"],
+    "DesktopHeader": ["Logo asset", "navigation.json", "behavior/navigation.json"],
+    "MobileHeader": ["MobileMenuDropdown", "Logo asset"],
+    "MobileMenuDropdown": ["navigation.json#items"],
+    "StoriesCarousel": ["SwiperSlider#SLD-02", "stories-dedup.json", "AssetMap#story"],
+    "HeroSlider": ["SwiperSlider#SLD-05", "AssetMap#banner-hero"],
+    "FlashOffersBox": ["CountdownTimer", "homepage-inventory#component-335511"],
+    "DoubleBannerSection": ["AssetMap#banner-middle[2..3]"],
+    "AmazingOffersSection": ["SwiperSlider#SLD-06|11|13", "AmazingProductCard", "CountdownTimer", "placement-map"],
+    "AmazingProductCard": ["PriceBlock", "DiscountBadge", "AssetMap#product"],
+    "CategoryCarousel": ["SwiperSlider#SLD-07", "categories.json", "AssetMap#category"],
+    "RelatedProductsGrid": ["RelatedProductCard", "SectionHeader", "placement-map"],
+    "RelatedProductCard": ["PriceBlock", "DiscountBadge", "AssetMap#product"],
+    "SingleBannerSection": ["AssetMap#banner-middle[4..5]"],
+    "SmartProductsSection": ["SwiperSlider#SLD-09", "SmartProductCard", "SectionHeader"],
+    "SmartProductCard": ["PriceBlock", "DiscountBadge"],
+    "TimedOffersSection": ["SwiperSlider#SLD-08", "SmProductListCard", "RelatedProductCard", "CountdownTimer"],
+    "SingleProductCarousel": ["SwiperSlider#SLD-12", "SingleProductCard"],
+    "SingleProductCard": ["PriceBlock", "DiscountBadge"],
+    "ColumnProductsSection": ["SectionHeader", "ColumnProductCard", "placement-map"],
+    "ColumnProductCard": ["PriceBlock", "AssetMap#product"],
+    "BlogArticlesCarousel": ["SwiperSlider#SLD-15", "AssetMap#blog", "homepage-snapshot#blogs"],
+    "BrandsCarousel": ["SwiperSlider#SLD-16", "AssetMap#brand", "banners.json#brandImages"],
+    "SiteFooter": ["footerLinks", "NewsletterForm(static)", "AssetMap#logo+trust-badge"],
+    "FloatingSupportButton": ["animations.css"],
+    "MobileBottomNavigation": ["navigation items"]
+  },
+  "prohibitedDependencies": [
+    "هیچ سکشنی snapshot خام نمی‌خواند (فقط از provider)",
+    "هیچ کامپوننتی در کامپوننت سکشن دیگر import نمی‌شود",
+    "هیچ وابستگی‌ای به دامنه car.vimascript.ir در runtime"
+  ],
+  "externalLibraries": ["swiper@11", "react@19 (next 16)", "next@16", "tailwindcss@4"]
+}

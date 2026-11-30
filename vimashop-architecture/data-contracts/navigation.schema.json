@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "navigation.schema.json",
+  "title": "Navigation — منوها از behavior/navigation.json + header DOM (فایل navigation.json مرحله ۱ مفقود)",
+  "type": "object",
+  "required": ["desktopMenu", "verticalMenu", "popularSearch", "mobileMenu", "bottomNav", "contactPhone"],
+  "properties": {
+    "desktopMenu": { "type": "array", "items": { "type": "object", "required": ["text", "href"], "properties": { "text": { "type": "string" }, "href": { "type": "string" } } }, "x-actualValues": [{ "text": "دسته‌بندی ها", "href": "/products", "icon": "ri-menu-4-line" }, { "text": "صفحه نخست", "href": "/" }, { "text": "مجله", "href": "/blog" }, { "text": "فروشنده شوید", "href": "/auth/seller/register" }, { "text": "پرسش های متداول", "href": "/faq" }, { "text": "تماس با ما", "href": "/form/contact-us" }] },
+    "verticalMenu": { "type": "array", "minItems": 10, "description": "۱۰ آیتم دسته‌بندی؛ ۳ مورد با flyout دو سطحی (.mega-menu-items + .mega-menu-final-items)", "x-flyoutItems": ["لوازم مصرفی خودرو", "لوازم یدکی خودرو", "لوازم صوتی و تصویری"], "x-sampleSub": "روغن موتور → [روغن موتور خودرو, روغن موتورسیکلت]" },
+    "popularSearch": { "type": "array", "items": { "type": "string" }, "x-actualValues": ["کمپرسور", "روغن موتور", "موتور", "چراغ پژو پارس", "کنزاکس", "J7 Prime"], "fontSize": 12, "fontWeight": 400 },
+    "mobileMenu": { "type": "array", "description": "dropdown 160x257.5 — همان آیتم‌های desktopMenu + تلفن", "itemGeometry": "160x40، 16px/500، padding 8px 14.4px" },
+    "bottomNav": { "type": "array", "minItems": 5, "maxItems": 5, "items": { "type": "object", "required": ["label", "icon", "href"], "properties": { "label": { "type": "string" }, "icon": { "type": "string" }, "href": { "type": "string" }, "activeOnHomepage": { "type": "boolean" } } }, "x-actualOrder": [{ "label": "مجله", "icon": "ri-blogger-line", "href": "/blog" }, { "label": "دسته‌بندی", "icon": "ri-apps-2-line", "href": "/categories" }, { "label": "خانه", "icon": "ri-home-6-line", "href": "/", "activeOnHomepage": true }, { "label": "سبد خرید", "icon": "ri-shopping-basket-line", "href": "/cart" }, { "label": "ناحیه کاربری", "icon": "ri-user-smile-line", "href": "/user/dashboard" }] },
+    "contactPhone": { "type": "string", "const": "0211234567", "dir": "ltr", "href": "tel:0211234567", "note": "تعارض navigation.json (02144245057) با DOM — رأی: DOM" }
+  },
+  "x-headerIcons": { "theme": "ri-moon-line", "account": "ri-user-6-fill", "cart": "user-helper--shoping-cart-link btn btn-primary lts-05 (badge 0)", "hamburger": "ri-menu-3-line", "support": "ri-customer-service-2-fill", "archive": "ri-arrow-left-s-line" },
+  "x-source": ["vimashop-extraction/behavior/navigation.json", "components/header/*.json", "source/dom-sections/00-header-two.html"]
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "banner.schema.json",
+  "title": "Banner — data/banners.json (۶ بنر + ۱۲ برند + ۱۴ استوری یکتا + ۹ مقاله)",
+  "type": "object",
+  "required": ["src", "natural", "rendered", "alt", "parentHref"],
+  "additionalProperties": false,
+  "properties": {
+    "src": { "type": "string", "pattern": "^https://.*\\.webp$" },
+    "natural": { "type": "object", "required": ["w", "h"], "properties": { "w": { "type": "number" }, "h": { "type": "number" } } },
+    "rendered": { "type": "object", "required": ["w", "h"], "properties": { "w": { "type": "number" }, "h": { "type": "number" } } },
+    "alt": { "type": "string", "description": "عیناً — شامل placeholderهای واقعی مثل «48676786786»" },
+    "parentHref": { "type": ["string", "null"], "description": "null در ۴ از ۶ رکورد — عیناً حفظ" }
+  },
+  "x-bannerUsage": {
+    "topCampaignDesktop": { "alt": "تخفیف نوروزی", "natural": "2880x100", "renderedAt1920": "1920x66.7", "href": "/products" },
+    "topCampaignMobile": { "alt": "تخفیف های نوروزی جدید - موبایل", "natural": "7000x500", "href": "/products" },
+    "middle2th": [{ "alt": "48676786786", "natural": "1024x340", "href": "/products?tag=دنا" }, { "alt": "لوازم جلو بندی برلیانس h330", "natural": "1024x340", "href": "/products" }],
+    "middle1thDesktop": { "alt": "بنر 5485", "natural": "2500x172", "href": "/products?discount=1", "cls": "shadow-1 d-none d-sm-block" },
+    "middle1thMobile": { "alt": "بنر خرید یدکی از 548", "natural": "0x0", "cls": "shadow-1 d-block d-sm-none" }
+  },
+  "x-brandShape": { "fields": ["src", "alt", "natural{0,0}", "rendered{w:0,h:70}", "href"], "hrefPattern": "https://car.vimascript.ir/brand/<slug>", "count": 12, "note": "«والئو» با slug مادکو — عیناً حفظ" },
+  "x-storyShape": { "fields": ["text", "src", "href:null"], "unique": 14, "dedupFile": "supplemental-extraction/stories-dedup.json" },
+  "x-blogShape": { "fields": ["text", "img", "href"], "count": 9, "note": "blogs[0] = هدر سکشن «مقالات تصادفی» → /blog/articles?latest=1؛ ۵ تکرار مقاله «تاب داشتن سرسیلندر» — placement واقعی" },
+  "x-heroSlides": { "count": 3, "natural": "2880x600", "alt": ["بنر انواع لوازم یدکی خودرو", "انواع دریل های برقی و لوازم مکانیکی", "تخفیف های یلدایی"], "href": "Unverified" },
+  "x-source": "vimashop-extraction/data/banners.json"
+}

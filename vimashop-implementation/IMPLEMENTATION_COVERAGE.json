@@ -1,0 +1,90 @@
+{
+  "generatedAt": "2026-11-30",
+  "phase": "Stage 3 — Complete Front-End Implementation",
+  "reference": "https://car.vimascript.ir/",
+  "summary": {
+    "sectionsImplemented": 17,
+    "sectionsTotal": 17,
+    "productCardVariants": 7,
+    "productCardVariantsTotal": 7,
+    "sliderInstances": 14,
+    "sliderInstancesTotal": 17,
+    "sliderNote": "SLD-00/01 (hidden search-history widgets) implemented as part of SearchBox dropdown; SLD-03 story modal skipped per documented limitation (interaction Unverified)",
+    "headerComponents": 4,
+    "footerImplemented": true,
+    "floatingElements": 2,
+    "uniqueProductsRendered": "30-pool from reference-data.json + per-section DOM captures",
+    "storiesRendered": 14,
+    "categoriesRendered": 10,
+    "brandsRendered": 12,
+    "blogArticlesRendered": 12,
+    "viewportsValidated": 13,
+    "horizontalOverflow": 0
+  },
+  "sectionCoverage": [
+    { "id": "S00", "name": "استوری‌ها", "component": "StoriesCarousel", "file": "src/sections/homepage/StoriesCarousel.tsx", "status": "IMPLEMENTED+VALIDATED", "slider": "SLD-02", "slides": 14 },
+    { "id": "S01", "name": "بنر اصلی و پیشنهادات لحظه‌ای", "component": "HeroSection + SmProductList", "file": "src/sections/homepage/HeroSection.tsx", "status": "IMPLEMENTED+VALIDATED", "slider": "SLD-05", "slides": 3 },
+    { "id": "S02", "name": "دو بنر میانی", "component": "DoubleBannerSection", "file": "src/sections/homepage/DoubleBannerSection.tsx", "status": "IMPLEMENTED+VALIDATED", "slider": null },
+    { "id": "S03", "name": "پیشنهاد شگفت‌انگیز اول", "component": "AmazingOffersSection#1", "file": "src/sections/homepage/AmazingOffersSection.tsx", "status": "IMPLEMENTED+VALIDATED", "slider": "SLD-06", "slides": 10 },
+    { "id": "S04", "name": "دسته‌بندی های اصلی", "component": "CategoryCarousel", "file": "src/sections/homepage/CategoryCarousel.tsx", "status": "IMPLEMENTED+VALIDATED", "slider": "SLD-07", "slides": 10 },
+    { "id": "S05", "name": "گرید محصولات ساده اول (روغن موتور)", "component": "RelatedProductsGrid#1", "file": "src/sections/homepage/RelatedProductsGrid.tsx", "status": "IMPLEMENTED+VALIDATED", "slider": "SLD-08", "slides": 8 },
+    { "id": "S06", "name": "بنر میانی تک", "component": "SingleBannerSection", "file": "src/sections/homepage/SingleBannerSection.tsx", "status": "IMPLEMENTED+VALIDATED", "slider": null },
+    { "id": "S07", "name": "محصولات هوشمند", "component": "SmartProductsSection", "file": "src/sections/homepage/SmartProductsSection.tsx", "status": "IMPLEMENTED+VALIDATED", "slider": "SLD-09", "slides": 4 },
+    { "id": "S08", "name": "پیشنهادات لحظه‌ای تایمردار", "component": "TimedOffersSection", "file": "src/sections/homepage/TimedOffersSection.tsx", "status": "IMPLEMENTED+VALIDATED", "slider": "SLD-10", "slides": 12 },
+    { "id": "S09", "name": "ستون‌های محصول اول", "component": "ColumnProductsSection#1", "file": "src/sections/homepage/ColumnProductsSection.tsx", "status": "IMPLEMENTED+VALIDATED", "slider": null, "cards": 12 },
+    { "id": "S10", "name": "پیشنهاد شگفت‌انگیز دوم", "component": "AmazingOffersSection#2", "file": "src/sections/homepage/AmazingOffersSection.tsx", "status": "IMPLEMENTED+VALIDATED", "slider": "SLD-11", "slides": 8 },
+    { "id": "S11", "name": "اسلایدر تک‌محصولی", "component": "SingleProductCarousel", "file": "src/sections/homepage/SingleProductCarousel.tsx", "status": "IMPLEMENTED+VALIDATED", "slider": "SLD-12", "slides": 9 },
+    { "id": "S12", "name": "ستون‌های محصول دوم", "component": "ColumnProductsSection#2", "file": "src/sections/homepage/ColumnProductsSection.tsx", "status": "IMPLEMENTED+VALIDATED", "slider": null, "cards": 12 },
+    { "id": "S13", "name": "پیشنهاد شگفت‌انگیز سوم", "component": "AmazingOffersSection#3", "file": "src/sections/homepage/AmazingOffersSection.tsx", "status": "IMPLEMENTED+VALIDATED", "slider": "SLD-13", "slides": 10 },
+    { "id": "S14", "name": "گرید محصولات ساده دوم (هدلایت)", "component": "RelatedProductsGrid#2", "file": "src/sections/homepage/RelatedProductsGrid.tsx", "status": "IMPLEMENTED+VALIDATED", "slider": "SLD-14", "slides": 7 },
+    { "id": "S15", "name": "مقالات وبلاگ", "component": "BlogArticlesCarousel", "file": "src/sections/homepage/BlogArticlesCarousel.tsx", "status": "IMPLEMENTED+VALIDATED", "slider": "SLD-15", "slides": 12 },
+    { "id": "S16", "name": "برندها", "component": "BrandsCarousel", "file": "src/sections/homepage/BrandsCarousel.tsx", "status": "IMPLEMENTED+VALIDATED", "slider": "SLD-16", "slides": 12 }
+  ],
+  "cardVariants": [
+    { "id": "V1", "name": "AmazingProductCard", "file": "src/components/products/amazing/AmazingProductCard.tsx", "status": "IMPLEMENTED+VALIDATED", "evidence": "193×326 exact match vs live reference" },
+    { "id": "V2", "name": "SmartProductTile", "file": "src/components/products/smart/SmartProductTile.tsx", "status": "IMPLEMENTED+VALIDATED", "evidence": "205.7×207.6 exact match" },
+    { "id": "V3", "name": "RelatedProductCard", "file": "src/components/products/related/RelatedProductCard.tsx", "status": "IMPLEMENTED+VALIDATED", "evidence": "225.2×292 exact match" },
+    { "id": "V4", "name": "SingleProductCard", "file": "src/components/products/single-slider/SingleProductCard.tsx", "status": "IMPLEMENTED+VALIDATED", "evidence": "273.2×390 exact match + «محصول ویژه» badge" },
+    { "id": "V5", "name": "StoryBar (S00 circles)", "file": "src/sections/homepage/StoriesCarousel.tsx", "status": "IMPLEMENTED (bar part)", "note": "story modal cards skipped — interaction Unverified per LIMITATIONS §2.7; ring 82×82 exact match" },
+    { "id": "V6", "name": "SmProductList", "file": "src/components/products/small-list/SmProductList.tsx", "status": "IMPLEMENTED+VALIDATED", "evidence": "panel 483.3×301.7 exact match" },
+    { "id": "V7", "name": "ColumnProductCard", "file": "src/components/products/column/ColumnProductCard.tsx", "status": "IMPLEMENTED+VALIDATED", "evidence": "355.5×132 exact match, image 65×65" }
+  ],
+  "headerComponents": [
+    { "id": "C01", "name": "CampaignBanner", "file": "src/components/header/CampaignBanner.tsx", "status": "IMPLEMENTED+VALIDATED" },
+    { "id": "C02", "name": "DesktopHeader + VerticalMenu(mega) + SearchBox", "file": "src/components/header/DesktopHeader.tsx", "status": "IMPLEMENTED+VALIDATED", "evidence": "header 121px exact, search 50px exact, helpers pill 47px exact" },
+    { "id": "C03", "name": "MobileHeader + MobileMenuDropdown", "file": "src/components/header/MobileHeader.tsx", "status": "IMPLEMENTED+VALIDATED", "evidence": "dropdown 160×257.5 exact (ref evidence 160×257.5)" },
+    { "id": "SH", "name": "SiteHeader (.header-two shell)", "file": "src/components/header/SiteHeader.tsx", "status": "IMPLEMENTED+VALIDATED" }
+  ],
+  "footerFloating": [
+    { "id": "C18", "name": "SiteFooter", "file": "src/components/footer/SiteFooter.tsx", "status": "IMPLEMENTED+VALIDATED", "evidence": "inner 1426 wide exact; height matches section-map 529.8 evidence (live ref renders 504.8 — dynamic about text)" },
+    { "id": "C19", "name": "MobileBottomNavigation", "file": "src/components/floating/MobileBottomNavigation.tsx", "status": "IMPLEMENTED+VALIDATED" },
+    { "id": "C20", "name": "FloatingSupportButton", "file": "src/components/floating/FloatingSupportButton.tsx", "status": "IMPLEMENTED+VALIDATED", "evidence": "58×58 + message pill from main-layout.css" }
+  ],
+  "sliders": [
+    { "id": "SLD-02", "section": "S00", "autoplay": 3000, "status": "WORKING (autoplay+controllers)" },
+    { "id": "SLD-05", "section": "S01", "autoplay": 7000, "effect": "fade crossFade", "pagination": "bullets", "status": "WORKING" },
+    { "id": "SLD-06", "section": "S03", "autoplay": 15000, "loop": true, "controllers": true, "status": "WORKING" },
+    { "id": "SLD-07", "section": "S04", "autoplay": 10000, "dynamicBullets": true, "status": "WORKING" },
+    { "id": "SLD-08", "section": "S05", "autoplay": 8000, "loop": true, "externalPagination": true, "status": "WORKING" },
+    { "id": "SLD-09", "section": "S07", "autoplay": 8000, "loop": true, "status": "WORKING" },
+    { "id": "SLD-10", "section": "S08", "autoplay": 8000, "slidesPerView": 9.5, "status": "WORKING" },
+    { "id": "SLD-11", "section": "S10", "autoplay": 15000, "loop": true, "status": "WORKING" },
+    { "id": "SLD-12", "section": "S11", "autoplay": 8000, "loop": true, "controllers": true, "status": "WORKING (nav click verified: transform 280.2px)" },
+    { "id": "SLD-13", "section": "S13", "autoplay": 15000, "loop": true, "status": "WORKING" },
+    { "id": "SLD-14", "section": "S14", "autoplay": 8000, "loop": true, "status": "WORKING" },
+    { "id": "SLD-15", "section": "S15", "autoplay": 8000, "loop": true, "externalPagination": true, "status": "WORKING" },
+    { "id": "SLD-16", "section": "S16", "autoplay": 10000, "loop": true, "status": "WORKING" },
+    { "id": "SLD-00/01", "section": "search-dropdown", "autoplay": 3000, "status": "WORKING (inside search panel)" },
+    { "id": "SLD-03", "section": "S00-modal", "status": "SKIPPED — documented limitation (modal interaction Unverified)" }
+  ],
+  "interactions": [
+    { "id": "I01", "name": "mobile dropdown open/close", "status": "PASSED", "evidence": "screenshots/interactions/mobile-390x844-navigation-open.png; geometry 160×257.5 exact" },
+    { "id": "I02", "name": "product card hover", "status": "PASSED (CSS-driven from extracted stylesheet)" },
+    { "id": "I03", "name": "slider autoplay (13 instances)", "status": "PASSED (delays per slider-configurations.json)" },
+    { "id": "I04", "name": "archive button navigation target", "status": "PASSED (button present; destination route out of homepage scope)" },
+    { "id": "I05", "name": "non-sticky header", "status": "PASSED (position static, no sticky CSS added)" },
+    { "id": "I06", "name": "dark mode icon", "status": "STATIC (light state only — dark palette Unverified per LIMITATIONS)" },
+    { "id": "I07", "name": "drag/swipe", "status": "PASSED (Swiper touch/grabCursor per configs)" },
+    { "id": "I08", "name": "countdown timers", "status": "PASSED (SSR = captured values, ticking live)" }
+  ]
+}

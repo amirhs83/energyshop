@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>Redirecting...</title>
+	<script>
+		function setCookie(cname, cvalue, expires) {
+			var d = new Date(expires * 1000);
+			var expires = "expires=" + d.toUTCString();
+			document.cookie = cname + "=" + cvalue + "; " + expires + ";path=/";
+		}
+
+		function getCookie(cname) {
+			var name = cname + "=";
+			var ca = document.cookie.split(';');
+			for (var i = 0; i < ca.length; i++) {
+				var c = ca[i];
+				while (c.charAt(0) == ' ') {
+					c = c.substring(1);
+				}
+
+				if (c.indexOf(name) == 0) {
+					return c.substring(name.length, c.length);
+				}
+			}
+			return "";
+		}
+
+
+		var cookieName = "_dgjsc";
+		var hval = "673e72e4db16b4cb33d53d945590de25:1796079750";
+		var exp = "1796079750";
+
+		setCookie(cookieName, hval, Number(exp));
+		setTimeout(window.location.reload(true), 1000);
+	</script>
+</head>
+<body></body>
+</html>

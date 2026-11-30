@@ -1,0 +1,3938 @@
+{
+  "stories": [
+    {
+      "text": "چراغ دنا عقب حالت اسپورت",
+      "image": "/assets/product-images/file.1736941738.29238.webp",
+      "href": null
+    },
+    {
+      "text": "پژو 207 اسپورت",
+      "image": "/assets/product-images/file.1736941657.66176.webp",
+      "href": null
+    },
+    {
+      "text": "استارت خودرو ها",
+      "image": "/assets/product-images/file.1736941338.11988.webp",
+      "href": null
+    },
+    {
+      "text": "لوازم یدکی ماشین های خارجی",
+      "image": "/assets/product-images/file.1736941143.61678.webp",
+      "href": null
+    },
+    {
+      "text": "رولز رویس مظهر زیبایی",
+      "image": "/assets/product-images/file.1736941036.72496.webp",
+      "href": null
+    },
+    {
+      "text": "انبار ایساکو به زودی پز میشود",
+      "image": "/assets/product-images/file.1736939356.69287.webp",
+      "href": null
+    },
+    {
+      "text": "پژو اسپورت و قطعات یدکی",
+      "image": "/assets/product-images/file.1736939152.92573.webp",
+      "href": null
+    },
+    {
+      "text": "هیوندا فراتر از رویا",
+      "image": "/assets/product-images/file.1736938959.57257.webp",
+      "href": null
+    },
+    {
+      "text": "آینه بغل های اسپورت",
+      "image": "/assets/product-images/file.1736938724.58426.webp",
+      "href": null
+    },
+    {
+      "text": "معرفی سدان جدید بازار",
+      "image": "/assets/product-images/file.1736938602.99187.webp",
+      "href": null
+    },
+    {
+      "text": "چراغ دنا حالت اسپورت",
+      "image": "/assets/product-images/file.1736938081.36617.webp",
+      "href": null
+    },
+    {
+      "text": "رینک و لاستیک",
+      "image": "/assets/product-images/file.1736937840.33755.webp",
+      "href": null
+    },
+    {
+      "text": "روغن موتور اسپیدی",
+      "image": "/assets/product-images/file.1736937526.66943.webp",
+      "href": null
+    },
+    {
+      "text": "روغن موتور خودرو های سایپا",
+      "image": "/assets/product-images/file.1736710054.23797.webp",
+      "href": null
+    }
+  ],
+  "heroSlides": [
+    {
+      "image": "/assets/banners/file.1736860214.21292.webp",
+      "alt": "بنر انواع لوازم یدکی خودرو",
+      "href": "/products"
+    },
+    {
+      "image": "/assets/banners/file.1736700859.41955.webp",
+      "alt": "انواع دریل های برقی و لوازم مکانیکی",
+      "href": "/products"
+    },
+    {
+      "image": "/assets/banners/file.1736700912.41917.webp",
+      "alt": "تخفیف های یلدایی",
+      "href": "/products"
+    }
+  ],
+  "instantOffers": [
+    {
+      "title": "سمپاش کنزاکس مدل KPS-102 حجم 2 لیتر",
+      "url": "/product/%D8%B3%D9%85%D9%BE%D8%A7%D8%B4-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-kps-102-%D8%AD%D8%AC%D9%85-2-%D9%84%DB%8C%D8%AA%D8%B1",
+      "image": "/assets/logos/file.1736801171.44215.webp",
+      "prices": [
+        {
+          "cls": "product-price-now lts-05",
+          "text": "1,420,000"
+        }
+      ],
+      "discountText": null,
+      "discountCls": null,
+      "rating": null,
+      "colors": [],
+      "specialBadge": false,
+      "countdown": false,
+      "variant": "V6"
+    },
+    {
+      "title": "هدلایت لامپ خودرو اسمارت مدل M10 PRO پایه H7 بسته دو عددی",
+      "url": "/product/%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA-%D9%84%D8%A7%D9%85%D9%BE-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D8%B3%D9%85%D8%A7%D8%B1%D8%AA-%D9%85%D8%AF%D9%84-m10-pro-%D9%BE%D8%A7%DB%8C%D9%87-h7-%D8%A8%D8%B3%D8%AA%D9%87-%D8%AF%D9%88-%D8%B9%D8%AF%D8%AF%DB%8C",
+      "image": "/assets/product-images/file.1736783333.49271.webp",
+      "prices": [],
+      "discountText": null,
+      "discountCls": null,
+      "rating": null,
+      "colors": [],
+      "specialBadge": false,
+      "countdown": false,
+      "variant": "V6"
+    },
+    {
+      "title": "لامپ هدلایت خودرو مدل S2 پایه H1 بسته دو عددی",
+      "url": "/product/%D9%84%D8%A7%D9%85%D9%BE-%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%85%D8%AF%D9%84-s2-%D9%BE%D8%A7%DB%8C%D9%87-h1-%D8%A8%D8%B3%D8%AA%D9%87-%D8%AF%D9%88-%D8%B9%D8%AF%D8%AF%DB%8C",
+      "image": "/assets/product-images/file.1736782031.16645.webp",
+      "prices": [],
+      "discountText": null,
+      "discountCls": null,
+      "rating": null,
+      "colors": [],
+      "specialBadge": false,
+      "countdown": false,
+      "variant": "V6"
+    },
+    {
+      "title": "کمپرسور هوا کنزاکس مدل KAC-13 مدل چندکاره اتوماتیک",
+      "url": "/product/%DA%A9%D9%85%D9%BE%D8%B1%D8%B3%D9%88%D8%B1-%D9%87%D9%88%D8%A7-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-kac-13-%D9%85%D8%AF%D9%84-%DA%86%D9%86%D8%AF%DA%A9%D8%A7%D8%B1%D9%87-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9",
+      "image": "/assets/product-images/file.1736801623.63624.webp",
+      "prices": [],
+      "discountText": null,
+      "discountCls": null,
+      "rating": null,
+      "colors": [],
+      "specialBadge": false,
+      "countdown": false,
+      "variant": "V6"
+    },
+    {
+      "title": "روغن موتور با کیفیت موتوسل مدل 10W40 SM حجم 4 لیتر",
+      "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%A8%D8%A7-%DA%A9%DB%8C%D9%81%DB%8C%D8%AA-%D9%85%D9%88%D8%AA%D9%88%D8%B3%D9%84-%D9%85%D8%AF%D9%84-10w40-sm-%D8%AD%D8%AC%D9%85-4-%D9%84%DB%8C%D8%AA%D8%B1",
+      "image": "/assets/product-images/file.1736710054.23797.webp",
+      "prices": [],
+      "discountText": null,
+      "discountCls": null,
+      "rating": null,
+      "colors": [],
+      "specialBadge": false,
+      "countdown": false,
+      "variant": "V6"
+    }
+  ],
+  "instantOffersHeader": {
+    "title": "پیشنهادات لحظه ای",
+    "subtitle": "لذت بررسی و خرید آنلاین محصولات",
+    "moreHref": "/products?latest=1"
+  },
+  "doubleBanners": [
+    {
+      "image": "/assets/banners/file.1736852801.27717.webp",
+      "alt": "48676786786",
+      "href": "/products?tag=دنا"
+    },
+    {
+      "image": "/assets/banners/file.1736853057.14332.webp",
+      "alt": "لوازم جلو بندی برلیانس h330",
+      "href": "/products"
+    }
+  ],
+  "singleBanner": {
+    "desktop": {
+      "image": "/assets/banners/file.1736792469.35879.webp",
+      "alt": "بنر 5485"
+    },
+    "mobile": {
+      "image": "/assets/banners/file.1736799203.62414.webp",
+      "alt": "بنر خرید یدکی از 548"
+    },
+    "href": "/products?discount=1"
+  },
+  "amazing1": {
+    "sectionId": "S03",
+    "containerId": "component-938815",
+    "sliderRef": "938815",
+    "controllerImage": "/assets/product-images/file.1736682474.76144.webp",
+    "controllerAlt": "بنر لیست محصوالات تخفیف دار",
+    "label": "محصولات تخفیف دار",
+    "viewAllHref": "/products?discount=1",
+    "bg": "rgb(232, 236, 240)",
+    "products": [
+      {
+        "title": "چراغ جلو چپ مدرن مدل MD-28663 مناسب برای دنا پلاس",
+        "url": "/product/%DA%86%D8%B1%D8%A7%D8%BA-%D8%AC%D9%84%D9%88-%DA%86%D9%BE-%D9%85%D8%AF%D8%B1%D9%86-%D9%85%D8%AF%D9%84-md-28663-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%D9%86%D8%A7-%D9%BE%D9%84%D8%A7%D8%B3",
+        "image": "/assets/product-images/file.1736764235.15130.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "890,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "790,000"
+          }
+        ],
+        "discountText": "11",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(135, 206, 250)",
+            "title": "آبی آسمانی"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "چراغ خطر عقب چپ گروه پژوهش صنعت مدرن کد L1 مناسب برای دنا",
+        "url": "/product/%DA%86%D8%B1%D8%A7%D8%BA-%D8%AE%D8%B7%D8%B1-%D8%B9%D9%82%D8%A8-%DA%86%D9%BE-%DA%AF%D8%B1%D9%88%D9%87-%D9%BE%DA%98%D9%88%D9%87%D8%B4-%D8%B5%D9%86%D8%B9%D8%AA-%D9%85%D8%AF%D8%B1%D9%86-%DA%A9%D8%AF-l1-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%D9%86%D8%A7",
+        "image": "/assets/logos/file.1736763925.55473.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "760,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "700,000"
+          }
+        ],
+        "discountText": "8",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(255, 77, 77)",
+            "title": "قرمز روشن"
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "title": "سیاه"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "چراغ عقب چپ فن آوران پرتو الوند مدل salimpl مناسب برای پژو پارس ELX",
+        "url": "/product/%DA%86%D8%B1%D8%A7%D8%BA-%D8%B9%D9%82%D8%A8-%DA%86%D9%BE-%D9%81%D9%86-%D8%A2%D9%88%D8%B1%D8%A7%D9%86-%D9%BE%D8%B1%D8%AA%D9%88-%D8%A7%D9%84%D9%88%D9%86%D8%AF-%D9%85%D8%AF%D9%84-salimpl-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%DA%98%D9%88-%D9%BE%D8%A7%D8%B1%D8%B3-elx",
+        "image": "/assets/product-images/file.1736764562.85996.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "420,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "400,000"
+          }
+        ],
+        "discountText": "5",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(75, 101, 132)",
+            "title": "طوسی"
+          },
+          {
+            "value": "rgb(234, 6, 14)",
+            "title": "قرمز"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "روغن موتور با کیفیت موتوسل مدل 10W40 SM حجم 4 لیتر",
+        "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%A8%D8%A7-%DA%A9%DB%8C%D9%81%DB%8C%D8%AA-%D9%85%D9%88%D8%AA%D9%88%D8%B3%D9%84-%D9%85%D8%AF%D9%84-10w40-sm-%D8%AD%D8%AC%D9%85-4-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/product-images/file.1736710054.23797.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "800,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "750,000"
+          }
+        ],
+        "discountText": "6",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(0, 0, 0)",
+            "title": "سیاه"
+          },
+          {
+            "value": "rgb(225, 224, 224)",
+            "title": "نقره ای"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "روغن موتور خودرو الف مدل EVOLUTION STI700 10W40 SN حجم 5 لیتر",
+        "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%84%D9%81-%D9%85%D8%AF%D9%84-evolution-sti700-10w40-sn-%D8%AD%D8%AC%D9%85-5-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/product-images/file.1736710941.51585.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "700,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "570,000"
+          }
+        ],
+        "discountText": "19",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(0, 0, 128)",
+            "title": "سرمه ای"
+          },
+          {
+            "value": "rgb(75, 101, 132)",
+            "title": "طوسی"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "کمپرسور هوا فندکی کنزاکس مدل 5417",
+        "url": "/product/%DA%A9%D9%85%D9%BE%D8%B1%D8%B3%D9%88%D8%B1-%D9%87%D9%88%D8%A7-%D9%81%D9%86%D8%AF%DA%A9%DB%8C-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-5417",
+        "image": "/assets/logos/file.1736704448.36439.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "3,500,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "3,250,000"
+          }
+        ],
+        "discountText": "7",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4.6",
+        "colors": [
+          {
+            "value": "rgb(254, 211, 48)",
+            "title": "زرد"
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "title": "سیاه"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "پمپ هیدرولیک فرمان دیناپارت کد 103011 مناسب برای پژو 405 و سمند",
+        "url": "/product/%D9%BE%D9%85%D9%BE-%D9%87%DB%8C%D8%AF%D8%B1%D9%88%D9%84%DB%8C%DA%A9-%D9%81%D8%B1%D9%85%D8%A7%D9%86-%D8%AF%DB%8C%D9%86%D8%A7%D9%BE%D8%A7%D8%B1%D8%AA-%DA%A9%D8%AF-103011-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%DA%98%D9%88-405-%D9%88-%D8%B3%D9%85%D9%86%D8%AF",
+        "image": "/assets/logos/file.1736850732.24344.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "450,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "380,000"
+          }
+        ],
+        "discountText": "16",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(0, 0, 0)",
+            "title": "سیاه"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "چراغ جلو چپ اس ان تی کد AM 5964 مناسب برای ساینا",
+        "url": "/product/%DA%86%D8%B1%D8%A7%D8%BA-%D8%AC%D9%84%D9%88-%DA%86%D9%BE-%D8%A7%D8%B3-%D8%A7%D9%86-%D8%AA%DB%8C-%DA%A9%D8%AF-am-5964-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B3%D8%A7%DB%8C%D9%86%D8%A7",
+        "image": "/assets/product-images/file.1736764333.52817.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "450,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "400,000"
+          }
+        ],
+        "discountText": "11",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(225, 224, 224)",
+            "title": "نقره ای"
+          },
+          {
+            "value": "rgb(183, 183, 183)",
+            "title": "خاکستری"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "بلبرینگ چرخ جلو حامد مدل 198 مناسب برای 405 , Pars",
+        "url": "/product/%D8%A8%D9%84%D8%A8%D8%B1%DB%8C%D9%86%DA%AF-%DA%86%D8%B1%D8%AE-%D8%AC%D9%84%D9%88-%D8%AD%D8%A7%D9%85%D8%AF-%D9%85%D8%AF%D9%84-198-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-405-pars",
+        "image": "/assets/product-images/file.1736850024.72548.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "140,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "115,000"
+          }
+        ],
+        "discountText": "18",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(225, 224, 224)",
+            "title": "نقره ای"
+          },
+          {
+            "value": "rgb(183, 183, 183)",
+            "title": "خاکستری"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "کمپرسور هوا کنزاکس مدل KAC-13 مدل چندکاره اتوماتیک",
+        "url": "/product/%DA%A9%D9%85%D9%BE%D8%B1%D8%B3%D9%88%D8%B1-%D9%87%D9%88%D8%A7-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-kac-13-%D9%85%D8%AF%D9%84-%DA%86%D9%86%D8%AF%DA%A9%D8%A7%D8%B1%D9%87-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9",
+        "image": "/assets/product-images/file.1736801623.63624.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "2,690,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "2,550,000"
+          }
+        ],
+        "discountText": "5",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(193, 126, 6)",
+            "title": "برنز"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      }
+    ],
+    "slides": 10
+  },
+  "amazing2": {
+    "sectionId": "S10",
+    "containerId": "component-439282",
+    "sliderRef": "439282",
+    "controllerImage": "/assets/product-images/file.1736802469.59352.webp",
+    "controllerAlt": "4521",
+    "label": "محصولات ویژه",
+    "viewAllHref": "/products?vip=1",
+    "bg": "rgb(245, 234, 215)",
+    "products": [
+      {
+        "title": "روغن موتور خودرو موتوسل مدل Kangaroo Plus SM 10W40 حجم 5 لیتر",
+        "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%85%D9%88%D8%AA%D9%88%D8%B3%D9%84-%D9%85%D8%AF%D9%84-kangaroo-plus-sm-10w40-%D8%AD%D8%AC%D9%85-5-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/product-images/file.1736711221.80403.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "1,000,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(247, 183, 49)",
+            "title": "طلایی"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V1"
+      },
+      {
+        "title": "هدلایت لامپ خودرو D9 مدل H4 بسته 2 عددی",
+        "url": "/product/%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA-%D9%84%D8%A7%D9%85%D9%BE-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-d9-%D9%85%D8%AF%D9%84-h4-%D8%A8%D8%B3%D8%AA%D9%87-2-%D8%B9%D8%AF%D8%AF%DB%8C",
+        "image": "/assets/product-images/file.1736781067.44454.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "1,800,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "1,750,000"
+          }
+        ],
+        "discountText": "3",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "3",
+        "colors": [
+          {
+            "value": "rgb(247, 183, 49)",
+            "title": "طلایی"
+          },
+          {
+            "value": "rgb(255, 232, 145)",
+            "title": "زرد روشن"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "سمپاش کنزاکس مدل KPS-102 حجم 2 لیتر",
+        "url": "/product/%D8%B3%D9%85%D9%BE%D8%A7%D8%B4-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-kps-102-%D8%AD%D8%AC%D9%85-2-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/logos/file.1736801171.44215.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "1,420,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(75, 101, 132)",
+            "title": "طوسی"
+          },
+          {
+            "value": "rgb(254, 211, 48)",
+            "title": "زرد"
+          },
+          {
+            "value": "rgb(225, 224, 224)",
+            "title": "نقره ای"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V1"
+      },
+      {
+        "title": "چراغ خطر راست خودرو کروز پلاس کد CR506306 مناسب برای شاهین",
+        "url": "/product/%DA%86%D8%B1%D8%A7%D8%BA-%D8%AE%D8%B7%D8%B1-%D8%B1%D8%A7%D8%B3%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B1%D9%88%D8%B2-%D9%BE%D9%84%D8%A7%D8%B3-%DA%A9%D8%AF-cr506306-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B4%D8%A7%D9%87%DB%8C%D9%86",
+        "image": "/assets/product-images/file.1736763503.21517.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "900,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(225, 224, 224)",
+            "title": "نقره ای"
+          },
+          {
+            "value": "rgb(250, 118, 118)",
+            "title": "مرجان روشن"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V1"
+      },
+      {
+        "title": "هدلایت لامپ خودرو روشا مدل TP1 پایه H3 بسته دو عددی",
+        "url": "/product/%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA-%D9%84%D8%A7%D9%85%D9%BE-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B1%D9%88%D8%B4%D8%A7-%D9%85%D8%AF%D9%84-tp1-%D9%BE%D8%A7%DB%8C%D9%87-h3-%D8%A8%D8%B3%D8%AA%D9%87-%D8%AF%D9%88-%D8%B9%D8%AF%D8%AF%DB%8C",
+        "image": "/assets/product-images/file.1736782692.52155.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "1,400,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(15, 185, 177)",
+            "title": "سبز کبود روشن"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V1"
+      },
+      {
+        "title": "دریل کنزاکس مدل KED-150",
+        "url": "/product/%D8%AF%D8%B1%DB%8C%D9%84-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-ked-150",
+        "image": "/assets/logos/file.1736800627.32736.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "6,900,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "6,300,000"
+          }
+        ],
+        "discountText": "9",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(248, 162, 3)",
+            "title": "نارنجی"
+          },
+          {
+            "value": "rgb(255, 232, 145)",
+            "title": "زرد روشن"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "آچار بکس شارژی کنزاکس مدل 8800 مدل همه کاره",
+        "url": "/product/%D8%A2%DA%86%D8%A7%D8%B1-%D8%A8%DA%A9%D8%B3-%D8%B4%D8%A7%D8%B1%DA%98%DB%8C-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-8800-%D9%85%D8%AF%D9%84-%D9%87%D9%85%D9%87-%DA%A9%D8%A7%D8%B1%D9%87",
+        "image": "/assets/product-images/file.1736802129.55888.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "3,500,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "3,350,000"
+          }
+        ],
+        "discountText": "4",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4.5",
+        "colors": [
+          {
+            "value": "rgb(248, 162, 3)",
+            "title": "نارنجی"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "چراغ عقب مدل G4133400 مناسب برای خودروهای لیفان",
+        "url": "/product/%DA%86%D8%B1%D8%A7%D8%BA-%D8%B9%D9%82%D8%A8-%D9%85%D8%AF%D9%84-g4133400-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D9%84%DB%8C%D9%81%D8%A7%D9%86",
+        "image": "/assets/product-images/file.1736765386.82005.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05 fs-8",
+            "text": "استعلام موجودی"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4.5",
+        "colors": [],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V1"
+      }
+    ],
+    "slides": 8
+  },
+  "amazing3": {
+    "sectionId": "S13",
+    "containerId": "component-515656",
+    "sliderRef": "515656",
+    "controllerImage": "/assets/product-images/file.1736936950.40810.webp",
+    "controllerAlt": "پرفروش ترین محصولات",
+    "label": "پرفروش ترین محصولات",
+    "viewAllHref": "/products?most_sale=1",
+    "bg": "rgb(205, 225, 255)",
+    "products": [
+      {
+        "title": "چراغ جلو چپ اس ان تی کد AM 5964 مناسب برای ساینا",
+        "url": "/product/%DA%86%D8%B1%D8%A7%D8%BA-%D8%AC%D9%84%D9%88-%DA%86%D9%BE-%D8%A7%D8%B3-%D8%A7%D9%86-%D8%AA%DB%8C-%DA%A9%D8%AF-am-5964-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B3%D8%A7%DB%8C%D9%86%D8%A7",
+        "image": "/assets/product-images/file.1736764333.52817.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "450,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "400,000"
+          }
+        ],
+        "discountText": "11",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(225, 224, 224)",
+            "title": "نقره ای"
+          },
+          {
+            "value": "rgb(183, 183, 183)",
+            "title": "خاکستری"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "هدلایت لامپ خودرو روشا مدل TP1 پایه H3 بسته دو عددی",
+        "url": "/product/%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA-%D9%84%D8%A7%D9%85%D9%BE-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B1%D9%88%D8%B4%D8%A7-%D9%85%D8%AF%D9%84-tp1-%D9%BE%D8%A7%DB%8C%D9%87-h3-%D8%A8%D8%B3%D8%AA%D9%87-%D8%AF%D9%88-%D8%B9%D8%AF%D8%AF%DB%8C",
+        "image": "/assets/product-images/file.1736782692.52155.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "1,400,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(15, 185, 177)",
+            "title": "سبز کبود روشن"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V1"
+      },
+      {
+        "title": "روغن موتور با کیفیت موتوسل مدل 10W40 SM حجم 4 لیتر",
+        "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%A8%D8%A7-%DA%A9%DB%8C%D9%81%DB%8C%D8%AA-%D9%85%D9%88%D8%AA%D9%88%D8%B3%D9%84-%D9%85%D8%AF%D9%84-10w40-sm-%D8%AD%D8%AC%D9%85-4-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/product-images/file.1736710054.23797.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "800,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "750,000"
+          }
+        ],
+        "discountText": "6",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(0, 0, 0)",
+            "title": "سیاه"
+          },
+          {
+            "value": "rgb(225, 224, 224)",
+            "title": "نقره ای"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "هدلایت لامپ خودرو اسمارت مدل M10 PRO پایه H7 بسته دو عددی",
+        "url": "/product/%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA-%D9%84%D8%A7%D9%85%D9%BE-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D8%B3%D9%85%D8%A7%D8%B1%D8%AA-%D9%85%D8%AF%D9%84-m10-pro-%D9%BE%D8%A7%DB%8C%D9%87-h7-%D8%A8%D8%B3%D8%AA%D9%87-%D8%AF%D9%88-%D8%B9%D8%AF%D8%AF%DB%8C",
+        "image": "/assets/product-images/file.1736783333.49271.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05 fs-8",
+            "text": "استعلام موجودی"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(75, 101, 132)",
+            "title": "طوسی"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V1"
+      },
+      {
+        "title": "آچار بکس شارژی کنزاکس مدل 8800 مدل همه کاره",
+        "url": "/product/%D8%A2%DA%86%D8%A7%D8%B1-%D8%A8%DA%A9%D8%B3-%D8%B4%D8%A7%D8%B1%DA%98%DB%8C-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-8800-%D9%85%D8%AF%D9%84-%D9%87%D9%85%D9%87-%DA%A9%D8%A7%D8%B1%D9%87",
+        "image": "/assets/product-images/file.1736802129.55888.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "3,500,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "3,350,000"
+          }
+        ],
+        "discountText": "4",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4.5",
+        "colors": [
+          {
+            "value": "rgb(248, 162, 3)",
+            "title": "نارنجی"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "سمپاش کنزاکس مدل KPS-102 حجم 2 لیتر",
+        "url": "/product/%D8%B3%D9%85%D9%BE%D8%A7%D8%B4-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-kps-102-%D8%AD%D8%AC%D9%85-2-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/logos/file.1736801171.44215.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "1,420,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(75, 101, 132)",
+            "title": "طوسی"
+          },
+          {
+            "value": "rgb(254, 211, 48)",
+            "title": "زرد"
+          },
+          {
+            "value": "rgb(225, 224, 224)",
+            "title": "نقره ای"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V1"
+      },
+      {
+        "title": "لامپ خودرو سام مدل 144 بسته دو عددی تکمیل شده",
+        "url": "/product/%D9%84%D8%A7%D9%85%D9%BE-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B3%D8%A7%D9%85-%D9%85%D8%AF%D9%84-144-%D8%A8%D8%B3%D8%AA%D9%87-%D8%AF%D9%88-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%AA%DA%A9%D9%85%DB%8C%D9%84-%D8%B4%D8%AF%D9%87",
+        "image": "/assets/product-images/file.1736783807.85162.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "110,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "100,000"
+          }
+        ],
+        "discountText": "9",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(58, 180, 255)",
+            "title": "آبی میانه"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "کمپرسور هوا کنزاکس مدل KAC-13 مدل چندکاره اتوماتیک",
+        "url": "/product/%DA%A9%D9%85%D9%BE%D8%B1%D8%B3%D9%88%D8%B1-%D9%87%D9%88%D8%A7-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-kac-13-%D9%85%D8%AF%D9%84-%DA%86%D9%86%D8%AF%DA%A9%D8%A7%D8%B1%D9%87-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9",
+        "image": "/assets/product-images/file.1736801623.63624.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "2,690,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "2,550,000"
+          }
+        ],
+        "discountText": "5",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(193, 126, 6)",
+            "title": "برنز"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "لامپ هدلایت خودرو کانپکس مدل M8 H7 بسته 2 عددی",
+        "url": "/product/%D9%84%D8%A7%D9%85%D9%BE-%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%A7%D9%86%D9%BE%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-m8-h7-%D8%A8%D8%B3%D8%AA%D9%87-2-%D8%B9%D8%AF%D8%AF%DB%8C",
+        "image": "/assets/product-images/file.1736781288.52956.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "1,200,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "1,100,000"
+          }
+        ],
+        "discountText": "8",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4.5",
+        "colors": [
+          {
+            "value": "rgb(234, 134, 133)",
+            "title": "گلبهی"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "چراغ خطر راست خودرو کروز پلاس کد CR506306 مناسب برای شاهین",
+        "url": "/product/%DA%86%D8%B1%D8%A7%D8%BA-%D8%AE%D8%B7%D8%B1-%D8%B1%D8%A7%D8%B3%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B1%D9%88%D8%B2-%D9%BE%D9%84%D8%A7%D8%B3-%DA%A9%D8%AF-cr506306-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B4%D8%A7%D9%87%DB%8C%D9%86",
+        "image": "/assets/product-images/file.1736763503.21517.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "900,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(225, 224, 224)",
+            "title": "نقره ای"
+          },
+          {
+            "value": "rgb(250, 118, 118)",
+            "title": "مرجان روشن"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V1"
+      }
+    ],
+    "slides": 10
+  },
+  "categories": [
+    {
+      "text": "لوازم مصرفی خودرو",
+      "image": "/assets/category-images/file.1736692318.70567.webp",
+      "href": "/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D9%85%D8%B5%D8%B1%D9%81%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88"
+    },
+    {
+      "text": "لوازم یدکی خودرو",
+      "image": "/assets/category-images/file.1736692832.27250.webp",
+      "href": "/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%DB%8C%D8%AF%DA%A9%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88"
+    },
+    {
+      "text": "لوازم صوتی و تصویری",
+      "image": "/assets/category-images/file.1736693475.55489.webp",
+      "href": "/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D8%B5%D9%88%D8%AA%DB%8C-%D9%88-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%DB%8C"
+    },
+    {
+      "text": "لوازم جانبی خودرو",
+      "image": "/assets/category-images/file.1736693911.37304.webp",
+      "href": "/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D8%AC%D8%A7%D9%86%D8%A8%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88"
+    },
+    {
+      "text": "لوازم تزئینی خودرو",
+      "image": "/assets/category-images/file.1736694290.47741.webp",
+      "href": "/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D8%AA%D8%B2%D8%A6%DB%8C%D9%86%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88"
+    },
+    {
+      "text": "چراغ خودرو",
+      "image": "/assets/category-images/file.1736695480.47726.webp",
+      "href": "/products?cat=%DA%86%D8%B1%D8%A7%D8%BA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88"
+    },
+    {
+      "text": "لاستیک و رینک",
+      "image": "/assets/category-images/file.1736695649.95983.webp",
+      "href": "/products?cat=%D9%84%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9-%D9%88-%D8%B1%DB%8C%D9%86%DA%A9"
+    },
+    {
+      "text": "لوازم موتور",
+      "image": "/assets/category-images/file.1736695897.94864.webp",
+      "href": "/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D9%85%D9%88%D8%AA%D9%88%D8%B1"
+    },
+    {
+      "text": "لوازم جلوبندی",
+      "image": "/assets/category-images/file.1736696287.10202.webp",
+      "href": "/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D8%AC%D9%84%D9%88%D8%A8%D9%86%D8%AF%DB%8C"
+    },
+    {
+      "text": "لوازم مکانیکی",
+      "image": "/assets/category-images/file.1736696524.43615.webp",
+      "href": "/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D9%85%DA%A9%D8%A7%D9%86%DB%8C%DA%A9%DB%8C"
+    }
+  ],
+  "categoriesHeader": "دسته‌بندی های اصلی",
+  "relatedGrid1": {
+    "sectionId": "S05",
+    "containerId": "component-580757",
+    "title": "روغن موتور",
+    "moreHref": "/products?cat=%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1",
+    "products": [
+      {
+        "title": "روغن موتور خودرو الف مدل EVOLUTION STI700 10W40 SN حجم 5 لیتر",
+        "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%84%D9%81-%D9%85%D8%AF%D9%84-evolution-sti700-10w40-sn-%D8%AD%D8%AC%D9%85-5-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/product-images/file.1736710941.51585.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "700,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "570,000"
+          }
+        ],
+        "discountText": "19",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(0, 0, 128)",
+            "title": "سرمه ای"
+          },
+          {
+            "value": "rgb(75, 101, 132)",
+            "title": "طوسی"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      },
+      {
+        "title": "روغن موتور پتروناس  مدل 800 SyntiumEU کد 885869 حجم 4 لیتر",
+        "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D9%BE%D8%AA%D8%B1%D9%88%D9%86%D8%A7%D8%B3-%D9%85%D8%AF%D9%84-800-syntiumeu-%DA%A9%D8%AF-885869-%D8%AD%D8%AC%D9%85-4-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/product-images/file.1736713100.43916.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "950,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(225, 224, 224)",
+            "title": "نقره ای"
+          },
+          {
+            "value": "rgb(75, 101, 132)",
+            "title": "طوسی"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      },
+      {
+        "title": "روغن موتور با کیفیت موتوسل مدل 10W40 SM حجم 4 لیتر",
+        "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%A8%D8%A7-%DA%A9%DB%8C%D9%81%DB%8C%D8%AA-%D9%85%D9%88%D8%AA%D9%88%D8%B3%D9%84-%D9%85%D8%AF%D9%84-10w40-sm-%D8%AD%D8%AC%D9%85-4-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/product-images/file.1736710054.23797.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "800,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "750,000"
+          }
+        ],
+        "discountText": "6",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(0, 0, 0)",
+            "title": "سیاه"
+          },
+          {
+            "value": "rgb(225, 224, 224)",
+            "title": "نقره ای"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      },
+      {
+        "title": "روغن موتور مدل پاور پلاس سوپر 10w40 SJ حجم 4 لیتر",
+        "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D9%85%D8%AF%D9%84-%D9%BE%D8%A7%D9%88%D8%B1-%D9%BE%D9%84%D8%A7%D8%B3-%D8%B3%D9%88%D9%BE%D8%B1-10w40-sj-%D8%AD%D8%AC%D9%85-4-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/logos/file.1736708594.81208.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "680,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "590,000"
+          }
+        ],
+        "discountText": "13",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(75, 101, 132)",
+            "title": "طوسی"
+          },
+          {
+            "value": "rgb(225, 224, 224)",
+            "title": "نقره ای"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      },
+      {
+        "title": "روغن موتور خودرو موتوسل مدل Kangaroo Plus SM 10W40 حجم 5 لیتر",
+        "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%85%D9%88%D8%AA%D9%88%D8%B3%D9%84-%D9%85%D8%AF%D9%84-kangaroo-plus-sm-10w40-%D8%AD%D8%AC%D9%85-5-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/product-images/file.1736711221.80403.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "1,000,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(247, 183, 49)",
+            "title": "طلایی"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      },
+      {
+        "title": "روغن موتور لیکمولی مدل 10W40 SN حجم 4 لیتر",
+        "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D9%84%DB%8C%DA%A9%D9%85%D9%88%D9%84%DB%8C-%D9%85%D8%AF%D9%84-10w40-sn-%D8%AD%D8%AC%D9%85-4-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/product-images/file.1736710364.28748.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "1,250,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "1,000,000"
+          }
+        ],
+        "discountText": "20",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(0, 96, 255)",
+            "title": "آبی"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      },
+      {
+        "title": "روغن موتور موتوسل مدل 10W40 SL حجم 3.5 لیتر",
+        "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D9%85%D9%88%D8%AA%D9%88%D8%B3%D9%84-%D9%85%D8%AF%D9%84-10w40-sl-%D8%AD%D8%AC%D9%85-3-5-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/product-images/file.1736711454.45904.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05 fs-8",
+            "text": "استعلام موجودی"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      },
+      {
+        "title": "روغن موتور خودرو زادو مدل 20W50-SM-16000 EXTERA POWER حجم 5 لیتر",
+        "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B2%D8%A7%D8%AF%D9%88-%D9%85%D8%AF%D9%84-20w50-sm-16000-extera-power-%D8%AD%D8%AC%D9%85-5-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/product-images/file.1736710666.43273.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05 fs-8",
+            "text": "استعلام موجودی"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      }
+    ],
+    "sliderRef": "580757",
+    "count": 8
+  },
+  "relatedGrid2": {
+    "sectionId": "S14",
+    "containerId": "component-118662",
+    "title": "هدلایت",
+    "moreHref": "/products?cat=%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA",
+    "products": [
+      {
+        "title": "لامپ هدلایت خودرو کانپکس مدل M8 H7 بسته 2 عددی",
+        "url": "/product/%D9%84%D8%A7%D9%85%D9%BE-%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%A7%D9%86%D9%BE%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-m8-h7-%D8%A8%D8%B3%D8%AA%D9%87-2-%D8%B9%D8%AF%D8%AF%DB%8C",
+        "image": "/assets/product-images/file.1736781288.52956.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "1,200,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "1,100,000"
+          }
+        ],
+        "discountText": "8",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4.5",
+        "colors": [
+          {
+            "value": "rgb(234, 134, 133)",
+            "title": "گلبهی"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      },
+      {
+        "title": "لامپ هدلایت خودرو مدل S2 پایه H1 بسته دو عددی",
+        "url": "/product/%D9%84%D8%A7%D9%85%D9%BE-%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%85%D8%AF%D9%84-s2-%D9%BE%D8%A7%DB%8C%D9%87-h1-%D8%A8%D8%B3%D8%AA%D9%87-%D8%AF%D9%88-%D8%B9%D8%AF%D8%AF%DB%8C",
+        "image": "/assets/product-images/file.1736782031.16645.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "1,690,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "1,600,000"
+          }
+        ],
+        "discountText": "5",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(153, 128, 250)",
+            "title": "بنفش کبود"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      },
+      {
+        "title": "هدلایت لامپ خودرو روشا مدل TP1 پایه H3 بسته دو عددی",
+        "url": "/product/%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA-%D9%84%D8%A7%D9%85%D9%BE-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B1%D9%88%D8%B4%D8%A7-%D9%85%D8%AF%D9%84-tp1-%D9%BE%D8%A7%DB%8C%D9%87-h3-%D8%A8%D8%B3%D8%AA%D9%87-%D8%AF%D9%88-%D8%B9%D8%AF%D8%AF%DB%8C",
+        "image": "/assets/product-images/file.1736782692.52155.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "1,400,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(15, 185, 177)",
+            "title": "سبز کبود روشن"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      },
+      {
+        "title": "هدلایت لامپ خودرو اسمارت مدل M10 PRO پایه H7 بسته دو عددی",
+        "url": "/product/%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA-%D9%84%D8%A7%D9%85%D9%BE-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D8%B3%D9%85%D8%A7%D8%B1%D8%AA-%D9%85%D8%AF%D9%84-m10-pro-%D9%BE%D8%A7%DB%8C%D9%87-h7-%D8%A8%D8%B3%D8%AA%D9%87-%D8%AF%D9%88-%D8%B9%D8%AF%D8%AF%DB%8C",
+        "image": "/assets/product-images/file.1736783333.49271.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05 fs-8",
+            "text": "استعلام موجودی"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(75, 101, 132)",
+            "title": "طوسی"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      },
+      {
+        "title": "لامپ خودرو سام مدل 144 بسته دو عددی تکمیل شده",
+        "url": "/product/%D9%84%D8%A7%D9%85%D9%BE-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B3%D8%A7%D9%85-%D9%85%D8%AF%D9%84-144-%D8%A8%D8%B3%D8%AA%D9%87-%D8%AF%D9%88-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%AA%DA%A9%D9%85%DB%8C%D9%84-%D8%B4%D8%AF%D9%87",
+        "image": "/assets/product-images/file.1736783807.85162.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "110,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "100,000"
+          }
+        ],
+        "discountText": "9",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(58, 180, 255)",
+            "title": "آبی میانه"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      },
+      {
+        "title": "هدلایت لامپ خودرو D9 مدل H4 بسته 2 عددی",
+        "url": "/product/%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA-%D9%84%D8%A7%D9%85%D9%BE-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-d9-%D9%85%D8%AF%D9%84-h4-%D8%A8%D8%B3%D8%AA%D9%87-2-%D8%B9%D8%AF%D8%AF%DB%8C",
+        "image": "/assets/product-images/file.1736781067.44454.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "1,800,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "1,750,000"
+          }
+        ],
+        "discountText": "3",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "3",
+        "colors": [
+          {
+            "value": "rgb(247, 183, 49)",
+            "title": "طلایی"
+          },
+          {
+            "value": "rgb(255, 232, 145)",
+            "title": "زرد روشن"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      },
+      {
+        "title": "لامپ چراغ کوچک خودرو سام اسپرت مدل 24 SMD BELU بسته 2 عددی",
+        "url": "/product/%D9%84%D8%A7%D9%85%D9%BE-%DA%86%D8%B1%D8%A7%D8%BA-%DA%A9%D9%88%DA%86%DA%A9-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B3%D8%A7%D9%85-%D8%A7%D8%B3%D9%BE%D8%B1%D8%AA-%D9%85%D8%AF%D9%84-24-smd-belu-%D8%A8%D8%B3%D8%AA%D9%87-2-%D8%B9%D8%AF%D8%AF%DB%8C",
+        "image": "/assets/product-images/file.1736781554.41936.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05 fs-8",
+            "text": "استعلام موجودی"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      }
+    ],
+    "sliderRef": "118662",
+    "count": 7
+  },
+  "smartGroups": [
+    {
+      "title": "چراغ خودرو",
+      "description": "محصولات پیشنهادی از دسته",
+      "moreHref": "/products?cat=%DA%86%D8%B1%D8%A7%D8%BA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88",
+      "products": [
+        {
+          "title": "چراغ خطر راست خودرو کروز پلاس کد CR506306 مناسب برای شاهین",
+          "url": "/product/%DA%86%D8%B1%D8%A7%D8%BA-%D8%AE%D8%B7%D8%B1-%D8%B1%D8%A7%D8%B3%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%B1%D9%88%D8%B2-%D9%BE%D9%84%D8%A7%D8%B3-%DA%A9%D8%AF-cr506306-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B4%D8%A7%D9%87%DB%8C%D9%86",
+          "image": "/assets/product-images/file.1736763503.21517.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "900,000"
+            }
+          ],
+          "discountText": null,
+          "discountCls": null,
+          "rating": "4",
+          "colors": [
+            {
+              "value": "rgb(225, 224, 224)",
+              "title": "نقره ای"
+            },
+            {
+              "value": "rgb(250, 118, 118)",
+              "title": "مرجان روشن"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        },
+        {
+          "title": "چراغ جلو راست گروه پژوهش صنعت مدرن کد 44 مناسب برای پژو پارس",
+          "url": "/product/%DA%86%D8%B1%D8%A7%D8%BA-%D8%AC%D9%84%D9%88-%D8%B1%D8%A7%D8%B3%D8%AA-%DA%AF%D8%B1%D9%88%D9%87-%D9%BE%DA%98%D9%88%D9%87%D8%B4-%D8%B5%D9%86%D8%B9%D8%AA-%D9%85%D8%AF%D8%B1%D9%86-%DA%A9%D8%AF-44-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%DA%98%D9%88-%D9%BE%D8%A7%D8%B1%D8%B3",
+          "image": "/assets/product-images/file.1736765649.19155.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "600,000"
+            }
+          ],
+          "discountText": null,
+          "discountCls": null,
+          "rating": "5",
+          "colors": [
+            {
+              "value": "rgb(75, 101, 132)",
+              "title": "طوسی"
+            },
+            {
+              "value": "rgb(255, 255, 255)",
+              "title": "سفید"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        },
+        {
+          "title": "چراغ خطر عقب چپ گروه پژوهش صنعت مدرن کد L1 مناسب برای دنا",
+          "url": "/product/%DA%86%D8%B1%D8%A7%D8%BA-%D8%AE%D8%B7%D8%B1-%D8%B9%D9%82%D8%A8-%DA%86%D9%BE-%DA%AF%D8%B1%D9%88%D9%87-%D9%BE%DA%98%D9%88%D9%87%D8%B4-%D8%B5%D9%86%D8%B9%D8%AA-%D9%85%D8%AF%D8%B1%D9%86-%DA%A9%D8%AF-l1-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%D9%86%D8%A7",
+          "image": "/assets/logos/file.1736763925.55473.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "700,000"
+            }
+          ],
+          "discountText": "8",
+          "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+          "rating": "5",
+          "colors": [
+            {
+              "value": "rgb(255, 77, 77)",
+              "title": "قرمز روشن"
+            },
+            {
+              "value": "rgb(0, 0, 0)",
+              "title": "سیاه"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        },
+        {
+          "title": "چراغ جلو چپ مدرن مدل MD-28663 مناسب برای دنا پلاس",
+          "url": "/product/%DA%86%D8%B1%D8%A7%D8%BA-%D8%AC%D9%84%D9%88-%DA%86%D9%BE-%D9%85%D8%AF%D8%B1%D9%86-%D9%85%D8%AF%D9%84-md-28663-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%D9%86%D8%A7-%D9%BE%D9%84%D8%A7%D8%B3",
+          "image": "/assets/product-images/file.1736764235.15130.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "790,000"
+            }
+          ],
+          "discountText": "11",
+          "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+          "rating": "4",
+          "colors": [
+            {
+              "value": "rgb(135, 206, 250)",
+              "title": "آبی آسمانی"
+            },
+            {
+              "value": "rgb(255, 255, 255)",
+              "title": "سفید"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        }
+      ]
+    },
+    {
+      "title": "لوازم مکانیکی",
+      "description": "محصولات پیشنهادی از دسته",
+      "moreHref": "/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D9%85%DA%A9%D8%A7%D9%86%DB%8C%DA%A9%DB%8C",
+      "products": [
+        {
+          "title": "موتور برق کنزاکس مدل KPG-13000",
+          "url": "/product/%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%A8%D8%B1%D9%82-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-kpg-13000",
+          "image": "/assets/product-images/file.1736800861.20102.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05 fs-8",
+              "text": "استعلام موجودی"
+            }
+          ],
+          "discountText": null,
+          "discountCls": null,
+          "rating": "5",
+          "colors": [
+            {
+              "value": "rgb(254, 211, 48)",
+              "title": "زرد"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        },
+        {
+          "title": "کمپرسور هوا فندکی کنزاکس مدل 5417",
+          "url": "/product/%DA%A9%D9%85%D9%BE%D8%B1%D8%B3%D9%88%D8%B1-%D9%87%D9%88%D8%A7-%D9%81%D9%86%D8%AF%DA%A9%DB%8C-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-5417",
+          "image": "/assets/logos/file.1736704448.36439.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "3,250,000"
+            }
+          ],
+          "discountText": "7",
+          "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+          "rating": "4.6",
+          "colors": [
+            {
+              "value": "rgb(254, 211, 48)",
+              "title": "زرد"
+            },
+            {
+              "value": "rgb(0, 0, 0)",
+              "title": "سیاه"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        },
+        {
+          "title": "پمپ هیدرولیک فرمان دیناپارت کد 103011 مناسب برای پژو 405 و سمند",
+          "url": "/product/%D9%BE%D9%85%D9%BE-%D9%87%DB%8C%D8%AF%D8%B1%D9%88%D9%84%DB%8C%DA%A9-%D9%81%D8%B1%D9%85%D8%A7%D9%86-%D8%AF%DB%8C%D9%86%D8%A7%D9%BE%D8%A7%D8%B1%D8%AA-%DA%A9%D8%AF-103011-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%DA%98%D9%88-405-%D9%88-%D8%B3%D9%85%D9%86%D8%AF",
+          "image": "/assets/logos/file.1736850732.24344.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "380,000"
+            }
+          ],
+          "discountText": "16",
+          "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+          "rating": "4",
+          "colors": [
+            {
+              "value": "rgb(0, 0, 0)",
+              "title": "سیاه"
+            },
+            {
+              "value": "rgb(255, 255, 255)",
+              "title": "سفید"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        },
+        {
+          "title": "سمپاش کنزاکس مدل KPS-102 حجم 2 لیتر",
+          "url": "/product/%D8%B3%D9%85%D9%BE%D8%A7%D8%B4-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-kps-102-%D8%AD%D8%AC%D9%85-2-%D9%84%DB%8C%D8%AA%D8%B1",
+          "image": "/assets/logos/file.1736801171.44215.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "1,420,000"
+            }
+          ],
+          "discountText": null,
+          "discountCls": null,
+          "rating": "4",
+          "colors": [
+            {
+              "value": "rgb(75, 101, 132)",
+              "title": "طوسی"
+            },
+            {
+              "value": "rgb(254, 211, 48)",
+              "title": "زرد"
+            },
+            {
+              "value": "rgb(225, 224, 224)",
+              "title": "نقره ای"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        }
+      ]
+    },
+    {
+      "title": "روغن موتور",
+      "description": "محصولات پیشنهادی از دسته",
+      "moreHref": "/products?cat=%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1",
+      "products": [
+        {
+          "title": "روغن موتور مدل پاور پلاس سوپر 10w40 SJ حجم 4 لیتر",
+          "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D9%85%D8%AF%D9%84-%D9%BE%D8%A7%D9%88%D8%B1-%D9%BE%D9%84%D8%A7%D8%B3-%D8%B3%D9%88%D9%BE%D8%B1-10w40-sj-%D8%AD%D8%AC%D9%85-4-%D9%84%DB%8C%D8%AA%D8%B1",
+          "image": "/assets/logos/file.1736708594.81208.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "590,000"
+            }
+          ],
+          "discountText": "13",
+          "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+          "rating": "5",
+          "colors": [
+            {
+              "value": "rgb(75, 101, 132)",
+              "title": "طوسی"
+            },
+            {
+              "value": "rgb(225, 224, 224)",
+              "title": "نقره ای"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        },
+        {
+          "title": "روغن موتور پتروناس  مدل 800 SyntiumEU کد 885869 حجم 4 لیتر",
+          "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D9%BE%D8%AA%D8%B1%D9%88%D9%86%D8%A7%D8%B3-%D9%85%D8%AF%D9%84-800-syntiumeu-%DA%A9%D8%AF-885869-%D8%AD%D8%AC%D9%85-4-%D9%84%DB%8C%D8%AA%D8%B1",
+          "image": "/assets/product-images/file.1736713100.43916.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "950,000"
+            }
+          ],
+          "discountText": null,
+          "discountCls": null,
+          "rating": "5",
+          "colors": [
+            {
+              "value": "rgb(225, 224, 224)",
+              "title": "نقره ای"
+            },
+            {
+              "value": "rgb(75, 101, 132)",
+              "title": "طوسی"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        },
+        {
+          "title": "روغن موتور لیکمولی مدل 10W40 SN حجم 4 لیتر",
+          "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D9%84%DB%8C%DA%A9%D9%85%D9%88%D9%84%DB%8C-%D9%85%D8%AF%D9%84-10w40-sn-%D8%AD%D8%AC%D9%85-4-%D9%84%DB%8C%D8%AA%D8%B1",
+          "image": "/assets/product-images/file.1736710364.28748.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "1,000,000"
+            }
+          ],
+          "discountText": "20",
+          "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+          "rating": "4",
+          "colors": [
+            {
+              "value": "rgb(0, 96, 255)",
+              "title": "آبی"
+            },
+            {
+              "value": "rgb(255, 255, 255)",
+              "title": "سفید"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        },
+        {
+          "title": "روغن موتور خودرو الف مدل EVOLUTION STI700 10W40 SN حجم 5 لیتر",
+          "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%84%D9%81-%D9%85%D8%AF%D9%84-evolution-sti700-10w40-sn-%D8%AD%D8%AC%D9%85-5-%D9%84%DB%8C%D8%AA%D8%B1",
+          "image": "/assets/product-images/file.1736710941.51585.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "570,000"
+            }
+          ],
+          "discountText": "19",
+          "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+          "rating": "5",
+          "colors": [
+            {
+              "value": "rgb(0, 0, 128)",
+              "title": "سرمه ای"
+            },
+            {
+              "value": "rgb(75, 101, 132)",
+              "title": "طوسی"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        }
+      ]
+    },
+    {
+      "title": "هدلایت",
+      "description": "محصولات پیشنهادی از دسته",
+      "moreHref": "/products?cat=%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA",
+      "products": [
+        {
+          "title": "هدلایت لامپ خودرو اسمارت مدل M10 PRO پایه H7 بسته دو عددی",
+          "url": "/product/%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA-%D9%84%D8%A7%D9%85%D9%BE-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D8%B3%D9%85%D8%A7%D8%B1%D8%AA-%D9%85%D8%AF%D9%84-m10-pro-%D9%BE%D8%A7%DB%8C%D9%87-h7-%D8%A8%D8%B3%D8%AA%D9%87-%D8%AF%D9%88-%D8%B9%D8%AF%D8%AF%DB%8C",
+          "image": "/assets/product-images/file.1736783333.49271.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05 fs-8",
+              "text": "استعلام موجودی"
+            }
+          ],
+          "discountText": null,
+          "discountCls": null,
+          "rating": "4",
+          "colors": [
+            {
+              "value": "rgb(75, 101, 132)",
+              "title": "طوسی"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        },
+        {
+          "title": "هدلایت لامپ خودرو روشا مدل TP1 پایه H3 بسته دو عددی",
+          "url": "/product/%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA-%D9%84%D8%A7%D9%85%D9%BE-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B1%D9%88%D8%B4%D8%A7-%D9%85%D8%AF%D9%84-tp1-%D9%BE%D8%A7%DB%8C%D9%87-h3-%D8%A8%D8%B3%D8%AA%D9%87-%D8%AF%D9%88-%D8%B9%D8%AF%D8%AF%DB%8C",
+          "image": "/assets/product-images/file.1736782692.52155.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "1,400,000"
+            }
+          ],
+          "discountText": null,
+          "discountCls": null,
+          "rating": "4",
+          "colors": [
+            {
+              "value": "rgb(15, 185, 177)",
+              "title": "سبز کبود روشن"
+            },
+            {
+              "value": "rgb(255, 255, 255)",
+              "title": "سفید"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        },
+        {
+          "title": "لامپ هدلایت خودرو مدل S2 پایه H1 بسته دو عددی",
+          "url": "/product/%D9%84%D8%A7%D9%85%D9%BE-%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%85%D8%AF%D9%84-s2-%D9%BE%D8%A7%DB%8C%D9%87-h1-%D8%A8%D8%B3%D8%AA%D9%87-%D8%AF%D9%88-%D8%B9%D8%AF%D8%AF%DB%8C",
+          "image": "/assets/product-images/file.1736782031.16645.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "1,600,000"
+            }
+          ],
+          "discountText": "5",
+          "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+          "rating": "5",
+          "colors": [
+            {
+              "value": "rgb(153, 128, 250)",
+              "title": "بنفش کبود"
+            },
+            {
+              "value": "rgb(255, 255, 255)",
+              "title": "سفید"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        },
+        {
+          "title": "لامپ خودرو سام مدل 144 بسته دو عددی تکمیل شده",
+          "url": "/product/%D9%84%D8%A7%D9%85%D9%BE-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B3%D8%A7%D9%85-%D9%85%D8%AF%D9%84-144-%D8%A8%D8%B3%D8%AA%D9%87-%D8%AF%D9%88-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%AA%DA%A9%D9%85%DB%8C%D9%84-%D8%B4%D8%AF%D9%87",
+          "image": "/assets/product-images/file.1736783807.85162.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "100,000"
+            }
+          ],
+          "discountText": "9",
+          "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+          "rating": "4",
+          "colors": [
+            {
+              "value": "rgb(58, 180, 255)",
+              "title": "آبی میانه"
+            },
+            {
+              "value": "rgb(255, 255, 255)",
+              "title": "سفید"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        }
+      ]
+    }
+  ],
+  "timedOffers": {
+    "sectionId": "S08",
+    "containerId": "component-487291",
+    "title": "پیشنهادات لحظه ای",
+    "moreHref": "/products?latest=1",
+    "products": [
+      {
+        "title": "چراغ جلو چپ اس ان تی کد AM 5964 مناسب برای ساینا",
+        "url": "/product/%DA%86%D8%B1%D8%A7%D8%BA-%D8%AC%D9%84%D9%88-%DA%86%D9%BE-%D8%A7%D8%B3-%D8%A7%D9%86-%D8%AA%DB%8C-%DA%A9%D8%AF-am-5964-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B3%D8%A7%DB%8C%D9%86%D8%A7",
+        "image": "/assets/product-images/file.1736764333.52817.webp",
+        "prices": [
+          {
+            "cls": "rp-price-old",
+            "text": "450,000"
+          },
+          {
+            "cls": "rp-price-now",
+            "text": "400,000 تومان"
+          }
+        ],
+        "discountText": "11",
+        "discountCls": "rp-discount",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(225, 224, 224)",
+            "title": "نقره ای"
+          },
+          {
+            "value": "rgb(183, 183, 183)",
+            "title": "خاکستری"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3-rp"
+      },
+      {
+        "title": "روغن موتور با کیفیت موتوسل مدل 10W40 SM حجم 4 لیتر",
+        "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%A8%D8%A7-%DA%A9%DB%8C%D9%81%DB%8C%D8%AA-%D9%85%D9%88%D8%AA%D9%88%D8%B3%D9%84-%D9%85%D8%AF%D9%84-10w40-sm-%D8%AD%D8%AC%D9%85-4-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/product-images/file.1736710054.23797.webp",
+        "prices": [
+          {
+            "cls": "rp-price-old",
+            "text": "800,000"
+          },
+          {
+            "cls": "rp-price-now",
+            "text": "750,000 تومان"
+          }
+        ],
+        "discountText": "6",
+        "discountCls": "rp-discount",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(0, 0, 0)",
+            "title": "سیاه"
+          },
+          {
+            "value": "rgb(225, 224, 224)",
+            "title": "نقره ای"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3-rp"
+      },
+      {
+        "title": "روغن موتور خودرو موتوسل مدل Kangaroo Plus SM 10W40 حجم 5 لیتر",
+        "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%85%D9%88%D8%AA%D9%88%D8%B3%D9%84-%D9%85%D8%AF%D9%84-kangaroo-plus-sm-10w40-%D8%AD%D8%AC%D9%85-5-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/product-images/file.1736711221.80403.webp",
+        "prices": [
+          {
+            "cls": "rp-price-now",
+            "text": "1,000,000 تومان"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(247, 183, 49)",
+            "title": "طلایی"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3-rp"
+      },
+      {
+        "title": "چراغ جلو چپ مدرن مدل MD-28663 مناسب برای دنا پلاس",
+        "url": "/product/%DA%86%D8%B1%D8%A7%D8%BA-%D8%AC%D9%84%D9%88-%DA%86%D9%BE-%D9%85%D8%AF%D8%B1%D9%86-%D9%85%D8%AF%D9%84-md-28663-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%D9%86%D8%A7-%D9%BE%D9%84%D8%A7%D8%B3",
+        "image": "/assets/product-images/file.1736764235.15130.webp",
+        "prices": [
+          {
+            "cls": "rp-price-old",
+            "text": "890,000"
+          },
+          {
+            "cls": "rp-price-now",
+            "text": "790,000 تومان"
+          }
+        ],
+        "discountText": "11",
+        "discountCls": "rp-discount",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(135, 206, 250)",
+            "title": "آبی آسمانی"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3-rp"
+      },
+      {
+        "title": "موتور برق کنزاکس مدل KPG-13000",
+        "url": "/product/%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%A8%D8%B1%D9%82-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-kpg-13000",
+        "image": "/assets/product-images/file.1736800861.20102.webp",
+        "prices": [],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(254, 211, 48)",
+            "title": "زرد"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3-rp"
+      },
+      {
+        "title": "دریل کنزاکس مدل KED-150",
+        "url": "/product/%D8%AF%D8%B1%DB%8C%D9%84-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-ked-150",
+        "image": "/assets/logos/file.1736800627.32736.webp",
+        "prices": [
+          {
+            "cls": "rp-price-old",
+            "text": "6,900,000"
+          },
+          {
+            "cls": "rp-price-now",
+            "text": "6,300,000 تومان"
+          }
+        ],
+        "discountText": "9",
+        "discountCls": "rp-discount",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(248, 162, 3)",
+            "title": "نارنجی"
+          },
+          {
+            "value": "rgb(255, 232, 145)",
+            "title": "زرد روشن"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3-rp"
+      },
+      {
+        "title": "چراغ جلو راست گروه پژوهش صنعت مدرن کد 44 مناسب برای پژو پارس",
+        "url": "/product/%DA%86%D8%B1%D8%A7%D8%BA-%D8%AC%D9%84%D9%88-%D8%B1%D8%A7%D8%B3%D8%AA-%DA%AF%D8%B1%D9%88%D9%87-%D9%BE%DA%98%D9%88%D9%87%D8%B4-%D8%B5%D9%86%D8%B9%D8%AA-%D9%85%D8%AF%D8%B1%D9%86-%DA%A9%D8%AF-44-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%DA%98%D9%88-%D9%BE%D8%A7%D8%B1%D8%B3",
+        "image": "/assets/product-images/file.1736765649.19155.webp",
+        "prices": [
+          {
+            "cls": "rp-price-now",
+            "text": "600,000 تومان"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(75, 101, 132)",
+            "title": "طوسی"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3-rp"
+      },
+      {
+        "title": "لامپ هدلایت خودرو کانپکس مدل M8 H7 بسته 2 عددی",
+        "url": "/product/%D9%84%D8%A7%D9%85%D9%BE-%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%A7%D9%86%D9%BE%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-m8-h7-%D8%A8%D8%B3%D8%AA%D9%87-2-%D8%B9%D8%AF%D8%AF%DB%8C",
+        "image": "/assets/product-images/file.1736781288.52956.webp",
+        "prices": [
+          {
+            "cls": "rp-price-old",
+            "text": "1,200,000"
+          },
+          {
+            "cls": "rp-price-now",
+            "text": "1,100,000 تومان"
+          }
+        ],
+        "discountText": "8",
+        "discountCls": "rp-discount",
+        "rating": "4.5",
+        "colors": [
+          {
+            "value": "rgb(234, 134, 133)",
+            "title": "گلبهی"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3-rp"
+      },
+      {
+        "title": "روغن موتور مدل پاور پلاس سوپر 10w40 SJ حجم 4 لیتر",
+        "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D9%85%D8%AF%D9%84-%D9%BE%D8%A7%D9%88%D8%B1-%D9%BE%D9%84%D8%A7%D8%B3-%D8%B3%D9%88%D9%BE%D8%B1-10w40-sj-%D8%AD%D8%AC%D9%85-4-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/logos/file.1736708594.81208.webp",
+        "prices": [
+          {
+            "cls": "rp-price-old",
+            "text": "680,000"
+          },
+          {
+            "cls": "rp-price-now",
+            "text": "590,000 تومان"
+          }
+        ],
+        "discountText": "13",
+        "discountCls": "rp-discount",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(75, 101, 132)",
+            "title": "طوسی"
+          },
+          {
+            "value": "rgb(225, 224, 224)",
+            "title": "نقره ای"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3-rp"
+      },
+      {
+        "title": "روغن موتور پتروناس  مدل 800 SyntiumEU کد 885869 حجم 4 لیتر",
+        "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D9%BE%D8%AA%D8%B1%D9%88%D9%86%D8%A7%D8%B3-%D9%85%D8%AF%D9%84-800-syntiumeu-%DA%A9%D8%AF-885869-%D8%AD%D8%AC%D9%85-4-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/product-images/file.1736713100.43916.webp",
+        "prices": [
+          {
+            "cls": "rp-price-now",
+            "text": "950,000 تومان"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(225, 224, 224)",
+            "title": "نقره ای"
+          },
+          {
+            "value": "rgb(75, 101, 132)",
+            "title": "طوسی"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3-rp"
+      },
+      {
+        "title": "سمپاش کنزاکس مدل KPS-102 حجم 2 لیتر",
+        "url": "/product/%D8%B3%D9%85%D9%BE%D8%A7%D8%B4-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-kps-102-%D8%AD%D8%AC%D9%85-2-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/logos/file.1736801171.44215.webp",
+        "prices": [
+          {
+            "cls": "rp-price-now",
+            "text": "1,420,000 تومان"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(75, 101, 132)",
+            "title": "طوسی"
+          },
+          {
+            "value": "rgb(254, 211, 48)",
+            "title": "زرد"
+          },
+          {
+            "value": "rgb(225, 224, 224)",
+            "title": "نقره ای"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3-rp"
+      },
+      {
+        "title": "آچار بکس شارژی کنزاکس مدل 8800 مدل همه کاره",
+        "url": "/product/%D8%A2%DA%86%D8%A7%D8%B1-%D8%A8%DA%A9%D8%B3-%D8%B4%D8%A7%D8%B1%DA%98%DB%8C-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-8800-%D9%85%D8%AF%D9%84-%D9%87%D9%85%D9%87-%DA%A9%D8%A7%D8%B1%D9%87",
+        "image": "/assets/product-images/file.1736802129.55888.webp",
+        "prices": [
+          {
+            "cls": "rp-price-old",
+            "text": "3,500,000"
+          },
+          {
+            "cls": "rp-price-now",
+            "text": "3,350,000 تومان"
+          }
+        ],
+        "discountText": "4",
+        "discountCls": "rp-discount",
+        "rating": "4.5",
+        "colors": [
+          {
+            "value": "rgb(248, 162, 3)",
+            "title": "نارنجی"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3-rp"
+      }
+    ],
+    "count": 12
+  },
+  "columns1": {
+    "sectionId": "S09",
+    "containerId": "component-402538",
+    "title": "محبوب ترین محصولات",
+    "subtitle": "product list",
+    "moreHref": "/products?popular=1",
+    "headerIcon": "ri-instance-line",
+    "products": [
+      {
+        "title": "دریل کنزاکس مدل KED-150",
+        "url": "/product/%D8%AF%D8%B1%DB%8C%D9%84-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-ked-150",
+        "image": "/assets/logos/file.1736800627.32736.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "6,300,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(248, 162, 3)",
+            "title": "نارنجی"
+          },
+          {
+            "value": "rgb(255, 232, 145)",
+            "title": "زرد روشن"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "روغن موتور خودرو الف مدل EVOLUTION STI700 10W40 SN حجم 5 لیتر",
+        "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%84%D9%81-%D9%85%D8%AF%D9%84-evolution-sti700-10w40-sn-%D8%AD%D8%AC%D9%85-5-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/product-images/file.1736710941.51585.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "570,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(0, 0, 128)",
+            "title": "سرمه ای"
+          },
+          {
+            "value": "rgb(75, 101, 132)",
+            "title": "طوسی"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "چراغ عقب چپ فن آوران پرتو الوند مدل salimpl مناسب برای پژو پارس ELX",
+        "url": "/product/%DA%86%D8%B1%D8%A7%D8%BA-%D8%B9%D9%82%D8%A8-%DA%86%D9%BE-%D9%81%D9%86-%D8%A2%D9%88%D8%B1%D8%A7%D9%86-%D9%BE%D8%B1%D8%AA%D9%88-%D8%A7%D9%84%D9%88%D9%86%D8%AF-%D9%85%D8%AF%D9%84-salimpl-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%DA%98%D9%88-%D9%BE%D8%A7%D8%B1%D8%B3-elx",
+        "image": "/assets/product-images/file.1736764562.85996.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "400,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(75, 101, 132)",
+            "title": "طوسی"
+          },
+          {
+            "value": "rgb(234, 6, 14)",
+            "title": "قرمز"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "لامپ هدلایت خودرو مدل S2 پایه H1 بسته دو عددی",
+        "url": "/product/%D9%84%D8%A7%D9%85%D9%BE-%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%85%D8%AF%D9%84-s2-%D9%BE%D8%A7%DB%8C%D9%87-h1-%D8%A8%D8%B3%D8%AA%D9%87-%D8%AF%D9%88-%D8%B9%D8%AF%D8%AF%DB%8C",
+        "image": "/assets/product-images/file.1736782031.16645.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "1,600,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(153, 128, 250)",
+            "title": "بنفش کبود"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "بلبرینگ چرخ جلو حامد مدل 198 مناسب برای 405 , Pars",
+        "url": "/product/%D8%A8%D9%84%D8%A8%D8%B1%DB%8C%D9%86%DA%AF-%DA%86%D8%B1%D8%AE-%D8%AC%D9%84%D9%88-%D8%AD%D8%A7%D9%85%D8%AF-%D9%85%D8%AF%D9%84-198-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-405-pars",
+        "image": "/assets/product-images/file.1736850024.72548.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "115,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(225, 224, 224)",
+            "title": "نقره ای"
+          },
+          {
+            "value": "rgb(183, 183, 183)",
+            "title": "خاکستری"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "روغن موتور مدل پاور پلاس سوپر 10w40 SJ حجم 4 لیتر",
+        "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D9%85%D8%AF%D9%84-%D9%BE%D8%A7%D9%88%D8%B1-%D9%BE%D9%84%D8%A7%D8%B3-%D8%B3%D9%88%D9%BE%D8%B1-10w40-sj-%D8%AD%D8%AC%D9%85-4-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/logos/file.1736708594.81208.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "590,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(75, 101, 132)",
+            "title": "طوسی"
+          },
+          {
+            "value": "rgb(225, 224, 224)",
+            "title": "نقره ای"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "موتور برق کنزاکس مدل KPG-13000",
+        "url": "/product/%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%A8%D8%B1%D9%82-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-kpg-13000",
+        "image": "/assets/product-images/file.1736800861.20102.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "استعلام موجودی"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(254, 211, 48)",
+            "title": "زرد"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "روغن موتور پتروناس  مدل 800 SyntiumEU کد 885869 حجم 4 لیتر",
+        "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D9%BE%D8%AA%D8%B1%D9%88%D9%86%D8%A7%D8%B3-%D9%85%D8%AF%D9%84-800-syntiumeu-%DA%A9%D8%AF-885869-%D8%AD%D8%AC%D9%85-4-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/product-images/file.1736713100.43916.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "950,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(225, 224, 224)",
+            "title": "نقره ای"
+          },
+          {
+            "value": "rgb(75, 101, 132)",
+            "title": "طوسی"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "چراغ خطر عقب چپ گروه پژوهش صنعت مدرن کد L1 مناسب برای دنا",
+        "url": "/product/%DA%86%D8%B1%D8%A7%D8%BA-%D8%AE%D8%B7%D8%B1-%D8%B9%D9%82%D8%A8-%DA%86%D9%BE-%DA%AF%D8%B1%D9%88%D9%87-%D9%BE%DA%98%D9%88%D9%87%D8%B4-%D8%B5%D9%86%D8%B9%D8%AA-%D9%85%D8%AF%D8%B1%D9%86-%DA%A9%D8%AF-l1-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%D9%86%D8%A7",
+        "image": "/assets/logos/file.1736763925.55473.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "700,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(255, 77, 77)",
+            "title": "قرمز روشن"
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "title": "سیاه"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "چراغ جلو راست گروه پژوهش صنعت مدرن کد 44 مناسب برای پژو پارس",
+        "url": "/product/%DA%86%D8%B1%D8%A7%D8%BA-%D8%AC%D9%84%D9%88-%D8%B1%D8%A7%D8%B3%D8%AA-%DA%AF%D8%B1%D9%88%D9%87-%D9%BE%DA%98%D9%88%D9%87%D8%B4-%D8%B5%D9%86%D8%B9%D8%AA-%D9%85%D8%AF%D8%B1%D9%86-%DA%A9%D8%AF-44-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%DA%98%D9%88-%D9%BE%D8%A7%D8%B1%D8%B3",
+        "image": "/assets/product-images/file.1736765649.19155.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "600,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(75, 101, 132)",
+            "title": "طوسی"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "کمپرسور هوا فندکی کنزاکس مدل 5417",
+        "url": "/product/%DA%A9%D9%85%D9%BE%D8%B1%D8%B3%D9%88%D8%B1-%D9%87%D9%88%D8%A7-%D9%81%D9%86%D8%AF%DA%A9%DB%8C-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-5417",
+        "image": "/assets/logos/file.1736704448.36439.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "3,250,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4.6",
+        "colors": [
+          {
+            "value": "rgb(254, 211, 48)",
+            "title": "زرد"
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "title": "سیاه"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "لامپ هدلایت خودرو کانپکس مدل M8 H7 بسته 2 عددی",
+        "url": "/product/%D9%84%D8%A7%D9%85%D9%BE-%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%A7%D9%86%D9%BE%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-m8-h7-%D8%A8%D8%B3%D8%AA%D9%87-2-%D8%B9%D8%AF%D8%AF%DB%8C",
+        "image": "/assets/product-images/file.1736781288.52956.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "1,100,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4.5",
+        "colors": [
+          {
+            "value": "rgb(234, 134, 133)",
+            "title": "گلبهی"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      }
+    ],
+    "count": 12
+  },
+  "columns2": {
+    "sectionId": "S12",
+    "containerId": "component-673187",
+    "title": "پربازدید ترین محصولات",
+    "subtitle": "product list",
+    "moreHref": "/products?most_viewed=1",
+    "headerIcon": "ri-instance-line",
+    "products": [
+      {
+        "title": "کمپرسور هوا فندکی کنزاکس مدل 5417",
+        "url": "/product/%DA%A9%D9%85%D9%BE%D8%B1%D8%B3%D9%88%D8%B1-%D9%87%D9%88%D8%A7-%D9%81%D9%86%D8%AF%DA%A9%DB%8C-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-5417",
+        "image": "/assets/logos/file.1736704448.36439.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "3,250,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4.6",
+        "colors": [
+          {
+            "value": "rgb(254, 211, 48)",
+            "title": "زرد"
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "title": "سیاه"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "آچار بکس شارژی کنزاکس مدل 8800 مدل همه کاره",
+        "url": "/product/%D8%A2%DA%86%D8%A7%D8%B1-%D8%A8%DA%A9%D8%B3-%D8%B4%D8%A7%D8%B1%DA%98%DB%8C-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-8800-%D9%85%D8%AF%D9%84-%D9%87%D9%85%D9%87-%DA%A9%D8%A7%D8%B1%D9%87",
+        "image": "/assets/product-images/file.1736802129.55888.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "3,350,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4.5",
+        "colors": [
+          {
+            "value": "rgb(248, 162, 3)",
+            "title": "نارنجی"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "پمپ هیدرولیک فرمان دیناپارت کد 103011 مناسب برای پژو 405 و سمند",
+        "url": "/product/%D9%BE%D9%85%D9%BE-%D9%87%DB%8C%D8%AF%D8%B1%D9%88%D9%84%DB%8C%DA%A9-%D9%81%D8%B1%D9%85%D8%A7%D9%86-%D8%AF%DB%8C%D9%86%D8%A7%D9%BE%D8%A7%D8%B1%D8%AA-%DA%A9%D8%AF-103011-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%DA%98%D9%88-405-%D9%88-%D8%B3%D9%85%D9%86%D8%AF",
+        "image": "/assets/logos/file.1736850732.24344.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "380,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(0, 0, 0)",
+            "title": "سیاه"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "دریل کنزاکس مدل KED-150",
+        "url": "/product/%D8%AF%D8%B1%DB%8C%D9%84-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-ked-150",
+        "image": "/assets/logos/file.1736800627.32736.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "6,300,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(248, 162, 3)",
+            "title": "نارنجی"
+          },
+          {
+            "value": "rgb(255, 232, 145)",
+            "title": "زرد روشن"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "بلبرینگ چرخ جلو حامد مدل 198 مناسب برای 405 , Pars",
+        "url": "/product/%D8%A8%D9%84%D8%A8%D8%B1%DB%8C%D9%86%DA%AF-%DA%86%D8%B1%D8%AE-%D8%AC%D9%84%D9%88-%D8%AD%D8%A7%D9%85%D8%AF-%D9%85%D8%AF%D9%84-198-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-405-pars",
+        "image": "/assets/product-images/file.1736850024.72548.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "115,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(225, 224, 224)",
+            "title": "نقره ای"
+          },
+          {
+            "value": "rgb(183, 183, 183)",
+            "title": "خاکستری"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "روغن موتور خودرو الف مدل EVOLUTION STI700 10W40 SN حجم 5 لیتر",
+        "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%84%D9%81-%D9%85%D8%AF%D9%84-evolution-sti700-10w40-sn-%D8%AD%D8%AC%D9%85-5-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/product-images/file.1736710941.51585.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "570,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(0, 0, 128)",
+            "title": "سرمه ای"
+          },
+          {
+            "value": "rgb(75, 101, 132)",
+            "title": "طوسی"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "سمپاش کنزاکس مدل KPS-102 حجم 2 لیتر",
+        "url": "/product/%D8%B3%D9%85%D9%BE%D8%A7%D8%B4-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-kps-102-%D8%AD%D8%AC%D9%85-2-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/logos/file.1736801171.44215.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "1,420,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(75, 101, 132)",
+            "title": "طوسی"
+          },
+          {
+            "value": "rgb(254, 211, 48)",
+            "title": "زرد"
+          },
+          {
+            "value": "rgb(225, 224, 224)",
+            "title": "نقره ای"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "روغن موتور با کیفیت موتوسل مدل 10W40 SM حجم 4 لیتر",
+        "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%A8%D8%A7-%DA%A9%DB%8C%D9%81%DB%8C%D8%AA-%D9%85%D9%88%D8%AA%D9%88%D8%B3%D9%84-%D9%85%D8%AF%D9%84-10w40-sm-%D8%AD%D8%AC%D9%85-4-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/product-images/file.1736710054.23797.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "750,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(0, 0, 0)",
+            "title": "سیاه"
+          },
+          {
+            "value": "rgb(225, 224, 224)",
+            "title": "نقره ای"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "روغن موتور مدل پاور پلاس سوپر 10w40 SJ حجم 4 لیتر",
+        "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D9%85%D8%AF%D9%84-%D9%BE%D8%A7%D9%88%D8%B1-%D9%BE%D9%84%D8%A7%D8%B3-%D8%B3%D9%88%D9%BE%D8%B1-10w40-sj-%D8%AD%D8%AC%D9%85-4-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/logos/file.1736708594.81208.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "590,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(75, 101, 132)",
+            "title": "طوسی"
+          },
+          {
+            "value": "rgb(225, 224, 224)",
+            "title": "نقره ای"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "روغن موتور لیکمولی مدل 10W40 SN حجم 4 لیتر",
+        "url": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D9%84%DB%8C%DA%A9%D9%85%D9%88%D9%84%DB%8C-%D9%85%D8%AF%D9%84-10w40-sn-%D8%AD%D8%AC%D9%85-4-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/product-images/file.1736710364.28748.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "1,000,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(0, 96, 255)",
+            "title": "آبی"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "لامپ هدلایت خودرو کانپکس مدل M8 H7 بسته 2 عددی",
+        "url": "/product/%D9%84%D8%A7%D9%85%D9%BE-%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%DA%A9%D8%A7%D9%86%D9%BE%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-m8-h7-%D8%A8%D8%B3%D8%AA%D9%87-2-%D8%B9%D8%AF%D8%AF%DB%8C",
+        "image": "/assets/product-images/file.1736781288.52956.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "1,100,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4.5",
+        "colors": [
+          {
+            "value": "rgb(234, 134, 133)",
+            "title": "گلبهی"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "لامپ خودرو سام مدل 144 بسته دو عددی تکمیل شده",
+        "url": "/product/%D9%84%D8%A7%D9%85%D9%BE-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%B3%D8%A7%D9%85-%D9%85%D8%AF%D9%84-144-%D8%A8%D8%B3%D8%AA%D9%87-%D8%AF%D9%88-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%AA%DA%A9%D9%85%DB%8C%D9%84-%D8%B4%D8%AF%D9%87",
+        "image": "/assets/product-images/file.1736783807.85162.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "100,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(58, 180, 255)",
+            "title": "آبی میانه"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      }
+    ],
+    "count": 12
+  },
+  "singleProductSlider": {
+    "sectionId": "S11",
+    "title": "لوازم مکانیکی",
+    "moreHref": "/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D9%85%DA%A9%D8%A7%D9%86%DB%8C%DA%A9%DB%8C",
+    "products": [
+      {
+        "title": "بلبرینگ چرخ جلو حامد مدل 198 مناسب برای 405 , Pars",
+        "url": "/product/%D8%A8%D9%84%D8%A8%D8%B1%DB%8C%D9%86%DA%AF-%DA%86%D8%B1%D8%AE-%D8%AC%D9%84%D9%88-%D8%AD%D8%A7%D9%85%D8%AF-%D9%85%D8%AF%D9%84-198-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-405-pars",
+        "image": "/assets/product-images/file.1736850024.72548.webp",
+        "prices": [
+          {
+            "cls": "product-price-old lts-05",
+            "text": "140,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "115,000"
+          }
+        ],
+        "discountText": "18",
+        "discountCls": "discount-percent bg-secondary shadow-1 me-2",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(225, 224, 224)",
+            "title": "نقره ای"
+          },
+          {
+            "value": "rgb(183, 183, 183)",
+            "title": "خاکستری"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V4"
+      },
+      {
+        "title": "پمپ هیدرولیک فرمان دیناپارت کد 103011 مناسب برای پژو 405 و سمند",
+        "url": "/product/%D9%BE%D9%85%D9%BE-%D9%87%DB%8C%D8%AF%D8%B1%D9%88%D9%84%DB%8C%DA%A9-%D9%81%D8%B1%D9%85%D8%A7%D9%86-%D8%AF%DB%8C%D9%86%D8%A7%D9%BE%D8%A7%D8%B1%D8%AA-%DA%A9%D8%AF-103011-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%DA%98%D9%88-405-%D9%88-%D8%B3%D9%85%D9%86%D8%AF",
+        "image": "/assets/logos/file.1736850732.24344.webp",
+        "prices": [
+          {
+            "cls": "product-price-old lts-05",
+            "text": "450,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "380,000"
+          }
+        ],
+        "discountText": "16",
+        "discountCls": "discount-percent bg-secondary shadow-1 me-2",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(0, 0, 0)",
+            "title": "سیاه"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V4"
+      },
+      {
+        "title": "سمپاش کنزاکس مدل KPS-102 حجم 2 لیتر",
+        "url": "/product/%D8%B3%D9%85%D9%BE%D8%A7%D8%B4-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-kps-102-%D8%AD%D8%AC%D9%85-2-%D9%84%DB%8C%D8%AA%D8%B1",
+        "image": "/assets/logos/file.1736801171.44215.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "1,420,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(75, 101, 132)",
+            "title": "طوسی"
+          },
+          {
+            "value": "rgb(254, 211, 48)",
+            "title": "زرد"
+          },
+          {
+            "value": "rgb(225, 224, 224)",
+            "title": "نقره ای"
+          }
+        ],
+        "specialBadge": true,
+        "countdown": false,
+        "variant": "V4"
+      },
+      {
+        "title": "دریل کنزاکس مدل KED-150",
+        "url": "/product/%D8%AF%D8%B1%DB%8C%D9%84-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-ked-150",
+        "image": "/assets/logos/file.1736800627.32736.webp",
+        "prices": [
+          {
+            "cls": "product-price-old lts-05",
+            "text": "6,900,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "6,300,000"
+          }
+        ],
+        "discountText": "9",
+        "discountCls": "discount-percent bg-secondary shadow-1 me-2",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(248, 162, 3)",
+            "title": "نارنجی"
+          },
+          {
+            "value": "rgb(255, 232, 145)",
+            "title": "زرد روشن"
+          }
+        ],
+        "specialBadge": true,
+        "countdown": false,
+        "variant": "V4"
+      },
+      {
+        "title": "کمپرسور هوا فندکی کنزاکس مدل 5417",
+        "url": "/product/%DA%A9%D9%85%D9%BE%D8%B1%D8%B3%D9%88%D8%B1-%D9%87%D9%88%D8%A7-%D9%81%D9%86%D8%AF%DA%A9%DB%8C-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-5417",
+        "image": "/assets/logos/file.1736704448.36439.webp",
+        "prices": [
+          {
+            "cls": "product-price-old lts-05",
+            "text": "3,500,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "3,250,000"
+          }
+        ],
+        "discountText": "7",
+        "discountCls": "discount-percent bg-secondary shadow-1 me-2",
+        "rating": "4.6",
+        "colors": [
+          {
+            "value": "rgb(254, 211, 48)",
+            "title": "زرد"
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "title": "سیاه"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V4"
+      },
+      {
+        "title": "موتور برق کنزاکس مدل KPG-13000",
+        "url": "/product/%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%A8%D8%B1%D9%82-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-kpg-13000",
+        "image": "/assets/product-images/file.1736800861.20102.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05 fs-8",
+            "text": "استعلام موجودی"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(254, 211, 48)",
+            "title": "زرد"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V4"
+      },
+      {
+        "title": "آچار بکس شارژی کنزاکس مدل 8800 مدل همه کاره",
+        "url": "/product/%D8%A2%DA%86%D8%A7%D8%B1-%D8%A8%DA%A9%D8%B3-%D8%B4%D8%A7%D8%B1%DA%98%DB%8C-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-8800-%D9%85%D8%AF%D9%84-%D9%87%D9%85%D9%87-%DA%A9%D8%A7%D8%B1%D9%87",
+        "image": "/assets/product-images/file.1736802129.55888.webp",
+        "prices": [
+          {
+            "cls": "product-price-old lts-05",
+            "text": "3,500,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "3,350,000"
+          }
+        ],
+        "discountText": "4",
+        "discountCls": "discount-percent bg-secondary shadow-1 me-2",
+        "rating": "4.5",
+        "colors": [
+          {
+            "value": "rgb(248, 162, 3)",
+            "title": "نارنجی"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": true,
+        "countdown": false,
+        "variant": "V4"
+      },
+      {
+        "title": "کمپرسور هوا کنزاکس مدل KAC-13 مدل چندکاره اتوماتیک",
+        "url": "/product/%DA%A9%D9%85%D9%BE%D8%B1%D8%B3%D9%88%D8%B1-%D9%87%D9%88%D8%A7-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-kac-13-%D9%85%D8%AF%D9%84-%DA%86%D9%86%D8%AF%DA%A9%D8%A7%D8%B1%D9%87-%D8%A7%D8%AA%D9%88%D9%85%D8%A7%D8%AA%DB%8C%DA%A9",
+        "image": "/assets/product-images/file.1736801623.63624.webp",
+        "prices": [
+          {
+            "cls": "product-price-old lts-05",
+            "text": "2,690,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "2,550,000"
+          }
+        ],
+        "discountText": "5",
+        "discountCls": "discount-percent bg-secondary shadow-1 me-2",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(193, 126, 6)",
+            "title": "برنز"
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V4"
+      },
+      {
+        "title": "کمپرسور هوا گالف مدل 5420 با تنوع ابزار های مورد نیاز",
+        "url": "/product/%DA%A9%D9%85%D9%BE%D8%B1%D8%B3%D9%88%D8%B1-%D9%87%D9%88%D8%A7-%DA%AF%D8%A7%D9%84%D9%81-%D9%85%D8%AF%D9%84-5420-%D8%A8%D8%A7-%D8%AA%D9%86%D9%88%D8%B9-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1-%D9%87%D8%A7%DB%8C-%D9%85%D9%88%D8%B1%D8%AF-%D9%86%DB%8C%D8%A7%D8%B2",
+        "image": "https://car.vimascript.ir/media/library/2025-01-13/1/file.1736800164.56400.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05 fs-8",
+            "text": "استعلام موجودی"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V4"
+      }
+    ],
+    "sliderRef": "672837",
+    "count": 9
+  },
+  "blog": {
+    "headerTitle": "مقالات تصادفی",
+    "moreHref": "/blog/articles?latest=1",
+    "articles": [
+      {
+        "title": "همه چیز درباره جلوگیری از ورود خاک به ماشین",
+        "image": "/assets/product-images/file.1736865277.43179.webp",
+        "href": "/blog/article/%D9%87%D9%85%D9%87-%DA%86%DB%8C%D8%B2-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AC%D9%84%D9%88%DA%AF%DB%8C%D8%B1%DB%8C-%D8%A7%D8%B2-%D9%88%D8%B1%D9%88%D8%AF-%D8%AE%D8%A7%DA%A9-%D8%A8%D9%87-%D9%85%D8%A7%D8%B4%DB%8C%D9%86",
+        "authorName": "توحید زمانی",
+        "authorAvatar": "/assets/product-images/file.1736631787.69467.webp",
+        "authorHref": "/blog/articles?profile=tohidmth",
+        "date": "25 دی 1403",
+        "categoryText": "نظافت خودرو",
+        "categoryHref": "/blog/articles?cat=%D9%86%D8%B8%D8%A7%D9%81%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88"
+      },
+      {
+        "title": "در صورت پاره شدن تسمه دینام چکار کنیم + خطرات پاره شدن تسمه دینام",
+        "image": "/assets/product-images/file.1736866063.65293.webp",
+        "href": "/blog/article/%D8%AF%D8%B1-%D8%B5%D9%88%D8%B1%D8%AA-%D9%BE%D8%A7%D8%B1%D9%87-%D8%B4%D8%AF%D9%86-%D8%AA%D8%B3%D9%85%D9%87-%D8%AF%DB%8C%D9%86%D8%A7%D9%85-%DA%86%DA%A9%D8%A7%D8%B1-%DA%A9%D9%86%DB%8C%D9%85-%D8%AE%D8%B7%D8%B1%D8%A7%D8%AA-%D9%BE%D8%A7%D8%B1%D9%87-%D8%B4%D8%AF%D9%86-%D8%AA%D8%B3%D9%85%D9%87-%D8%AF%DB%8C%D9%86%D8%A7%D9%85",
+        "authorName": "قطعه پلاس",
+        "authorAvatar": "/img/temp/store-logo.png",
+        "authorHref": "/blog/articles?profile=store-7830882",
+        "date": "25 دی 1403",
+        "categoryText": "عیب یابی",
+        "categoryHref": "/blog/articles?cat=%D8%B9%DB%8C%D8%A8-%DB%8C%D8%A7%D8%A8%DB%8C"
+      },
+      {
+        "title": "واتر پمپ چیست؟ (هرآنچه باید درباره آن بدانید)",
+        "image": "/assets/product-images/file.1736863837.46593.webp",
+        "href": "/blog/article/%D9%88%D8%A7%D8%AA%D8%B1-%D9%BE%D9%85%D9%BE-%DA%86%DB%8C%D8%B3%D8%AA-%D9%87%D8%B1%D8%A2%D9%86%DA%86%D9%87-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A2%D9%86-%D8%A8%D8%AF%D8%A7%D9%86%DB%8C%D8%AF",
+        "authorName": "توحید زمانی",
+        "authorAvatar": "/assets/product-images/file.1736631787.69467.webp",
+        "authorHref": "/blog/articles?profile=tohidmth",
+        "date": "25 دی 1403",
+        "categoryText": "فنی",
+        "categoryHref": "/blog/articles?cat=%D9%81%D9%86%DB%8C"
+      },
+      {
+        "title": "بررسی عوارض استارت زدن ماشین روشن",
+        "image": "/assets/product-images/file.1736865549.83950.webp",
+        "href": "/blog/article/%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C-%D8%B9%D9%88%D8%A7%D8%B1%D8%B6-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA-%D8%B2%D8%AF%D9%86-%D9%85%D8%A7%D8%B4%DB%8C%D9%86-%D8%B1%D9%88%D8%B4%D9%86",
+        "authorName": "محسن جباری",
+        "authorAvatar": "/assets/product-images/file.1736681841.91977.jpg",
+        "authorHref": "/blog/articles?profile=mohsen_jabbari",
+        "date": "25 دی 1403",
+        "categoryText": "تعمیرات",
+        "categoryHref": "/blog/articles?cat=%D8%AA%D8%B9%D9%85%DB%8C%D8%B1%D8%A7%D8%AA"
+      },
+      {
+        "title": "معرفی خودرو اشکودا اکتاویا؛ سدان اروپایی جذاب و تازه‌وارد بازار",
+        "image": "/assets/product-images/file.1736870066.83672.webp",
+        "href": "/blog/article/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D8%B4%DA%A9%D9%88%D8%AF%D8%A7-%D8%A7%DA%A9%D8%AA%D8%A7%D9%88%DB%8C%D8%A7-%D8%B3%D8%AF%D8%A7%D9%86-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7%DB%8C%DB%8C-%D8%AC%D8%B0%D8%A7%D8%A8-%D9%88-%D8%AA%D8%A7%D8%B2%D9%87-%D9%88%D8%A7%D8%B1%D8%AF-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1",
+        "authorName": "توحید زمانی",
+        "authorAvatar": "/assets/product-images/file.1736631787.69467.webp",
+        "authorHref": "/blog/articles?profile=tohidmth",
+        "date": "25 دی 1403",
+        "categoryText": "تعمیرات",
+        "categoryHref": "/blog/articles?cat=%D8%AA%D8%B9%D9%85%DB%8C%D8%B1%D8%A7%D8%AA"
+      },
+      {
+        "title": "بررسی تخصصی علت زنگ زدن شمع ماشین",
+        "image": "/assets/product-images/file.1736864633.97003.webp",
+        "href": "/blog/article/%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C-%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C-%D8%B9%D9%84%D8%AA-%D8%B2%D9%86%DA%AF-%D8%B2%D8%AF%D9%86-%D8%B4%D9%85%D8%B9-%D9%85%D8%A7%D8%B4%DB%8C%D9%86",
+        "authorName": "قطعه پلاس",
+        "authorAvatar": "/img/temp/store-logo.png",
+        "authorHref": "/blog/articles?profile=store-7830882",
+        "date": "25 دی 1403",
+        "categoryText": "جلوبندی",
+        "categoryHref": "/blog/articles?cat=%D8%AC%D9%84%D9%88%D8%A8%D9%86%D8%AF%DB%8C"
+      },
+      {
+        "title": "همه چیز درباره کاتاف زدن ماشین",
+        "image": "/assets/product-images/file.1736865080.36408.webp",
+        "href": "/blog/article/%D9%87%D9%85%D9%87-%DA%86%DB%8C%D8%B2-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%DA%A9%D8%A7%D8%AA%D8%A7%D9%81-%D8%B2%D8%AF%D9%86-%D9%85%D8%A7%D8%B4%DB%8C%D9%86",
+        "authorName": "مهرآفرین",
+        "authorAvatar": "/img/temp/store-logo.png",
+        "authorHref": "/blog/articles?profile=store-2653929",
+        "date": "25 دی 1403",
+        "categoryText": "تیونینگ",
+        "categoryHref": "/blog/articles?cat=%D8%AA%DB%8C%D9%88%D9%86%DB%8C%D9%86%DA%AF"
+      },
+      {
+        "title": "علائم خرابی کمک فنر + زمان مناسب برای تعویض آنها",
+        "image": "/assets/product-images/file.1736862535.82765.webp",
+        "href": "/blog/article/%D8%B9%D9%84%D8%A7%D8%A6%D9%85-%D8%AE%D8%B1%D8%A7%D8%A8%DB%8C-%DA%A9%D9%85%DA%A9-%D9%81%D9%86%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B9%D9%88%DB%8C%D8%B6-%D8%A2%D9%86%D9%87%D8%A7",
+        "authorName": "توحید زمانی",
+        "authorAvatar": "/assets/product-images/file.1736631787.69467.webp",
+        "authorHref": "/blog/articles?profile=tohidmth",
+        "date": "25 دی 1403",
+        "categoryText": "اخبار خودرو",
+        "categoryHref": "/blog/articles?cat=%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88"
+      },
+      {
+        "title": "تاریخچه سیستم صوتی در خودروسازی",
+        "image": "/assets/product-images/file.1736868491.56388.webp",
+        "href": "/blog/article/%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%DA%86%D9%87-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D8%B5%D9%88%D8%AA%DB%8C-%D8%AF%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D8%B3%D8%A7%D8%B2%DB%8C",
+        "authorName": "توحید زمانی",
+        "authorAvatar": "/assets/product-images/file.1736631787.69467.webp",
+        "authorHref": "/blog/articles?profile=tohidmth",
+        "date": "25 دی 1403",
+        "categoryText": "سیستم صوتی",
+        "categoryHref": "/blog/articles?cat=%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D8%B5%D9%88%D8%AA%DB%8C"
+      },
+      {
+        "title": "همه چیز درباره تاب داشتن سرسیلندر، از علائم تا خطرات",
+        "image": "/assets/product-images/file.1736865665.34094.webp",
+        "href": "/blog/article/%D9%87%D9%85%D9%87-%DA%86%DB%8C%D8%B2-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AA%D8%A7%D8%A8-%D8%AF%D8%A7%D8%B4%D8%AA%D9%86-%D8%B3%D8%B1%D8%B3%DB%8C%D9%84%D9%86%D8%AF%D8%B1-%D8%A7%D8%B2-%D8%B9%D9%84%D8%A7%D8%A6%D9%85-%D8%AA%D8%A7-%D8%AE%D8%B7%D8%B1%D8%A7%D8%AA",
+        "authorName": "توحید زمانی",
+        "authorAvatar": "/assets/product-images/file.1736631787.69467.webp",
+        "authorHref": "/blog/articles?profile=tohidmth",
+        "date": "25 دی 1403",
+        "categoryText": "تعمیرات",
+        "categoryHref": "/blog/articles?cat=%D8%AA%D8%B9%D9%85%DB%8C%D8%B1%D8%A7%D8%AA"
+      },
+      {
+        "title": "بهترین هدلایت برای پژو پارس و پژو 405 چیست؟",
+        "image": "/assets/product-images/file.1736867341.98478.webp",
+        "href": "/blog/article/%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%DA%98%D9%88-%D9%BE%D8%A7%D8%B1%D8%B3-%D9%88-%D9%BE%DA%98%D9%88-405-%DA%86%DB%8C%D8%B3%D8%AA",
+        "authorName": "مهرآفرین",
+        "authorAvatar": "/img/temp/store-logo.png",
+        "authorHref": "/blog/articles?profile=store-2653929",
+        "date": "25 دی 1403",
+        "categoryText": "لوازم اسپورت",
+        "categoryHref": "/blog/articles?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D8%A7%D8%B3%D9%BE%D9%88%D8%B1%D8%AA"
+      },
+      {
+        "title": "بهترین برندهای لنت ترمز پژو پارس کدام است؟",
+        "image": "/assets/product-images/file.1736863569.35553.webp",
+        "href": "/blog/article/%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D8%A8%D8%B1%D9%86%D8%AF%D9%87%D8%A7%DB%8C-%D9%84%D9%86%D8%AA-%D8%AA%D8%B1%D9%85%D8%B2-%D9%BE%DA%98%D9%88-%D9%BE%D8%A7%D8%B1%D8%B3-%DA%A9%D8%AF%D8%A7%D9%85-%D8%A7%D8%B3%D8%AA",
+        "authorName": "توحید زمانی",
+        "authorAvatar": "/assets/product-images/file.1736631787.69467.webp",
+        "authorHref": "/blog/articles?profile=tohidmth",
+        "date": "25 دی 1403",
+        "categoryText": "دانستنی ها",
+        "categoryHref": "/blog/articles?cat=%D8%AF%D8%A7%D9%86%D8%B3%D8%AA%D9%86%DB%8C-%D9%87%D8%A7"
+      }
+    ],
+    "count": 12
+  },
+  "brands": {
+    "headerTitle": "برند ها",
+    "subtitle": "Our Brands",
+    "brands": [
+      {
+        "name": "ساپکو",
+        "image": "/assets/logos/file.1736780758.20040.webp",
+        "href": "/brand/%D8%B3%D8%A7%D9%BE%DA%A9%D9%88"
+      },
+      {
+        "name": "ایساکو",
+        "image": "/assets/logos/file.1736767619.39314.webp",
+        "href": "/brand/%D8%A7%DB%8C%D8%B3%D8%A7%DA%A9%D9%88"
+      },
+      {
+        "name": "امیرنیا",
+        "image": "/assets/logos/file.1736780009.79829.webp",
+        "href": "/brand/%D8%A7%D9%85%DB%8C%D8%B1%D9%86%DB%8C%D8%A7"
+      },
+      {
+        "name": "پارس لنت",
+        "image": "/assets/logos/file.1736779878.54799.webp",
+        "href": "/brand/%D9%BE%D8%A7%D8%B1%D8%B3-%D9%84%D9%86%D8%AA"
+      },
+      {
+        "name": "ایده پارت",
+        "image": "/assets/logos/file.1736780507.74102.webp",
+        "href": "/brand/%D8%A7%DB%8C%D8%AF%D9%87-%D9%BE%D8%A7%D8%B1%D8%AA"
+      },
+      {
+        "name": "اسپیدی",
+        "image": "/assets/logos/file.1736778668.43658.webp",
+        "href": "/brand/%D8%A7%D8%B3%D9%BE%DB%8C%D8%AF%DB%8C"
+      },
+      {
+        "name": "مادپارت",
+        "image": "/assets/logos/file.1736779747.21865.webp",
+        "href": "/brand/%D9%85%D8%A7%D8%AF%D9%BE%D8%A7%D8%B1%D8%AA"
+      },
+      {
+        "name": "وی پارت",
+        "image": "/assets/logos/file.1736780368.27117.webp",
+        "href": "/brand/%D9%88%DB%8C-%D9%BE%D8%A7%D8%B1%D8%AA"
+      },
+      {
+        "name": "بتاسرامد",
+        "image": "/assets/logos/file.1736780189.48830.webp",
+        "href": "/brand/%D8%A8%D8%AA%D8%A7%D8%B3%D8%B1%D8%A7%D9%85%D8%AF"
+      },
+      {
+        "name": "کنزاکس",
+        "image": "/assets/logos/file.1736769677.14146.webp",
+        "href": "/brand/%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3"
+      },
+      {
+        "name": "والئو",
+        "image": "/assets/logos/file.1736778216.39126.webp",
+        "href": "/brand/%D9%85%D8%A7%D8%AF%DA%A9%D9%88"
+      },
+      {
+        "name": "سایپا",
+        "image": "/assets/logos/file.1736777722.39255.webp",
+        "href": "/brand/%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7"
+      }
+    ],
+    "count": 12
+  },
+  "navigation": {
+    "verticalItems": [
+      {
+        "text": "لوازم مصرفی خودرو",
+        "href": "/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D9%85%D8%B5%D8%B1%D9%81%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88",
+        "children": [
+          {
+            "text": "روغن موتور",
+            "href": "/products?cat=%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1",
+            "children": [
+              {
+                "text": "روغن موتور خودرو",
+                "href": "/products?cat=%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88"
+              },
+              {
+                "text": "روغن موتورسیکلت",
+                "href": "/products?cat=%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1%D8%B3%DB%8C%DA%A9%D9%84%D8%AA"
+              }
+            ]
+          },
+          {
+            "text": "فیلتر ها",
+            "href": "/products?cat=%D9%81%DB%8C%D9%84%D8%AA%D8%B1-%D9%87%D8%A7",
+            "children": []
+          },
+          {
+            "text": "قطعات سرویسی",
+            "href": "/products?cat=%D9%82%D8%B7%D8%B9%D8%A7%D8%AA-%D8%B3%D8%B1%D9%88%DB%8C%D8%B3%DB%8C",
+            "children": []
+          },
+          {
+            "text": "روغن گیربکس",
+            "href": "/products?cat=%D8%B1%D9%88%D8%BA%D9%86-%DA%AF%DB%8C%D8%B1%D8%A8%DA%A9%D8%B3",
+            "children": []
+          },
+          {
+            "text": "روغن هیدرولیک",
+            "href": "/products?cat=%D8%B1%D9%88%D8%BA%D9%86-%D9%87%DB%8C%D8%AF%D8%B1%D9%88%D9%84%DB%8C%DA%A9",
+            "children": []
+          },
+          {
+            "text": "ضدیخ و آب رادیاتور",
+            "href": "/products?cat=%D8%B6%D8%AF%DB%8C%D8%AE-%D9%88-%D8%A2%D8%A8-%D8%B1%D8%A7%D8%AF%DB%8C%D8%A7%D8%AA%D9%88%D8%B1",
+            "children": []
+          },
+          {
+            "text": "باتری",
+            "href": "/products?cat=%D8%A8%D8%A7%D8%AA%D8%B1%DB%8C",
+            "children": []
+          },
+          {
+            "text": "لاستیک",
+            "href": "/products?cat=%D9%84%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9",
+            "children": []
+          },
+          {
+            "text": "مکمل سوخت و روغن",
+            "href": "/products?cat=%D9%85%DA%A9%D9%85%D9%84-%D8%B3%D9%88%D8%AE%D8%AA-%D9%88-%D8%B1%D9%88%D8%BA%D9%86",
+            "children": []
+          },
+          {
+            "text": "واکس و پولیش",
+            "href": "/products?cat=%D9%88%D8%A7%DA%A9%D8%B3-%D9%88-%D9%BE%D9%88%D9%84%DB%8C%D8%B4",
+            "children": []
+          },
+          {
+            "text": "لوازم نظافت خودرو",
+            "href": "/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D9%86%D8%B8%D8%A7%D9%81%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88",
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "لوازم یدکی خودرو",
+        "href": "/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%DB%8C%D8%AF%DA%A9%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88",
+        "children": [
+          {
+            "text": "لوازم بدنه",
+            "href": "/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D8%A8%D8%AF%D9%86%D9%87",
+            "children": []
+          },
+          {
+            "text": "چراغ",
+            "href": "/products?cat=%DA%86%D8%B1%D8%A7%D8%BA",
+            "children": []
+          },
+          {
+            "text": "آینه جانبی",
+            "href": "/products?cat=%D8%A2%DB%8C%D9%86%D9%87-%D8%AC%D8%A7%D9%86%D8%A8%DB%8C",
+            "children": []
+          },
+          {
+            "text": "لوازم جلوبندی و تعلیق",
+            "href": "/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D8%AC%D9%84%D9%88%D8%A8%D9%86%D8%AF%DB%8C-%D9%88-%D8%AA%D8%B9%D9%84%DB%8C%D9%82",
+            "children": []
+          },
+          {
+            "text": "لوازم الکترونیکی",
+            "href": "/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9%DB%8C",
+            "children": []
+          },
+          {
+            "text": "هدلایت",
+            "href": "/products?cat=%D9%87%D8%AF%D9%84%D8%A7%DB%8C%D8%AA",
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "لوازم صوتی و تصویری",
+        "href": "/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D8%B5%D9%88%D8%AA%DB%8C-%D9%88-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%DB%8C",
+        "children": [
+          {
+            "text": "سیستم صوتی کامل",
+            "href": "/products?cat=%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D8%B5%D9%88%D8%AA%DB%8C-%DA%A9%D8%A7%D9%85%D9%84",
+            "children": []
+          },
+          {
+            "text": "باند و ساب ووفر",
+            "href": "/products?cat=%D8%A8%D8%A7%D9%86%D8%AF-%D9%88-%D8%B3%D8%A7%D8%A8-%D9%88%D9%88%D9%81%D8%B1",
+            "children": []
+          },
+          {
+            "text": "ضبط صوتی تصویری",
+            "href": "/products?cat=%D8%B6%D8%A8%D8%B7-%D8%B5%D9%88%D8%AA%DB%8C-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%DB%8C",
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "لوازم جانبی خودرو",
+        "href": "/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D8%AC%D8%A7%D9%86%D8%A8%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88",
+        "children": []
+      },
+      {
+        "text": "لوازم تزئینی خودرو",
+        "href": "/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D8%AA%D8%B2%D8%A6%DB%8C%D9%86%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88",
+        "children": []
+      },
+      {
+        "text": "چراغ خودرو",
+        "href": "/products?cat=%DA%86%D8%B1%D8%A7%D8%BA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88",
+        "children": []
+      },
+      {
+        "text": "لاستیک و رینک",
+        "href": "/products?cat=%D9%84%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9-%D9%88-%D8%B1%DB%8C%D9%86%DA%A9",
+        "children": []
+      },
+      {
+        "text": "لوازم موتور",
+        "href": "/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D9%85%D9%88%D8%AA%D9%88%D8%B1",
+        "children": []
+      },
+      {
+        "text": "لوازم جلوبندی",
+        "href": "/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D8%AC%D9%84%D9%88%D8%A8%D9%86%D8%AF%DB%8C",
+        "children": []
+      },
+      {
+        "text": "لوازم مکانیکی",
+        "href": "/products?cat=%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D9%85%DA%A9%D8%A7%D9%86%DB%8C%DA%A9%DB%8C",
+        "children": []
+      }
+    ],
+    "mainNav": [
+      {
+        "text": "صفحه نخست",
+        "href": "/"
+      },
+      {
+        "text": "مجله",
+        "href": "/blog"
+      },
+      {
+        "text": "فروشنده شوید",
+        "href": "/auth/seller/register"
+      },
+      {
+        "text": "پرسش های متداول",
+        "href": "/faq"
+      },
+      {
+        "text": "تماس با ما",
+        "href": "/form/contact-us"
+      }
+    ],
+    "popularSearches": [
+      {
+        "text": "کمپرسور",
+        "href": "/products?search=%DA%A9%D9%85%D9%BE%D8%B1%D8%B3%D9%88%D8%B1"
+      },
+      {
+        "text": "روغن موتور",
+        "href": "/products?search=%D8%B1%D9%88%D8%BA%D9%86%20%D9%85%D9%88%D8%AA%D9%88%D8%B1"
+      },
+      {
+        "text": "موتور",
+        "href": "/products?search=%D9%85%D9%88%D8%AA%D9%88%D8%B1"
+      },
+      {
+        "text": "چراغ پژو پارس",
+        "href": "/products?search=%DA%86%D8%B1%D8%A7%D8%BA%20%D9%BE%DA%98%D9%88%20%D9%BE%D8%A7%D8%B1%D8%B3"
+      },
+      {
+        "text": "کنزاکس",
+        "href": "/products?search=%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3"
+      },
+      {
+        "text": "J7 Prime",
+        "href": "/products?search=J7%20Prime"
+      },
+      {
+        "text": "کمپرسور",
+        "href": "/products?search=%DA%A9%D9%85%D9%BE%D8%B1%D8%B3%D9%88%D8%B1"
+      },
+      {
+        "text": "روغن موتور",
+        "href": "/products?search=%D8%B1%D9%88%D8%BA%D9%86%20%D9%85%D9%88%D8%AA%D9%88%D8%B1"
+      },
+      {
+        "text": "موتور",
+        "href": "/products?search=%D9%85%D9%88%D8%AA%D9%88%D8%B1"
+      },
+      {
+        "text": "چراغ پژو پارس",
+        "href": "/products?search=%DA%86%D8%B1%D8%A7%D8%BA%20%D9%BE%DA%98%D9%88%20%D9%BE%D8%A7%D8%B1%D8%B3"
+      },
+      {
+        "text": "کنزاکس",
+        "href": "/products?search=%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3"
+      },
+      {
+        "text": "J7 Prime",
+        "href": "/products?search=J7%20Prime"
+      }
+    ],
+    "historyProducts": [
+      {
+        "title": "کمپرسور هوا فندکی کنزاکس مدل 5417",
+        "image": "/assets/logos/file.1736704448.36439.webp",
+        "price": "3,250,000",
+        "href": "/product/%DA%A9%D9%85%D9%BE%D8%B1%D8%B3%D9%88%D8%B1-%D9%87%D9%88%D8%A7-%D9%81%D9%86%D8%AF%DA%A9%DB%8C-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-5417"
+      },
+      {
+        "title": "دریل کنزاکس مدل KED-150",
+        "image": "/assets/logos/file.1736800627.32736.webp",
+        "price": "6,300,000",
+        "href": "/product/%D8%AF%D8%B1%DB%8C%D9%84-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-ked-150"
+      },
+      {
+        "title": "چراغ خطر عقب چپ گروه پژوهش صنعت مدرن کد L1 مناسب برای دنا",
+        "image": "/assets/logos/file.1736763925.55473.webp",
+        "price": "700,000",
+        "href": "/product/%DA%86%D8%B1%D8%A7%D8%BA-%D8%AE%D8%B7%D8%B1-%D8%B9%D9%82%D8%A8-%DA%86%D9%BE-%DA%AF%D8%B1%D9%88%D9%87-%D9%BE%DA%98%D9%88%D9%87%D8%B4-%D8%B5%D9%86%D8%B9%D8%AA-%D9%85%D8%AF%D8%B1%D9%86-%DA%A9%D8%AF-l1-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%D9%86%D8%A7"
+      },
+      {
+        "title": "سمپاش کنزاکس مدل KPS-102 حجم 2 لیتر",
+        "image": "/assets/logos/file.1736801171.44215.webp",
+        "price": "1,420,000",
+        "href": "/product/%D8%B3%D9%85%D9%BE%D8%A7%D8%B4-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-kps-102-%D8%AD%D8%AC%D9%85-2-%D9%84%DB%8C%D8%AA%D8%B1"
+      },
+      {
+        "title": "روغن موتور مدل پاور پلاس سوپر 10w40 SJ حجم 4 لیتر",
+        "image": "/assets/logos/file.1736708594.81208.webp",
+        "price": "590,000",
+        "href": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D9%85%D8%AF%D9%84-%D9%BE%D8%A7%D9%88%D8%B1-%D9%BE%D9%84%D8%A7%D8%B3-%D8%B3%D9%88%D9%BE%D8%B1-10w40-sj-%D8%AD%D8%AC%D9%85-4-%D9%84%DB%8C%D8%AA%D8%B1"
+      },
+      {
+        "title": "پمپ هیدرولیک فرمان دیناپارت کد 103011 مناسب برای پژو 405 و سمند",
+        "image": "/assets/logos/file.1736850732.24344.webp",
+        "price": "380,000",
+        "href": "/product/%D9%BE%D9%85%D9%BE-%D9%87%DB%8C%D8%AF%D8%B1%D9%88%D9%84%DB%8C%DA%A9-%D9%81%D8%B1%D9%85%D8%A7%D9%86-%D8%AF%DB%8C%D9%86%D8%A7%D9%BE%D8%A7%D8%B1%D8%AA-%DA%A9%D8%AF-103011-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%DA%98%D9%88-405-%D9%88-%D8%B3%D9%85%D9%86%D8%AF"
+      },
+      {
+        "title": "کمپرسور هوا فندکی کنزاکس مدل 5417",
+        "image": "/assets/logos/file.1736704448.36439.webp",
+        "price": "3,250,000",
+        "href": "/product/%DA%A9%D9%85%D9%BE%D8%B1%D8%B3%D9%88%D8%B1-%D9%87%D9%88%D8%A7-%D9%81%D9%86%D8%AF%DA%A9%DB%8C-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-5417"
+      },
+      {
+        "title": "دریل کنزاکس مدل KED-150",
+        "image": "/assets/logos/file.1736800627.32736.webp",
+        "price": "6,300,000",
+        "href": "/product/%D8%AF%D8%B1%DB%8C%D9%84-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-ked-150"
+      },
+      {
+        "title": "چراغ خطر عقب چپ گروه پژوهش صنعت مدرن کد L1 مناسب برای دنا",
+        "image": "/assets/logos/file.1736763925.55473.webp",
+        "price": "700,000",
+        "href": "/product/%DA%86%D8%B1%D8%A7%D8%BA-%D8%AE%D8%B7%D8%B1-%D8%B9%D9%82%D8%A8-%DA%86%D9%BE-%DA%AF%D8%B1%D9%88%D9%87-%D9%BE%DA%98%D9%88%D9%87%D8%B4-%D8%B5%D9%86%D8%B9%D8%AA-%D9%85%D8%AF%D8%B1%D9%86-%DA%A9%D8%AF-l1-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%D9%86%D8%A7"
+      },
+      {
+        "title": "سمپاش کنزاکس مدل KPS-102 حجم 2 لیتر",
+        "image": "/assets/logos/file.1736801171.44215.webp",
+        "price": "1,420,000",
+        "href": "/product/%D8%B3%D9%85%D9%BE%D8%A7%D8%B4-%DA%A9%D9%86%D8%B2%D8%A7%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-kps-102-%D8%AD%D8%AC%D9%85-2-%D9%84%DB%8C%D8%AA%D8%B1"
+      },
+      {
+        "title": "روغن موتور مدل پاور پلاس سوپر 10w40 SJ حجم 4 لیتر",
+        "image": "/assets/logos/file.1736708594.81208.webp",
+        "price": "590,000",
+        "href": "/product/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D9%85%D8%AF%D9%84-%D9%BE%D8%A7%D9%88%D8%B1-%D9%BE%D9%84%D8%A7%D8%B3-%D8%B3%D9%88%D9%BE%D8%B1-10w40-sj-%D8%AD%D8%AC%D9%85-4-%D9%84%DB%8C%D8%AA%D8%B1"
+      },
+      {
+        "title": "پمپ هیدرولیک فرمان دیناپارت کد 103011 مناسب برای پژو 405 و سمند",
+        "image": "/assets/logos/file.1736850732.24344.webp",
+        "price": "380,000",
+        "href": "/product/%D9%BE%D9%85%D9%BE-%D9%87%DB%8C%D8%AF%D8%B1%D9%88%D9%84%DB%8C%DA%A9-%D9%81%D8%B1%D9%85%D8%A7%D9%86-%D8%AF%DB%8C%D9%86%D8%A7%D9%BE%D8%A7%D8%B1%D8%AA-%DA%A9%D8%AF-103011-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%DA%98%D9%88-405-%D9%88-%D8%B3%D9%85%D9%86%D8%AF"
+      }
+    ]
+  },
+  "footer": {
+    "about": "لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است، و برای شرایط فعلی تکنولوژی مورد نیاز، و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد، کتابهای زیادی در شصت و سه درصد گذشته حال و آینده، شناخت فراوان جامعه و متخصصان را می طلبد، تا با نرم افزارها شناخت بیشتری را برای طراحان رایانه ای علی الخصوص طراحان خلاقی، و فرهنگ پیشرو در زبان فارسی ایجاد کرد.",
+    "address": "نشانی:  ارومیه خیابان رسالت مجتمع عرشیا واحد 119 اداری",
+    "slogan": "روز های شنبه تا چهارشنبه از ساعت 8 الی 17 و روز پنجشنبه ساعت 8 الی 12",
+    "phone": "tel:0211234567",
+    "columns": [
+      {
+        "title": "فروشگاه اینترنتی ویماشاپ",
+        "icon": "ri-information-line",
+        "links": []
+      },
+      {
+        "title": "همراه با ما",
+        "icon": "ri-menu-4-line",
+        "links": [
+          {
+            "text": "صفحه نخست",
+            "href": "/"
+          },
+          {
+            "text": "مجله",
+            "href": "/blog"
+          },
+          {
+            "text": "فروشنده شوید",
+            "href": "/auth/seller/register"
+          },
+          {
+            "text": "قوانین و شرایط",
+            "href": "/page/terms"
+          },
+          {
+            "text": "راهنمای فروشندگان",
+            "href": "/page/seller-guide"
+          }
+        ]
+      },
+      {
+        "title": "دسترسی سریع",
+        "icon": "ri-menu-4-line",
+        "links": [
+          {
+            "text": "فروشنده شوید",
+            "href": "/auth/seller/register"
+          },
+          {
+            "text": "راهنمای فروشندگان",
+            "href": "/page/seller-guide"
+          },
+          {
+            "text": "قوانین و شرایط",
+            "href": "/page/terms"
+          },
+          {
+            "text": "پنل فروشندگان",
+            "href": "/seller/dashboard"
+          }
+        ]
+      },
+      {
+        "title": "راهنمای فروشگاه",
+        "icon": "ri-menu-4-line",
+        "links": [
+          {
+            "text": "راهنمای فروشندگان",
+            "href": "/page/seller-guide"
+          },
+          {
+            "text": "قوانین و شرایط",
+            "href": "/page/terms"
+          },
+          {
+            "text": "تماس با ما",
+            "href": "/form/contact-us"
+          },
+          {
+            "text": "راهنمای خرید فروشگاه",
+            "href": "/salam"
+          }
+        ]
+      },
+      {
+        "title": "در خبرنامه عضو شوید",
+        "icon": "ri-chat-1-line",
+        "links": []
+      }
+    ],
+    "badges": [
+      {
+        "image": "/img/temp/01.png",
+        "alt": "نماد مجوز"
+      },
+      {
+        "image": "/img/temp/02.png",
+        "alt": "نماد مجوز"
+      },
+      {
+        "image": "/img/temp/03.png",
+        "alt": "نماد مجوز"
+      }
+    ],
+    "socials": [
+      {
+        "href": "https://instagram.com/vimashop",
+        "icon": "ri-instagram-line"
+      },
+      {
+        "href": "https://telegram.org/vimashop",
+        "icon": "ri-send-plane-2-line"
+      },
+      {
+        "href": "https://x.com/vimashop",
+        "icon": "ri-twitter-x-line"
+      },
+      {
+        "href": "https://facebook.com/vimashop",
+        "icon": "ri-facebook-line"
+      }
+    ]
+  },
+  "campaign": {
+    "desktop": {
+      "image": "/assets/banners/file.1768966309.85371.webp",
+      "alt": "تخفیف نوروزی",
+      "href": "/products"
+    },
+    "mobile": {
+      "image": "/assets/banners/file.1736699119.52020.webp",
+      "alt": "تخفیف های نوروزی جدید - موبایل",
+      "href": "/products"
+    }
+  },
+  "logo": "/assets/logos/file.1736631603.77232.webp"
+}

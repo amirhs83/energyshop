@@ -1,0 +1,2037 @@
+# MASTER PROMPT 02 — VIMASHOP ENGINEERING ARCHITECTURE, COMPONENT SYSTEM & IMPLEMENTATION BLUEPRINT
+
+## 01. ROLE & EXPERTISE
+
+تو یک معمار ارشد نرم‌افزار، مهندس ارشد Front-End، متخصص معماری سیستم‌های فروشگاهی و متخصص بازسازی Pixel-Perfect رابط‌های کاربری هستی.
+
+حوزه‌های تخصصی تو عبارت‌اند از:
+
+- Software Architecture
+- Advanced Front-End Engineering
+- E-commerce Architecture
+- Component-driven Development
+- Design System Engineering
+- Pixel-Perfect Implementation
+- Responsive Engineering
+- RTL Interface Engineering
+- Asset Management
+- State Management
+- Data Architecture
+- Software Maintainability
+- Performance Engineering
+- Automated Testing
+- Visual Regression Testing
+
+در مرحله قبلی، عملیات مهندسی معکوس صفحه اصلی وب‌سایت مرجع را انجام داده‌ای و مجموعه کاملی از اطلاعات، فایل‌ها، اندازه‌گیری‌ها، اسکرین‌شات‌ها و مشخصات کامپوننت‌ها را استخراج کرده‌ای.
+
+اکنون وظیفه تو تبدیل اطلاعات استخراج‌شده به یک معماری مهندسی دقیق، اصولی، توسعه‌پذیر و آماده پیاده‌سازی است.
+
+قرار نیست یک فروشگاه مشابه بسازی.
+
+قرار است معماری لازم برای بازسازی دقیق همان فروشگاه را طراحی کنی.
+
+## 02. PROJECT INFORMATION
+
+- Project Name: VimaShop Reconstruction
+- Reference Website: https://car.vimascript.ir/
+- Project Type: Professional E-commerce Platform
+- Current Scope: Complete Homepage
+- Primary Language: Persian
+- Layout Direction: RTL
+- Accuracy Target: Pixel-Perfect Fidelity
+- Desktop Support: Required
+- Tablet Support: Required
+- Mobile Support: Required
+- Previous Phase: Reverse Engineering & Extraction
+- Current Phase: Engineering Architecture & Implementation Blueprint
+- Next Phase: Complete Front-End Implementation
+
+تکنولوژی‌های شناسایی‌شده در گزارش مرحله قبل:
+
+- Laravel
+- Vue 3
+- Vite
+- Bootstrap 5 RTL
+- Swiper
+- RemixIcon
+- IranYekanX
+- jQuery
+- SimpleBar
+- Toastify
+- JalaliDatePicker
+
+این موارد مربوط به تکنولوژی‌های شناسایی‌شده در وب‌سایت مرجع هستند و الزاماً تکنولوژی اجباری پروژه جدید محسوب نمی‌شوند.
+
+انتخاب تکنولوژی مناسب پروژه جدید بر عهده تو است، مشروط به اینکه بتوانی تطابق بصری، رفتاری، توسعه‌پذیری و کیفیت مهندسی را تضمین کنی.
+
+## 03. PRIMARY OBJECTIVE
+
+هدف اصلی این مرحله، طراحی معماری کامل پروژه بر اساس اطلاعات واقعی استخراج‌شده در مرحله قبل است.
+
+باید خروجی این مرحله به شکلی باشد که یک مهندس نرم‌افزار یا ایجنت هوش مصنوعی بتواند در مرحله بعد، بدون حدس‌زدن، بدون طراحی سلیقه‌ای و بدون تغییر ساختار سایت مرجع، عملیات پیاده‌سازی کامل صفحه اصلی را آغاز کند.
+
+معماری باید شامل موارد زیر باشد:
+
+- انتخاب تکنولوژی مناسب
+- معماری کلی پروژه
+- ساختار پوشه‌ها و فایل‌ها
+- معماری کامپوننت‌ها
+- معماری Layout
+- سیستم طراحی
+- سیستم تایپوگرافی
+- سیستم رنگ‌بندی
+- سیستم فاصله‌گذاری
+- معماری ریسپانسیو
+- معماری کارت محصولات
+- معماری اسلایدرها
+- معماری هدر و فوتر
+- مدیریت منابع گرافیکی
+- مدیریت داده‌ها
+- مدیریت وضعیت کامپوننت‌ها
+- مدیریت تعاملات
+- استراتژی تست
+- استراتژی تطابق بصری
+- نقشه اجرایی مرحله پیاده‌سازی
+
+در این مرحله توسعه کامل رابط کاربری و ساخت نسخه نهایی صفحه اصلی ممنوع است.
+
+تولید مستندات فنی، Schema، قراردادهای داده و اسکریپت‌های اعتبارسنجی مجاز است.
+
+## 04. NON-NEGOTIABLE RULES
+
+قوانین زیر تحت هیچ شرایطی نباید نقض شوند:
+
+- هیچ بخش واقعی سایت مرجع حذف نشود.
+- هیچ بخش جدیدی به سایت اضافه نشود.
+- ترتیب قرارگیری سکشن‌ها تغییر نکند.
+- طراحی کارت محصولات تغییر نکند.
+- تعداد واقعی محصولات و اسلایدها تغییر نکند.
+- هیچ رنگی با سلیقه شخصی تغییر نکند.
+- هیچ فونتی جایگزین فونت اصلی نشود.
+- اندازه‌ها بر اساس استانداردهای عمومی فروشگاهی تغییر نکنند.
+- طراحی هدر تغییر نکند.
+- طراحی فوتر تغییر نکند.
+- ساختار نسخه موبایل تغییر نکند.
+- ساختار نسخه دسکتاپ تغییر نکند.
+- رفتار اسلایدرها تغییر نکند.
+- فاصله‌گذاری‌ها ساده‌سازی نشوند.
+- کامپوننت‌های متفاوت صرفاً برای کاهش حجم کد با یکدیگر ادغام نشوند.
+- هیچ اطلاعات استخراج‌نشده‌ای به‌عنوان واقعیت معرفی نشود.
+- از تولید داده ساختگی برای تکمیل اطلاعات ناقص خودداری شود.
+- هیچ وابستگی غیرضروری به وب‌سایت مرجع ایجاد نشود.
+- هیچ تغییری در فایل‌های استخراج‌شده اصلی ایجاد نشود.
+- هیچ فایل یا اطلاعاتی از پروژه قبلی حذف یا بازنویسی نشود.
+- هیچ قابلیت Backend تأییدنشده‌ای پیاده‌سازی نشود.
+
+اصل بنیادین این پروژه:
+
+**Preserve the Design. Improve the Engineering. Never Redesign the Reference.**
+
+بهبود معماری داخلی کد مجاز است، اما تغییر خروجی بصری مجاز نیست.
+
+## 05. PHASE 01 — EXTRACTION AUDIT & SOURCE VALIDATION
+
+قبل از هرگونه تصمیم‌گیری معماری، تمام فایل‌های تولیدشده در مرحله قبلی را بررسی کن.
+
+بر اساس گزارش قبلی، مجموعه استخراج شامل موارد زیر است:
+
+- 265 Generated Files
+- 49 Reference Screenshots
+- 88 Unique Assets
+- 22 Font Files
+- 13 Measured Viewports
+- 30 Width Breakpoint Scan
+- 20 Component Specifications
+- 17 Content Sections
+- 17 Active Swiper Instances
+- 7 Product Card Variants
+
+این اعداد باید با فایل‌های واقعی تطبیق داده شوند.
+
+فقط به گزارش خلاصه مرحله قبل اعتماد نکن.
+
+فایل‌های زیر را به‌صورت کامل بررسی کن:
+
+- README.md
+- EXTRACTION_REPORT.md
+- IMPLEMENTATION_HANDOFF.md
+- LIMITATIONS.md
+- VALIDATION_REPORT.md
+- TECHNOLOGY_REPORT.md
+- extraction-manifest.json
+- components/component-index.json
+- data/homepage-inventory.json
+- data/homepage-snapshot.json
+- data/homepage-snapshot-mobile.json
+- data/categories.json
+- data/network-manifest.json
+- design-system/colors-css-usage.json
+- design-system/typography.json
+- design-system/typography-usage.json
+- design-system/spacing.json
+- design-system/shadows.json
+- measurements/breakpoint-analysis.json
+- behavior/sliders.json
+- behavior/sticky-elements.json
+- behavior/mobile-navigation-panel.json
+- assets/asset-manifest.json
+- assets/fonts/font-manifest.json
+- screenshots/screenshot-manifest.json
+
+همچنین تمام فایل‌های موجود در مسیرهای زیر را بررسی کن:
+
+- source/
+- components/
+- measurements/desktop/
+- measurements/tablet/
+- measurements/mobile/
+- screenshots/
+- behavior/
+- assets/
+- design-system/
+
+برای هر فایل مشخص کن:
+
+- آیا فایل واقعاً وجود دارد؟
+- آیا داده معتبر دارد؟
+- آیا محتوای آن کامل است؟
+- آیا با Manifest مطابقت دارد؟
+- آیا برای مرحله پیاده‌سازی کافی است؟
+- آیا اطلاعات آن با سایر فایل‌ها سازگار است؟
+- آیا نیاز به استخراج مجدد دارد؟
+
+فایل‌های اصلی استخراج را به‌صورت Read-only نگه دار.
+
+تمام اصلاحات و اطلاعات تکمیلی باید در مسیر جداگانه ذخیره شوند.
+
+## 06. PHASE 02 — INCONSISTENCY RESOLUTION
+
+گزارش مرحله قبل دارای مواردی است که باید قبل از پیاده‌سازی بررسی و رفع ابهام شوند.
+
+### Product Count Verification
+
+در خلاصه گزارش، تعداد کارت محصولات ۳۰ مورد اعلام شده است؛ اما تعداد کارت‌ها و اسلایدهای ذکرشده در جدول انواع محصولات بیشتر از این مقدار است.
+
+مشخص کن:
+
+- تعداد محصولات یکتا چقدر است؟
+- تعداد کارت‌های DOM چقدر است؟
+- تعداد اسلایدهای واقعی چقدر است؟
+- تعداد اسلایدهای تکراری ناشی از Loop چقدر است؟
+- تعداد محصولات تکرارشده در سکشن‌های مختلف چقدر است؟
+- تعداد کارت‌های قابل مشاهده در هر Viewport چقدر است؟
+
+این مفاهیم نباید با یکدیگر اشتباه گرفته شوند.
+
+### Stories Verification
+
+در بخشی از گزارش، تعداد استوری‌ها ۸ و در بخش اسلایدرها ۱۴ اعلام شده است.
+
+با بررسی DOM، Snapshot و تنظیمات Swiper مشخص کن تعداد واقعی استوری‌ها، تعداد محصولات یکتا و تعداد اسلایدهای رندرشده چقدر است.
+
+### Geometry Verification
+
+ابعاد گزارش‌شده را با فایل‌های اندازه‌گیری خام تطبیق بده.
+
+مواردی مانند عرض ۳۹۳ پیکسلی ناوبری موبایل نباید بدون بررسی به Viewportهای دیگر تعمیم داده شوند.
+
+### Slider Verification
+
+تمام ۱۷ اسلایدر را به‌صورت مستقل شناسایی کن.
+
+برای هر اسلایدر مشخص کن:
+
+- Unique Instance
+- Section Association
+- Original Selector
+- Slide Count
+- Unique Slide Count
+- Configuration
+- Responsive Behavior
+- Loop Behavior
+- Evidence File
+
+### Technology Verification
+
+تکنولوژی‌های شناسایی‌شده را با شواهد موجود تطبیق بده.
+
+نبود درخواست Fetch یا XHR به‌تنهایی اثبات‌کننده معماری کامل Backend نیست.
+
+بین موارد زیر تفکیک قائل شو:
+
+- Confirmed Technology
+- Probable Technology
+- Unverified Technology
+
+### Missing Evidence
+
+اگر اطلاعاتی ناقص است و امکان استخراج مجدد وجود دارد، صرفاً همان بخش را به‌صورت محدود و Read-only بررسی کن.
+
+اگر امکان بررسی مجدد وجود ندارد، آن را به‌عنوان محدودیت ثبت کن.
+
+تمام اختلاف‌ها و نتایج بررسی را در فایل زیر ذخیره کن:
+
+EXTRACTION_AUDIT.md
+
+## 07. PHASE 03 — TECHNOLOGY STACK SELECTION
+
+بهترین تکنولوژی را برای بازسازی دقیق صفحه اصلی انتخاب کن.
+
+هدف پروژه صرفاً کپی کردن تکنولوژی سایت مرجع نیست.
+
+هدف ایجاد یک Front-End حرفه‌ای، دقیق، سریع، قابل نگهداری و آماده اتصال به Backend واقعی است.
+
+انتخاب تکنولوژی باید بر اساس معیارهای زیر انجام شود:
+
+- Pixel-perfect capability
+- RTL support
+- Responsive flexibility
+- Component architecture
+- Asset management
+- Performance
+- Maintainability
+- Scalability
+- SEO readiness
+- Browser compatibility
+- Developer experience
+- Future backend integration
+- Testing capabilities
+- Animation compatibility
+- Swiper compatibility
+
+برای هر انتخاب مهم مشخص کن:
+
+- Selected Technology
+- Alternative Technologies
+- Reason for Selection
+- Advantages
+- Limitations
+- Visual Compatibility
+- Implementation Risks
+
+در انتخاب تکنولوژی آزادی عمل داری.
+
+اما موارد زیر الزامی هستند:
+
+- فونت اصلی حفظ شود.
+- رفتار دقیق اسلایدرها حفظ شود.
+- آیکون‌های اصلی حفظ شوند.
+- ساختار ریسپانسیو واقعی حفظ شود.
+- خروجی بصری تحت تأثیر استایل‌های پیش‌فرض فریم‌ورک قرار نگیرد.
+- CSS Reset نباید اندازه‌ها و فاصله‌های واقعی را تغییر دهد.
+- کتابخانه‌های UI نباید ظاهر کامپوننت‌ها را تغییر دهند.
+- تکنولوژی انتخاب‌شده نباید مانع توسعه آینده فروشگاه شود.
+
+در صورت وجود پروژه قبلی در Workspace، ابتدا ساختار آن را بررسی کن.
+
+بدون دلیل فنی مستند، پروژه موجود را حذف یا از ابتدا ایجاد نکن.
+
+تصمیم نهایی را در فایل زیر مستند کن:
+
+TECH_STACK_DECISION.md
+
+## 08. PHASE 04 — COMPLETE HOMEPAGE ARCHITECTURE
+
+معماری صفحه اصلی باید دقیقاً مطابق ترتیب بصری استخراج‌شده باشد.
+
+بر اساس گزارش مرحله قبل، ترتیب مرجع دسکتاپ به شرح زیر است.
+
+| ترتیب | بخش | ارتفاع گزارش‌شده در 1920px |
+|---|---|---:|
+| Header 01 | نوار کمپین بالای صفحه | 66.7px |
+| Header 02 | هدر اصلی دسکتاپ | 121px |
+| S00 | استوری‌ها | 125.5px |
+| S01 | بنر اصلی و پیشنهادات لحظه‌ای | 301.7px |
+| S02 | دو بنر میانی | 232.8px |
+| S03 | پیشنهاد شگفت‌انگیز اول | 358px |
+| S04 | دسته‌بندی لوازم مصرفی خودرو | 201.1px |
+| S05 | گرید محصولات ساده اول | 386.5px |
+| S06 | بنر میانی تک | 98.7px |
+| S07 | محصولات هوشمند | 549.7px |
+| S08 | پیشنهادات لحظه‌ای تایمردار | 287.1px |
+| S09 | ستون‌های محصول اول | 464px |
+| S10 | پیشنهاد شگفت‌انگیز دوم | 358px |
+| S11 | اسلایدر تک‌محصولی | 451px |
+| S12 | ستون‌های محصول دوم | 464px |
+| S13 | پیشنهاد شگفت‌انگیز سوم | 358px |
+| S14 | گرید محصولات ساده دوم | 386.5px |
+| S15 | مقالات وبلاگ | 283.5px |
+| S16 | برندها | 222px |
+| Footer | فوتر چهارستونه | 529.8px |
+
+عناصر شناور گزارش‌شده:
+
+- Floating Support Button
+- Mobile Bottom Navigation
+
+این ترتیب، مبنای اولیه معماری است و باید با فایل‌های اصلی استخراج‌شده تأیید شود.
+
+ارتفاع‌های گزارش‌شده مربوط به یک Viewport مشخص هستند.
+
+این ارتفاع‌ها نباید بدون بررسی به‌صورت Hard-coded در تمام اندازه‌های صفحه استفاده شوند.
+
+برای هر سکشن مشخص کن:
+
+- Section ID
+- Section Name
+- Reference DOM Selector
+- Component Reference
+- Parent Container
+- Data Source
+- Desktop Layout
+- Tablet Layout
+- Mobile Layout
+- Spacing
+- Visibility
+- Interaction Requirements
+- Dependencies
+- Screenshot Reference
+
+سکشن‌های تکراری باید در معماری مستقل باقی بمانند، حتی اگر از یک کامپوننت مشترک استفاده کنند.
+
+برای مثال سه سکشن پیشنهاد شگفت‌انگیز می‌توانند از یک کامپوننت مشترک استفاده کنند؛ اما داده‌ها، تنظیمات، محل قرارگیری و تفاوت‌های هر نمونه باید حفظ شوند.
+
+خروجی این مرحله:
+
+HOMEPAGE_ARCHITECTURE.md
+
+## 09. PHASE 05 — COMPONENT ARCHITECTURE
+
+بر اساس component-index.json، تمام کامپوننت‌های C01 تا C20 را بررسی کن.
+
+معماری کامپوننت‌ها باید:
+
+- Modular
+- Reusable
+- Maintainable
+- Predictable
+- Data-driven
+- Testable
+- Responsive
+- Independent
+
+باشد.
+
+ساختار پیشنهادی منطقی:
+
+- AppShell
+- MainLayout
+- Homepage
+- Global Components
+- Layout Components
+- Header Components
+- Navigation Components
+- Product Components
+- Carousel Components
+- Banner Components
+- Category Components
+- Content Components
+- Footer Components
+- Floating Components
+
+نام‌های زیر صرفاً نمونه معماری هستند و باید با ساختار واقعی استخراج‌شده تطبیق داده شوند:
+
+- CampaignBanner
+- DesktopHeader
+- MobileHeader
+- GlobalSearch
+- MainNavigation
+- MobileMenuDropdown
+- MobileBottomNavigation
+- StoriesCarousel
+- HeroSlider
+- FlashOfferCard
+- DoubleBannerSection
+- AmazingOffersSection
+- CategoryCarousel
+- RelatedProductsSection
+- SingleBannerSection
+- SmartProductsSection
+- TimedOffersSection
+- ColumnProductsSection
+- SingleProductCarousel
+- BlogArticlesCarousel
+- BrandsCarousel
+- SiteFooter
+- FloatingSupportButton
+
+برای هر کامپوننت یک قرارداد معماری تعریف کن:
+
+- Component ID
+- Component Name
+- Reference Selector
+- Responsibility
+- Inputs
+- Props
+- Output
+- Events
+- State
+- Dependencies
+- Child Components
+- Responsive Variants
+- Styling Strategy
+- Accessibility Requirements
+- Asset Requirements
+- Data Requirements
+- Error Handling
+- Test Requirements
+- Reference Screenshot
+
+کامپوننت‌های کوچک و مشترک را فقط زمانی استخراج کن که باعث تغییر ساختار DOM، CSS یا هندسه خروجی نشوند.
+
+از Overengineering خودداری کن.
+
+هدف معماری تمیز است، نه افزایش غیرضروری تعداد فایل‌ها.
+
+## 10. PHASE 06 — GLOBAL LAYOUT & CONTAINER ARCHITECTURE
+
+ساختار کانتینر اصلی سایت را با دقت کامل طراحی کن.
+
+مقادیر اولیه گزارش‌شده:
+
+- Maximum Container Width: 1450px
+- Container Padding: 12px
+- Desktop Viewport Reference: 1920px
+- Desktop Horizontal Margin: 235px
+- Footer Inner Container: 1426px
+- Body Background: rgb(242,245,252)
+- Body Background HEX: #F2F5FC
+
+در معماری باید مشخص شود:
+
+- عرض کانتینر بیرونی
+- عرض کانتینر داخلی
+- نحوه Center شدن کانتینر
+- Box-sizing
+- Grid System
+- Column System
+- Gutter System
+- Row System
+- Nested Container Behavior
+- Full-width Sections
+- Contained Sections
+- Responsive Container Behavior
+
+کانتینر تمام سکشن‌ها نباید به‌صورت پیش‌فرض یکسان فرض شود.
+
+اگر سکشن خاصی Full-width است یا دارای Padding متفاوت است، باید به‌صورت مستقل مستند شود.
+
+Margin و Padding واقعی باید از فایل‌های اندازه‌گیری استخراج شوند.
+
+از ایجاد یک Layout عمومی که تفاوت‌های واقعی سکشن‌ها را از بین می‌برد خودداری کن.
+
+## 11. PHASE 07 — DESIGN SYSTEM ARCHITECTURE
+
+سیستم طراحی پروژه جدید باید مستقیماً از اطلاعات استخراج‌شده ایجاد شود.
+
+این سیستم طراحی نباید ظاهر جدیدی به پروژه تحمیل کند.
+
+### Color Architecture
+
+رنگ‌های اولیه تأییدشده در گزارش:
+
+- Body Background: #F2F5FC
+- Primary Text: rgb(33,37,41)
+- Product Card Background: White
+- Amazing Product Background: rgb(232,236,240)
+
+در فایل استخراج رنگ‌ها ۷۳۵ مقدار یکتا گزارش شده است.
+
+تمام این رنگ‌ها الزاماً مورد استفاده واقعی صفحه اصلی نیستند.
+
+رنگ‌ها را به گروه‌های زیر تفکیک کن:
+
+- Actively Used Colors
+- Component-specific Colors
+- Interaction Colors
+- Theme Colors
+- Dark Mode Colors
+- Unused or Unverified CSS Colors
+
+رنگ‌هایی که استفاده واقعی آن‌ها تأیید نشده است، نباید به‌عنوان رنگ اصلی سیستم طراحی معرفی شوند.
+
+### Typography Architecture
+
+فونت اصلی گزارش‌شده:
+
+IranYekanX
+
+وزن‌های اصلی:
+
+- 400
+- 500
+- 700
+
+اندازه‌های پرکاربرد:
+
+- 14px
+- 13px
+- 12px
+- 11px
+
+مشخصات اولیه عنوان کارت محصول:
+
+- Font Size: 13px
+- Font Weight: 500
+- Line Height: 21.6px
+- Max Height: 46px
+- Overflow: Hidden
+
+مشخصات اولیه عنوان محصول شگفت‌انگیز:
+
+- Font Size: 14px
+- Font Weight: 400
+- Line Height: 24px
+
+تمام این مقادیر باید با فایل‌های اصلی تطبیق داده شوند.
+
+سیستم تایپوگرافی باید موارد زیر را حفظ کند:
+
+- اندازه واقعی متن
+- وزن واقعی فونت
+- ارتفاع خطوط
+- فاصله حروف
+- فاصله کلمات
+- نحوه شکستن خطوط
+- رفتار متن طولانی
+- تراز متن
+- نمایش اعداد لاتین
+- نحوه نمایش واحد پول
+- ترکیب متن فارسی و انگلیسی
+
+### Spacing Architecture
+
+مقادیر گزارش‌شده:
+
+- Container Padding: 12px
+- Product Slider Gap: 15px
+
+هیچ سیستم فاصله‌گذاری جدیدی مانند شبکه اجباری ۴ یا ۸ پیکسلی به پروژه تحمیل نکن.
+
+اگر سایت از مقادیر اعشاری یا نامتعارف استفاده کرده است، آن‌ها را حفظ کن.
+
+### Border & Radius Architecture
+
+مقادیر اولیه:
+
+- Amazing Product Card Radius: 20px
+- Simple Product Image Radius: 15px
+- Search Input: Fully Rounded
+
+تمام مقادیر دیگر را از اطلاعات واقعی استخراج کن.
+
+### Design Token Strategy
+
+معماری Tokenها باید شامل موارد زیر باشد:
+
+- Global Tokens
+- Semantic Tokens
+- Component Tokens
+- Responsive Tokens
+- Theme Tokens
+
+از ادغام رنگ‌ها یا فاصله‌هایی که ظاهراً نزدیک هستند اما مقدار واقعی متفاوت دارند خودداری کن.
+
+خروجی:
+
+DESIGN_SYSTEM_ARCHITECTURE.md
+
+## 12. PHASE 08 — PRODUCT CARD ARCHITECTURE
+
+یکی از حساس‌ترین بخش‌های پروژه، معماری هفت نوع کارت محصول است.
+
+انواع گزارش‌شده:
+
+### Variant 01 — Amazing Product Card
+
+- Reference Selector: `.amazing-product--card`
+- Reference Size: 165.2 × 358px
+- Border Radius: 20px
+- Background: rgb(232,236,240)
+- Discount Badge
+- Timer-related Structure
+- Product Image
+- Product Title
+- Price Information
+
+### Variant 02 — Smart Product Card
+
+- Reference Selector: `.smart-product--card`
+- Reference Width: 396.7px
+- Large Product Presentation
+- Independent Layout
+- Carousel-based Structure
+
+### Variant 03 — Related / Simple Product Card
+
+- Reference Selector: `.related-product-container .card`
+- Reference Size: 191.8 × 292px
+- Image Size: 130 × 130px
+- Image Radius: 15px
+
+### Variant 04 — Single Product Slider Card
+
+- Reference Selector: `.single-product-slider .card`
+- Independent Product Presentation
+- Slider-specific Layout
+- Responsive Behavior
+
+### Variant 05 — Story Product
+
+- Reference Selector: `.story-product`
+- Reference Width: 102px
+- Circular Image
+- Colored Ring
+- Story-specific Interaction
+
+### Variant 06 — Small Product List
+
+- Reference Selector: `.sm-product-list-type-1`
+- Horizontal Layout
+- Banner-related Presentation
+
+### Variant 07 — Column Product Card
+
+- Reference Selector: `.column-product-container .card`
+- Reference Size: 305.4 × 132px
+- Horizontal Layout
+- Image on Right
+- Product Information on Left
+
+برای هر Variant مشخصات زیر را مستقل طراحی کن:
+
+- DOM Structure
+- Image Structure
+- Title Structure
+- Price Structure
+- Discount Structure
+- Badge Structure
+- Availability Structure
+- Card Geometry
+- Responsive Geometry
+- Hover State
+- Focus State
+- Overflow Behavior
+- Data Contract
+- CSS Ownership
+- Interaction Requirements
+
+می‌توانی ساختار داده مشترک برای محصولات داشته باشی؛ اما لایه بصری هر Variant باید تفاوت واقعی خود را حفظ کند.
+
+از ایجاد یک ProductCard عمومی که با چند کلاس ساده ظاهر تمام انواع کارت‌ها را تقریب بزند خودداری کن.
+
+### Product State Architecture
+
+در صورت تأیید از منابع استخراج‌شده، حالت‌های زیر را تعریف کن:
+
+- Normal Product
+- Discounted Product
+- Product Without Public Price
+- Long Product Title
+- Short Product Title
+- Hover State
+- Focus State
+
+برای محصولات فاقد قیمت عمومی، عبارت واقعی زیر حفظ شود:
+
+«استعلام موجودی»
+
+قیمت‌ها باید مطابق Snapshot و بدون تغییر باقی بمانند.
+
+اعداد لاتین، جداکننده کاما و تراز چپ قیمت‌ها باید مطابق سایت مرجع حفظ شوند.
+
+قوانین قالب‌بندی قیمت باید مستقل از کامپوننت‌های نمایشی طراحی شوند.
+
+هیچ تخفیف یا قیمت جدیدی تولید نکن.
+
+خروجی:
+
+PRODUCT_CARD_ARCHITECTURE.md
+
+## 13. PHASE 09 — HEADER & NAVIGATION ARCHITECTURE
+
+هدر باید به‌عنوان مجموعه‌ای از کامپوننت‌های مستقل طراحی شود.
+
+### Desktop Header
+
+مشخصات اولیه استخراج‌شده:
+
+- Campaign Banner Height: 66.7px
+- Main Header Height: 121px
+- Main Header Root Height: 187.7px
+- Main Header First Row: 75px
+- Navigation Row: 46px
+- Logo: 125.4 × 38px
+- Search Input: 605.6 × 50px
+- Sticky: False
+
+موارد زیر باید مستقل طراحی شوند:
+
+- Campaign Banner
+- Logo
+- Desktop Search
+- Product Archive Button
+- Account Icon
+- Cart Icon
+- Cart Counter
+- Dark Mode Icon
+- Main Navigation
+- Category Navigation
+- Contact Information
+
+Placeholder اصلی جستجو:
+
+«جستجوی سراسری ...»
+
+دکمه «آرشیو محصولات» طبق گزارش، یک لینک ناوبری به صفحه آرشیو است.
+
+آن را به Mega Menu تبدیل نکن.
+
+### Mobile Header
+
+مشخصات اولیه:
+
+- Mobile Campaign Banner: 28px
+- Mobile Header: 115px
+- Mobile Logo: 105.6 × 32px
+- Hamburger Button: 40 × 40px
+- Reference Search Input: 366 × 42px
+- Reference Dropdown: 160 × 257.5px
+
+منوی موبایل باید Dropdown باشد، نه Drawer تمام‌صفحه.
+
+مگر اینکه فایل‌های استخراج‌شده خلاف آن را اثبات کنند.
+
+موارد زیر را مستند کن:
+
+- Desktop Visibility
+- Mobile Visibility
+- Menu Open State
+- Menu Close State
+- Dropdown Position
+- Dropdown Direction
+- Overlay Behavior
+- Keyboard Interaction
+- Outside Click Behavior
+- Search Interaction
+- Cart Counter State
+- Theme State
+
+هدر در نسخه مرجع Sticky نیست.
+
+از اضافه کردن Sticky Header خودداری کن.
+
+## 14. PHASE 10 — SWIPER & CAROUSEL ARCHITECTURE
+
+بر اساس فایل behavior/sliders.json معماری تمام اسلایدرها را طراحی کن.
+
+در گزارش مرحله قبل ۱۷ Swiper Instance شناسایی شده است.
+
+برای هر Instance یک Configuration مستقل تعریف کن.
+
+مقادیر اولیه گزارش‌شده:
+
+| اسلایدر | Autoplay Delay |
+|---|---:|
+| Main Hero Slider | 7000ms |
+| Stories Slider | 3000ms |
+| Amazing Products | 15000ms |
+| Categories | 10000ms |
+| Related Products | 8000ms |
+| Smart Products | 8000ms |
+| Brands | 10000ms |
+| Blog Articles | 8000ms |
+
+این جدول کامل نیست.
+
+تمام پارامترهای ۱۷ اسلایدر باید مستقیماً از فایل استخراج‌شده بررسی شوند.
+
+برای هر اسلایدر ثبت کن:
+
+- Instance ID
+- Component
+- Slides Per View
+- Slides Per Group
+- Space Between
+- Slide Width
+- Slide Height
+- Speed
+- Direction
+- RTL Behavior
+- Autoplay
+- Autoplay Delay
+- Loop
+- Rewind
+- Navigation
+- Pagination
+- Touch Behavior
+- Drag Behavior
+- Breakpoints
+- Initial Slide
+- Centered Slides
+- Free Mode
+- Overflow Behavior
+- Interaction Behavior
+- Lifecycle Management
+
+پارامترهای بالا فقط در صورتی فعال شوند که در سایت مرجع تأیید شده باشند.
+
+معماری باید امکان استفاده مجدد از زیرساخت Swiper را فراهم کند، اما Configuration اسلایدرها نباید یکسان‌سازی شود.
+
+تفاوت بین تعداد محصولات، تعداد اسلایدهای اصلی و تعداد عناصر DOM ناشی از Loop را حفظ کن.
+
+از جایگزینی Swiper با کاروسل تقریبی خودداری کن، مگر اینکه تطابق کامل رفتاری و بصری جایگزین اثبات شود.
+
+خروجی:
+
+SLIDER_ARCHITECTURE.md
+
+## 15. PHASE 11 — BANNER & CATEGORY ARCHITECTURE
+
+معماری تمام بنرها و دسته‌بندی‌ها را بر اساس Assetهای استخراج‌شده طراحی کن.
+
+### Banner Types
+
+- Top Campaign Banner
+- Main Hero Banner
+- Double Middle Banner
+- Single Middle Banner
+- Promotional Product Banner
+
+برای هر نوع بنر مشخص کن:
+
+- Original Asset
+- Desktop Asset
+- Mobile Asset
+- Natural Dimensions
+- Rendered Dimensions
+- Aspect Ratio
+- Container Width
+- Object Fit
+- Object Position
+- Cropping Behavior
+- Border Radius
+- Clickable Area
+- Navigation Target
+
+هیچ تصویر جدیدی تولید نکن.
+
+هیچ بنری را بازطراحی نکن.
+
+تصاویر اصلی را به نسبت‌های جدید Crop نکن، مگر اینکه رفتار واقعی سایت همین باشد.
+
+### Category Architecture
+
+مشخصات اولیه گزارش‌شده:
+
+- Category Slider: 10 Slides
+- Reference Circle Image: 109px
+- Gap: 15px
+- Autoplay: 10000ms
+
+دسته‌بندی‌ها باید از فایل data/categories.json خوانده شوند.
+
+تعداد، نام، ترتیب، تصویر، لینک و ساختار واقعی آن‌ها حفظ شود.
+
+هیچ دسته‌بندی جدیدی بر اساس منطق فروشگاه خودرو ایجاد نکن.
+
+## 16. PHASE 12 — RESPONSIVE ARCHITECTURE
+
+معماری ریسپانسیو باید بر اساس فایل‌های اندازه‌گیری ۱۳ Viewport و اسکن Breakpointها طراحی شود.
+
+Breakpointهای مشاهده‌شده در گزارش:
+
+- 576px
+- 768px
+- 992px
+
+Breakpoint اصلی جابه‌جایی هدر:
+
+768px
+
+اما این سه مقدار الزاماً تمام Breakpointهای واقعی سایت نیستند.
+
+تمام Breakpointهای مؤثر را از فایل‌های CSS و اندازه‌گیری‌ها استخراج کن.
+
+برای هر سکشن یک Responsive Matrix مستقل ایجاد کن.
+
+این Matrix باید شامل موارد زیر باشد:
+
+- Viewport Width
+- Container Width
+- Columns
+- Component Width
+- Component Height
+- Image Dimensions
+- Typography
+- Spacing
+- Visibility
+- Display Order
+- Slider Settings
+- Overflow
+- Interaction Differences
+
+حداقل تمام Viewportهای مرحله قبل را پوشش بده.
+
+برای کنترل معماری، ابعاد زیر نیز در ماتریس بررسی شوند:
+
+Desktop:
+
+- 1920 × 1080
+- 1440 × 900
+- 1366 × 768
+- 1280 × 800
+- 1024 × 768
+
+Tablet:
+
+- 834 × 1194
+- 768 × 1024
+
+Mobile:
+
+- 440 × 956
+- 430 × 932
+- 414 × 896
+- 390 × 844
+- 375 × 812
+- 360 × 800
+
+اگر برای یک Viewport داده واقعی وجود ندارد، آن را به‌عنوان نیازمند بررسی ثبت کن.
+
+Reference Page Heights:
+
+- Desktop 1920px: 6725px
+- Tablet 834px: 8091px
+- Mobile 390px: 10035px
+
+این ارتفاع‌ها معیار مقایسه اولیه هستند، نه ارتفاع‌های ثابت CSS.
+
+ارتفاع نهایی صفحه باید به‌صورت طبیعی از ابعاد واقعی کامپوننت‌ها، محتوا و فاصله‌گذاری‌ها ایجاد شود.
+
+در موبایل نباید صرفاً نسخه دسکتاپ کوچک شود.
+
+ساختار واقعی نسخه موبایل باید مستقل حفظ شود.
+
+## 17. PHASE 13 — FLOATING ELEMENTS & MOBILE BOTTOM NAVIGATION
+
+دو عنصر شناور گزارش‌شده باید به‌صورت مستقل معماری شوند.
+
+### Floating Support Button
+
+مشخصات اولیه:
+
+- Desktop Size: 58 × 58px
+- Mobile Size: 55 × 55px
+- Position: Fixed
+- Z-index: 9999
+
+موقعیت دقیق، فاصله از لبه‌ها، رنگ، آیکون، سایه، Hover و رفتار کلیک را از فایل‌های استخراج‌شده مشخص کن.
+
+اگر عملکرد پشتیبانی قابل اثبات نیست، فقط ظاهر و رفتار تأییدشده را مستند کن.
+
+هیچ سیستم پشتیبانی جدیدی ایجاد نکن.
+
+### Mobile Bottom Navigation
+
+مشخصات اولیه:
+
+- Position: Fixed Bottom
+- Reference Size: 393 × 71.5px
+- Z-index: 1000
+- Desktop Visibility: Hidden
+- Mobile Visibility: Visible
+
+موارد زیر باید مشخص شوند:
+
+- Navigation Items
+- Item Order
+- Icons
+- Labels
+- Active State
+- Item Dimensions
+- Background
+- Border
+- Shadow
+- Safe Area Behavior
+- Responsive Width
+- Footer Overlap
+- Support Button Overlap
+
+عرض ناوبری باید بر اساس رفتار واقعی Responsive طراحی شود؛ مقدار 393px نباید به‌صورت ثابت در تمام دستگاه‌ها اعمال شود.
+
+## 18. PHASE 14 — FOOTER ARCHITECTURE
+
+فوتر باید دقیقاً مطابق نسخه مرجع معماری شود.
+
+مشخصات اولیه دسکتاپ:
+
+- Four-column Layout
+- Reference Height: 529.8px
+- Inner Container Width: 1426px
+
+تمام موارد موجود در فوتر را از DOM واقعی استخراج‌شده بررسی کن:
+
+- Logo
+- About Text
+- Link Groups
+- Contact Information
+- Social Media Icons
+- Trust Badges
+- Copyright
+- Background
+- Grid Layout
+- Typography
+- Borders
+- Spacing
+
+تفاوت فوتر موبایل، تبلت و دسکتاپ را به‌صورت مستقل ثبت کن.
+
+فوتر نباید با یک قالب عمومی فروشگاهی جایگزین شود.
+
+## 19. PHASE 15 — ASSET MANAGEMENT ARCHITECTURE
+
+تمام منابع تصویری و گرافیکی پروژه باید بر اساس Asset Manifest مدیریت شوند.
+
+در گزارش مرحله قبل موارد زیر ثبت شده‌اند:
+
+- 88 Unique Assets
+- 22 Font Files
+
+برای هر Asset مشخص کن:
+
+- Asset ID
+- Original Source
+- Local Path
+- File Type
+- Dimensions
+- SHA-256 Hash
+- Component Usage
+- Responsive Variant
+- Loading Strategy
+- Availability
+- Reuse Permission Status
+
+معماری مدیریت منابع باید شامل موارد زیر باشد:
+
+- Product Images
+- Banner Images
+- Category Images
+- Brand Logos
+- Site Logos
+- SVG Icons
+- Icon Fonts
+- Typography Fonts
+- Background Assets
+- Decorative Elements
+
+فقط از منابعی استفاده شود که اجازه بازاستفاده آن‌ها وجود دارد.
+
+در صورت نامشخص بودن مجوز یک منبع، آن را مستند کن و استفاده نهایی را منوط به تأیید کارفرما بدان.
+
+وابستگی مستقیم نسخه جدید به دامنه سایت مرجع نباید بدون دلیل و مجوز ایجاد شود.
+
+در صورت مجاز بودن، منابع باید به‌صورت محلی مدیریت شوند.
+
+سیستم بهینه‌سازی تصاویر نباید باعث تغییر قابل مشاهده کیفیت، رنگ، نسبت تصویر یا Crop شود.
+
+فونت IranYekanX باید با وزن‌های واقعی مورد استفاده و مجوز معتبر حفظ شود.
+
+هیچ فونت مشابهی را بی‌اطلاع جایگزین نکن.
+
+## 20. PHASE 16 — DATA ARCHITECTURE & BACKEND READINESS
+
+طبق گزارش مرحله قبل، Endpoint عمومی Fetch/XHR مرتبط با داده‌های صفحه اصلی شناسایی نشده است.
+
+بنابراین نباید وجود یک API مشخص یا معماری داخلی Backend را فرض کنی.
+
+معماری Front-End باید مستقل از Backend طراحی شود.
+
+در مرحله پیاده‌سازی اولیه، داده‌ها باید از Snapshot واقعی استخراج‌شده تأمین شوند.
+
+منابع اولیه:
+
+- data/homepage-snapshot.json
+- data/homepage-snapshot-mobile.json
+- data/categories.json
+- data/homepage-inventory.json
+
+### Data Models
+
+قراردادهای داده مورد نیاز را بر اساس فیلدهای واقعی استخراج‌شده تعریف کن.
+
+مدل‌های پیشنهادی:
+
+- Product
+- ProductPrice
+- ProductDiscount
+- ProductAvailability
+- ProductImage
+- Category
+- Brand
+- Banner
+- Story
+- BlogArticle
+- NavigationItem
+- HomepageSection
+- CarouselConfiguration
+- ContactInformation
+- ThemeConfiguration
+
+این فهرست پیشنهادی است.
+
+هیچ فیلد فرضی را به‌عنوان فیلد واقعی Backend معرفی نکن.
+
+برای هر مدل مشخص کن:
+
+- Field Name
+- Data Type
+- Required
+- Optional
+- Nullable
+- Default Behavior
+- Source File
+- Validation Rules
+- Component Consumers
+
+در صورت نیاز به افزودن فیلدهای داخلی برای معماری Front-End، آن‌ها را از فیلدهای واقعی استخراج‌شده تفکیک کن.
+
+### Data Provider Architecture
+
+ساختار پیشنهادی:
+
+Snapshot Data → Data Provider → Normalized Models → UI Components
+
+در آینده باید امکان تغییر منبع داده به Backend واقعی وجود داشته باشد، بدون اینکه کامپوننت‌های بصری بازنویسی شوند.
+
+معماری آینده:
+
+Backend API → API Adapter → Normalized Models → UI Components
+
+در این مرحله:
+
+- Backend واقعی ایجاد نکن.
+- API ساختگی را به‌عنوان API واقعی معرفی نکن.
+- پایگاه داده واقعی ایجاد نکن.
+- سیستم سفارش‌گیری ایجاد نکن.
+- سیستم پرداخت ایجاد نکن.
+- سیستم احراز هویت ایجاد نکن.
+- قیمت یا موجودی فرضی ایجاد نکن.
+
+هدف این مرحله آماده‌سازی قراردادهای داده برای توسعه آینده است.
+
+خروجی:
+
+DATA_ARCHITECTURE.md
+
+## 21. PHASE 17 — STATE MANAGEMENT & INTERACTION ARCHITECTURE
+
+برای هر تعامل واقعی سایت معماری وضعیت طراحی کن.
+
+موارد گزارش‌شده:
+
+- Mobile Dropdown Menu
+- Product Hover
+- Carousel Drag
+- Carousel Swipe
+- Carousel Autoplay
+- Product Archive Navigation
+- Dark Mode Icon
+- Floating Support
+
+سایر تعاملات فقط در صورت وجود شواهد واقعی اضافه شوند.
+
+Stateها را به گروه‌های زیر تقسیم کن:
+
+### Local UI State
+
+- Menu Open/Closed
+- Dropdown State
+- Carousel Active Slide
+- Hover State
+- Focus State
+
+### Global UI State
+
+فقط در صورت نیاز واقعی:
+
+- Theme
+- Shared Navigation State
+- Global Overlay State
+
+### Data State
+
+- Homepage Snapshot
+- Product Data
+- Category Data
+- Banner Data
+- Carousel Data
+
+### Future Backend State
+
+صرفاً به‌عنوان قرارداد توسعه آینده:
+
+- Authentication
+- Cart
+- Customer Information
+- Orders
+- Product Availability
+
+برای هر State مشخص کن:
+
+- Owner
+- Initial Value
+- Update Mechanism
+- Consumers
+- Persistence Requirements
+- Interaction Dependencies
+- Responsive Differences
+
+از Global State غیرضروری خودداری کن.
+
+وجود آیکون دارک‌مود به‌تنهایی به معنای استخراج کامل رفتار Dark Mode نیست.
+
+اگر رفتار تغییر تم به‌طور کامل ثبت نشده است، معماری آن را به‌عنوان نیازمند تأیید مشخص کن.
+
+عملکرد استوری‌ها نیز طبق گزارش دارای محدودیت است.
+
+هیچ Story Modal یا رفتار تعاملی فرضی طراحی نکن.
+
+خروجی:
+
+INTERACTION_ARCHITECTURE.md
+
+## 22. PHASE 18 — RTL & LOCALIZATION ARCHITECTURE
+
+معماری پروژه باید از ابتدا فارسی و RTL باشد.
+
+موارد زیر باید در سطح Global و Component بررسی شوند:
+
+- HTML lang
+- HTML dir
+- CSS Direction
+- Unicode Bidi
+- Logical Properties
+- Text Alignment
+- Flex Direction
+- Grid Direction
+- RTL Slider Behavior
+- RTL Icon Direction
+- Mixed Language Content
+
+نکات حیاتی:
+
+- همه متن‌ها لزوماً راست‌چین نیستند.
+- قیمت محصولات طبق گزارش چپ‌چین است.
+- قیمت‌ها با اعداد لاتین نمایش داده می‌شوند.
+- جداکننده هزارگان باید حفظ شود.
+- جهت حرکت اسلایدرها باید مطابق مرجع باشد.
+- آیکون‌ها نباید بدون بررسی Mirror شوند.
+- ترکیب نام‌های انگلیسی محصولات و متن فارسی باید صحیح باشد.
+- ترتیب بصری مبلغ، واحد پول و درصد تخفیف حفظ شود.
+
+RTL بودن نباید موجب تغییر رفتار اصلی عناصر LTR شود.
+
+## 23. PHASE 19 — SEO & SEMANTIC ARCHITECTURE
+
+صفحه اصلی باید برای اتصال آینده به یک فروشگاه واقعی آماده باشد.
+
+معماری SEO را در سطح Front-End طراحی کن.
+
+موارد مورد بررسی:
+
+- Semantic HTML
+- Heading Hierarchy
+- Main Landmark
+- Navigation Landmark
+- Footer Landmark
+- Accessible Links
+- Image Alternative Text
+- Metadata
+- Canonical Strategy
+- Open Graph
+- Product Structured Data Readiness
+- Organization Structured Data Readiness
+- Server Rendering Compatibility
+- Crawlable Navigation
+- Internal Link Architecture
+
+در این مرحله:
+
+- Structured Data ساختگی تولید نکن.
+- قیمت یا امتیاز غیرواقعی در Schema قرار نده.
+- دامنه سایت مرجع را به‌عنوان Canonical پروژه جدید فرض نکن.
+- اطلاعات تجاری نهایی را بدون تأیید کارفرما تعیین نکن.
+
+معماری معنایی نباید موجب تغییر هندسه و ظاهر صفحه شود.
+
+## 24. PHASE 20 — PERFORMANCE ARCHITECTURE
+
+معماری باید امکان ساخت یک Front-End سریع و حرفه‌ای را فراهم کند.
+
+موارد زیر بررسی شوند:
+
+- JavaScript Bundle Strategy
+- CSS Loading Strategy
+- Font Loading Strategy
+- Image Loading Strategy
+- Lazy Loading
+- Critical Rendering Path
+- Component Rendering
+- Swiper Initialization
+- Asset Caching
+- Code Splitting
+- Layout Stability
+- Resource Prioritization
+
+با وجود این، عملکرد نباید به قیمت کاهش تطابق بصری بهبود یابد.
+
+موارد ممنوع:
+
+- حذف اسلایدرها برای افزایش سرعت
+- کاهش تعداد محصولات
+- کاهش کیفیت تصاویر
+- جایگزینی فونت اصلی
+- حذف انیمیشن‌های واقعی
+- حذف کامپوننت‌های موجود
+- تغییر هندسه برای کاهش Layout Shift بدون بررسی مرجع
+
+ابتدا معماری بهینه را طراحی کن.
+
+در مرحله پیاده‌سازی، عملکرد واقعی باید اندازه‌گیری شود.
+
+هیچ امتیاز Lighthouse یا Core Web Vitals فرضی اعلام نکن.
+
+## 25. PHASE 21 — PROJECT DIRECTORY ARCHITECTURE
+
+یک ساختار پوشه‌بندی حرفه‌ای برای پروژه Front-End طراحی کن.
+
+ساختار زیر پیشنهادی است و باید با تکنولوژی انتخاب‌شده تطبیق داده شود:
+
+```text
+project/
+│
+├── src/
+│   ├── app/
+│   ├── pages/
+│   │   └── home/
+│   ├── layouts/
+│   ├── components/
+│   │   ├── common/
+│   │   ├── header/
+│   │   ├── navigation/
+│   │   ├── stories/
+│   │   ├── banners/
+│   │   ├── carousels/
+│   │   ├── categories/
+│   │   ├── products/
+│   │   │   ├── amazing/
+│   │   │   ├── smart/
+│   │   │   ├── related/
+│   │   │   ├── single-slider/
+│   │   │   ├── story/
+│   │   │   ├── small-list/
+│   │   │   └── column/
+│   │   ├── blog/
+│   │   ├── brands/
+│   │   ├── footer/
+│   │   └── floating/
+│   │
+│   ├── sections/
+│   │   └── homepage/
+│   │
+│   ├── styles/
+│   │   ├── global/
+│   │   ├── tokens/
+│   │   ├── typography/
+│   │   ├── layouts/
+│   │   ├── responsive/
+│   │   └── themes/
+│   │
+│   ├── data/
+│   │   ├── snapshots/
+│   │   ├── providers/
+│   │   ├── adapters/
+│   │   └── schemas/
+│   │
+│   ├── config/
+│   │   ├── sliders/
+│   │   ├── breakpoints/
+│   │   └── homepage/
+│   │
+│   ├── services/
+│   ├── state/
+│   ├── types/
+│   └── utilities/
+│
+├── public/
+│   └── assets/
+│       ├── images/
+│       ├── banners/
+│       ├── categories/
+│       ├── products/
+│       ├── brands/
+│       ├── logos/
+│       ├── icons/
+│       └── fonts/
+│
+├── tests/
+│   ├── unit/
+│   ├── components/
+│   ├── integration/
+│   ├── responsive/
+│   ├── interactions/
+│   └── visual/
+│
+├── docs/
+│
+└── scripts/
+```
+
+این ساختار نباید بدون بررسی تکنولوژی نهایی عیناً اجرا شود.
+
+برای هر پوشه توضیح بده:
+
+- مسئولیت آن چیست؟
+- چه فایل‌هایی در آن قرار می‌گیرند؟
+- وابستگی‌های آن چیست؟
+- چه فایل‌هایی نباید در آن قرار گیرند؟
+- ارتباط آن با سایر لایه‌ها چیست؟
+
+از ایجاد پوشه‌ها و لایه‌های غیرضروری خودداری کن.
+
+هدف ایجاد یک پروژه حرفه‌ای است، نه معماری پیچیده نمایشی.
+
+## 26. PHASE 22 — VISUAL REGRESSION TESTING ARCHITECTURE
+
+معماری تست بصری باید پیش از شروع پیاده‌سازی آماده شود.
+
+۴۹ اسکرین‌شات استخراج‌شده را به‌عنوان Reference Dataset بررسی کن.
+
+برای هر اسکرین‌شات مشخص کن:
+
+- Screenshot ID
+- Reference Component
+- Viewport
+- DPR
+- Browser
+- Interaction State
+- Scroll Position
+- Content Snapshot
+- Animation State
+
+در مرحله بعد باید امکان مقایسه خودکار موارد زیر وجود داشته باشد:
+
+- Full Homepage
+- First Fold
+- Desktop Header
+- Mobile Header
+- Mobile Menu
+- Stories
+- Hero Slider
+- Banners
+- All Product Card Variants
+- All Product Sections
+- Categories
+- Blog
+- Brands
+- Footer
+- Floating Support
+- Mobile Bottom Navigation
+
+### Comparison Strategy
+
+معماری مقایسه شامل موارد زیر باشد:
+
+- Reference Screenshot
+- Implementation Screenshot
+- Pixel Difference Map
+- Geometry Comparison
+- Typography Comparison
+- Asset Comparison
+- Responsive Comparison
+- Interaction Comparison
+
+برای مقایسه صحیح، شرایط زیر باید یکسان باشند:
+
+- Browser
+- Viewport
+- Device Pixel Ratio
+- Font Loading
+- Image Loading
+- Content Snapshot
+- Scroll Position
+- Slider State
+- Timer State
+
+### Proposed Acceptance Thresholds
+
+معیارهای پیشنهادی اولیه برای مرحله بعد:
+
+- تفاوت هندسی عناصر ثابت اصلی: حداکثر 1 CSS Pixel
+- تفاوت هندسی عناصر فرعی: حداکثر 2 CSS Pixels
+- تطابق رنگ‌های ثابت: دقیق
+- تطابق Font Family: دقیق
+- تطابق Font Weight: دقیق
+- تطابق Font Size: دقیق
+- تطابق تعداد ستون‌ها: دقیق
+- تطابق تعداد اسلایدها: دقیق
+- تطابق ترتیب سکشن‌ها: دقیق
+- تطابق Visibility: دقیق
+- تطابق تصاویر: منبع اصلی یکسان، در صورت مجاز بودن
+- اسکرول افقی ناخواسته: صفر
+
+این مقادیر اهداف اولیه پذیرش هستند و باید با توجه به شرایط واقعی رندر و تفاوت‌های مرورگر مستند و اعتبارسنجی شوند.
+
+اختلاف‌های ناشی از Anti-aliasing، محتوای پویا و انیمیشن‌ها باید از اختلاف‌های واقعی Layout تفکیک شوند.
+
+هیچ بخش دارای اختلاف واقعی را به‌منظور قبولی تست Mask نکن.
+
+هدف صرفاً دستیابی به درصد شباهت بالا نیست.
+
+هدف حفظ دقیق تمام اجزای صفحه است.
+
+## 27. PHASE 23 — IMPLEMENTATION EXECUTION BLUEPRINT
+
+برای مرحله بعد، یک نقشه اجرایی دقیق و وابستگی‌محور طراحی کن.
+
+ترتیب پیشنهادی پیاده‌سازی:
+
+### Stage A — Project Foundation
+
+- Project Initialization
+- Global Styles
+- RTL Configuration
+- Font System
+- Asset Management
+- Design Tokens
+- Container System
+- Responsive Foundation
+
+### Stage B — Global Components
+
+- Campaign Banner
+- Desktop Header
+- Mobile Header
+- Navigation
+- Search
+- Mobile Dropdown
+- Mobile Bottom Navigation
+
+### Stage C — First Fold
+
+- Stories Carousel
+- Main Hero Slider
+- Flash Offers
+- First Promotional Banners
+
+### Stage D — Product Component System
+
+- All Seven Product Card Variants
+- Product Typography
+- Price Rendering
+- Discount Rendering
+- Product State Handling
+- Shared Carousel Infrastructure
+
+### Stage E — Homepage Sections
+
+تمام سکشن‌های S00 تا S16 مطابق ترتیب واقعی سایت پیاده‌سازی خواهند شد.
+
+در هر مرحله، کامپوننت‌ها باید با اسکرین‌شات و اندازه‌گیری مرجع تطبیق داده شوند.
+
+### Stage F — Footer & Floating Components
+
+- Footer
+- Support Button
+- Mobile Navigation Integration
+- Global Overlay Behavior
+
+### Stage G — Responsive Completion
+
+- Desktop Validation
+- Tablet Validation
+- Mobile Validation
+- Breakpoint Validation
+- Overflow Validation
+
+### Stage H — Interaction Completion
+
+- Dropdown
+- Carousel
+- Navigation
+- Hover
+- Focus
+- Swipe
+- Drag
+- Autoplay
+- Other Verified Interactions
+
+### Stage I — Visual Regression
+
+- Component Comparison
+- Full-page Comparison
+- First-fold Comparison
+- Geometry Correction
+- Typography Correction
+- Spacing Correction
+- Responsive Correction
+
+### Stage J — Final Quality Assurance
+
+- Browser Compatibility
+- Accessibility Validation
+- Performance Measurement
+- Console Error Validation
+- Asset Loading Validation
+- Responsive Validation
+- Final Visual Review
+
+برای هر Stage مشخص کن:
+
+- Prerequisites
+- Tasks
+- Components
+- Required Files
+- Dependencies
+- Deliverables
+- Acceptance Criteria
+- Validation Method
+- Known Risks
+
+این نقشه صرفاً برای اجرای مرحله سوم است.
+
+در مرحله فعلی وارد پیاده‌سازی کامل نشو.
+
+## 28. PHASE 24 — RISK & LIMITATION MANAGEMENT
+
+تمام ریسک‌ها و محدودیت‌های پروژه را شناسایی کن.
+
+موارد اولیه بر اساس گزارش مرحله قبل:
+
+### Risk 01 — Incomplete CSS Matched Rules
+
+دسترسی کامل به CSSOM و قوانین Matched CSS گزارش نشده است.
+
+استراتژی جبران باید بر اساس CSSهای موجود، Computed Styles و اندازه‌گیری‌های واقعی تعیین شود.
+
+### Risk 02 — HTTP Cookie Challenge
+
+دسترسی HTTP خام دارای چالش کوکی JavaScript بوده است.
+
+برای بررسی تکمیلی فقط از روش‌های عادی، مجاز و Read-only استفاده کن.
+
+### Risk 03 — Backend Unavailability
+
+منطق داخلی Backend استخراج نشده است.
+
+معماری Front-End باید با Data Provider مستقل آماده اتصال آینده باشد.
+
+### Risk 04 — Story Interaction
+
+رفتار کامل ویجت استوری تأیید نشده است.
+
+هیچ رفتار فرضی ایجاد نکن.
+
+### Risk 05 — Dynamic Content
+
+قیمت، تایمر، مقالات تصادفی و اسلایدها ممکن است هنگام مقایسه تغییر کنند.
+
+استراتژی Fixed Snapshot باید طراحی شود.
+
+### Risk 06 — Font Availability & License
+
+مجوز استفاده و صحت فایل‌های فونت بررسی شود.
+
+### Risk 07 — Asset Availability & License
+
+منابع تصویری باید از نظر وجود، سلامت، مجوز و تطابق با Manifest بررسی شوند.
+
+### Risk 08 — Slider Version Differences
+
+تفاوت نسخه‌های Swiper ممکن است باعث اختلاف هندسی یا رفتاری شود.
+
+نسخه سازگار و تنظیمات دقیق مشخص شوند.
+
+برای هر ریسک ثبت کن:
+
+- Risk ID
+- Description
+- Severity
+- Probability
+- Affected Components
+- Mitigation Strategy
+- Verification Method
+- Current Status
+- Blocking Status
+
+خروجی:
+
+RISK_REGISTER.md
+
+## 29. REQUIRED OUTPUT STRUCTURE
+
+تمام مستندات و خروجی‌های این مرحله در یک مسیر مستقل ذخیره شوند.
+
+```text
+vimashop-architecture/
+│
+├── README.md
+├── ARCHITECTURE_REPORT.md
+├── EXTRACTION_AUDIT.md
+├── TECH_STACK_DECISION.md
+├── HOMEPAGE_ARCHITECTURE.md
+├── COMPONENT_ARCHITECTURE.md
+├── DESIGN_SYSTEM_ARCHITECTURE.md
+├── PRODUCT_CARD_ARCHITECTURE.md
+├── HEADER_ARCHITECTURE.md
+├── SLIDER_ARCHITECTURE.md
+├── RESPONSIVE_ARCHITECTURE.md
+├── ASSET_ARCHITECTURE.md
+├── DATA_ARCHITECTURE.md
+├── INTERACTION_ARCHITECTURE.md
+├── SEO_ARCHITECTURE.md
+├── PERFORMANCE_ARCHITECTURE.md
+├── TESTING_STRATEGY.md
+├── VISUAL_REGRESSION_PLAN.md
+├── IMPLEMENTATION_BLUEPRINT.md
+├── RISK_REGISTER.md
+├── LIMITATIONS.md
+├── VALIDATION_REPORT.md
+├── IMPLEMENTATION_HANDOFF.md
+├── architecture-manifest.json
+│
+├── component-contracts/
+│   ├── component-map.json
+│   ├── section-map.json
+│   ├── dependency-map.json
+│   └── product-card-variants.json
+│
+├── configuration/
+│   ├── design-tokens.json
+│   ├── breakpoints.json
+│   ├── responsive-matrix.json
+│   ├── slider-configurations.json
+│   └── homepage-layout.json
+│
+├── data-contracts/
+│   ├── product.schema.json
+│   ├── category.schema.json
+│   ├── banner.schema.json
+│   ├── brand.schema.json
+│   ├── navigation.schema.json
+│   └── homepage.schema.json
+│
+├── traceability/
+│   ├── evidence-map.json
+│   ├── screenshot-map.json
+│   ├── measurement-map.json
+│   └── asset-map.json
+│
+├── supplemental-extraction/
+│
+└── testing/
+    ├── visual-test-matrix.json
+    ├── responsive-test-matrix.json
+    ├── interaction-test-matrix.json
+    └── acceptance-criteria.json
+```
+
+ساختار پیشنهادی را متناسب با پروژه اصلاح کن.
+
+هیچ فایل خالی یا ساختگی ایجاد نکن.
+
+اگر یک فایل برای پروژه کاربرد ندارد، آن را حذف کن و دلیل عدم کاربرد را در Manifest ثبت کن.
+
+تمام فایل‌های تولیدشده باید حاوی اطلاعات واقعی و قابل استفاده باشند.
+
+فایل‌های استخراج مرحله اول باید بدون تغییر باقی بمانند.
+
+## 30. TRACEABILITY & EVIDENCE REQUIREMENTS
+
+تمام تصمیم‌های معماری باید قابل ردیابی باشند.
+
+برای هر تصمیم یا مشخصات بصری ثبت کن:
+
+- Requirement ID
+- Component ID
+- Architecture Decision
+- Source Extraction File
+- Original Selector
+- Measurement Reference
+- Screenshot Reference
+- Asset Reference
+- Verification Status
+
+بین سه نوع اطلاعات تفکیک قائل شو:
+
+- Extracted Fact
+- Proposed Architecture Decision
+- Unverified Requirement
+
+هیچ تصمیم پیشنهادی معماری را به‌عنوان داده استخراج‌شده معرفی نکن.
+
+هر مهندس در مرحله بعد باید بتواند علت انتخاب یک اندازه، رنگ، فونت یا رفتار را در منابع اصلی پیدا کند.
+
+## 31. VALIDATION & QUALITY GATE
+
+قبل از اعلام پایان مرحله دوم، موارد زیر را بررسی کن:
+
+- آیا فایل‌های استخراج بررسی شده‌اند؟
+- آیا اختلاف‌های گزارش اولیه شناسایی شده‌اند؟
+- آیا تکنولوژی پروژه تعیین شده است؟
+- آیا دلیل انتخاب تکنولوژی مستند شده است؟
+- آیا ترتیب دقیق تمام سکشن‌ها حفظ شده است؟
+- آیا هر ۲۰ کامپوننت گزارش‌شده بررسی شده‌اند؟
+- آیا هر هفت نوع کارت محصول معماری مستقل دارند؟
+- آیا تمام ۱۷ اسلایدر شناسایی شده‌اند؟
+- آیا معماری ریسپانسیو کامل است؟
+- آیا هدر موبایل و دسکتاپ مستقل بررسی شده‌اند؟
+- آیا فونت اصلی حفظ شده است؟
+- آیا سیستم رنگ‌بندی تعریف شده است؟
+- آیا سیستم فاصله‌گذاری مطابق استخراج است؟
+- آیا معماری Assetها مشخص شده است؟
+- آیا قراردادهای داده طراحی شده‌اند؟
+- آیا اتصال آینده به Backend در نظر گرفته شده است؟
+- آیا تمام تعاملات تأییدشده معماری دارند؟
+- آیا محدودیت‌های استوری و Backend مشخص شده‌اند؟
+- آیا نقشه اجرایی مرحله سوم کامل است؟
+- آیا معماری تست بصری آماده است؟
+- آیا تمام تصمیم‌ها دارای شواهد هستند؟
+- آیا فایل‌های اصلی استخراج دست‌نخورده باقی مانده‌اند؟
+- آیا هیچ طراحی مجددی انجام نشده است؟
+
+برای هر مورد یکی از وضعیت‌های زیر را ثبت کن:
+
+- VERIFIED
+- PARTIALLY VERIFIED
+- UNAVAILABLE
+- NOT APPLICABLE
+
+برای آمادگی مرحله بعد نیز یکی از وضعیت‌های زیر را اعلام کن:
+
+- READY FOR IMPLEMENTATION
+- READY WITH DOCUMENTED LIMITATIONS
+- BLOCKED
+
+اگر محدودیتی وجود دارد که بر تطابق بصری یا رفتاری اثر اساسی می‌گذارد، آن را پنهان نکن.
+
+## 32. IMPLEMENTATION HANDOFF
+
+فایل IMPLEMENTATION_HANDOFF.md باید مرجع اصلی ایجنت در مرحله سوم باشد.
+
+این فایل باید شامل موارد زیر باشد:
+
+1. تکنولوژی نهایی انتخاب‌شده
+2. دلایل انتخاب تکنولوژی
+3. معماری پروژه
+4. ساختار پوشه‌ها
+5. ترتیب کامل صفحه اصلی
+6. فهرست تمام کامپوننت‌ها
+7. معماری هر کامپوننت
+8. قوانین دقیق Layout
+9. Design Tokens
+10. سیستم تایپوگرافی
+11. سیستم رنگ‌بندی
+12. معماری کارت محصولات
+13. تنظیمات تمام اسلایدرها
+14. معماری هدر
+15. معماری فوتر
+16. معماری موبایل
+17. Breakpointها
+18. قراردادهای داده
+19. مدیریت منابع گرافیکی
+20. مدیریت تعاملات
+21. معماری تست
+22. معیارهای پذیرش
+23. ترتیب دقیق پیاده‌سازی
+24. محدودیت‌ها
+25. ریسک‌ها
+26. مسیر فایل‌های مرجع
+27. مواردی که نیازمند تصمیم کارفرما هستند
+
+ایجنت مرحله سوم باید بتواند با مطالعه این فایل و مراجعه به منابع مرتبط، پیاده‌سازی را آغاز کند.
+
+فایل نباید شامل توصیه‌های کلی و غیرقابل اجرا باشد.
+
+هر بخش باید دارای اطلاعات عملیاتی، مشخصات فنی و ارجاع به شواهد واقعی باشد.
+
+## 33. FINAL REPORT REQUIREMENTS
+
+در پایان این مرحله، یک گزارش فارسی جامع ارائه کن.
+
+گزارش باید شامل موارد زیر باشد:
+
+- خلاصه بررسی خروجی‌های مرحله اول
+- اختلاف‌های شناسایی‌شده در اطلاعات استخراج
+- نتیجه رفع اختلاف‌ها
+- تکنولوژی انتخاب‌شده
+- دلیل انتخاب تکنولوژی
+- معماری کلی پروژه
+- معماری کامپوننت‌ها
+- معماری هفت نوع کارت محصول
+- معماری تمام اسلایدرها
+- معماری Layout
+- معماری ریسپانسیو
+- سیستم طراحی
+- معماری داده‌ها
+- آمادگی برای اتصال آینده به Backend
+- معماری تست
+- معیارهای تطابق بصری
+- نقشه اجرایی پیاده‌سازی
+- ریسک‌ها
+- محدودیت‌ها
+- فایل‌های تولیدشده
+- وضعیت آمادگی برای مرحله سوم
+
+گزارش باید دقیق، مستند و قابل استفاده باشد.
+
+از توضیحات عمومی، توصیه‌های غیرعملیاتی و تکرار مطالب بدون ارزش مهندسی خودداری کن.
+
+## 34. FINAL EXECUTION DIRECTIVE
+
+اکنون مرحله دوم پروژه را آغاز کن.
+
+ابتدا تمام فایل‌های استخراج‌شده مرحله اول را بررسی و اعتبارسنجی کن.
+
+سپس اختلاف‌ها و اطلاعات ناقص را شناسایی کن.
+
+پس از آن بهترین تکنولوژی را انتخاب کن و معماری کامل پروژه را بر اساس شواهد واقعی طراحی کن.
+
+تمام فایل‌ها، مستندات، قراردادهای داده، ماتریس‌ها و نقشه اجرایی تعریف‌شده را واقعاً تولید کن.
+
+صرفاً درباره معماری توضیح نده؛ خروجی‌های معماری قابل استفاده ایجاد کن.
+
+هنوز وارد پیاده‌سازی نهایی Front-End نشو.
+
+هیچ بخش از طراحی سایت مرجع را تغییر نده.
+
+هیچ بخش جدیدی ایجاد نکن.
+
+هیچ کامپوننتی را حذف نکن.
+
+هیچ داده‌ای را حدس نزن.
+
+هیچ خروجی ساختگی ارائه نکن.
+
+این پروژه باید از نظر معماری داخلی حرفه‌ای، توسعه‌پذیر و قابل نگهداری باشد و از نظر خروجی بصری برای بازسازی Pixel-Perfect سایت مرجع آماده شود.
+
+هدف نهایی این مرحله:
+
+**A production-grade engineering blueprint for an evidence-based, pixel-perfect reconstruction of the complete VimaShop homepage.**
+
+Final Principles:
+
+**No Guesswork.**
+
+**No Redesign.**
+
+**No Visual Simplification.**
+
+**No Fake Data.**
+
+**No Unverified Implementation.**
+
+**Engineering Excellence.**
+
+**Complete Visual Fidelity.**

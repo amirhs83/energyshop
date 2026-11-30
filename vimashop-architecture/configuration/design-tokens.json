@@ -1,0 +1,46 @@
+{
+  "$schema-note": "Design tokens استخراج‌شده — منبع: design-system/*.json + computed-styles-key-elements.json",
+  "colors": {
+    "primary": "rgb(0,96,255)", "primaryRgb": "0,96,255",
+    "secondary": "rgb(248,162,3)", "secondaryRgb": "248,162,3",
+    "bodyBg": "rgb(242,245,252)", "ink": "rgb(33,37,41)", "inkStrong": "#1c1c25",
+    "muted": "rgb(110,119,133)", "card": "rgb(255,255,255)",
+    "amazingCardBgSample": "rgb(232,236,240)",
+    "priceOld": "#c4cbd6", "more": "#3ecaf6", "discountRed": "#fa4248",
+    "footerLink": "rgb(22,27,61)", "searchBg": "rgb(235,238,243)", "searchInk": "rgb(116,119,124)",
+    "linkHover": "rgb(10,88,202)", "bottomNavInk": "#999999"
+  },
+  "typography": {
+    "fontFamily": ["IRANYekanX", "tahoma"],
+    "weights": [300, 400, 500, 700, 900],
+    "renderedScale": { "40": 1, "20.8": 1, "18": 1, "17": 3, "16": 23, "15": 56, "14": 749, "13": 218, "12": 170, "11.52": 22, "11.2": 12, "11": 104, "10.88": 10, "10.4": 8, "12.8": 10, "14.4": 4, "13.6": 1, "10": 2, "8": 14 },
+    "weightCounts": { "400": 815, "700": 282, "500": 224, "300": 48, "600": 14, "800": 11, "900": 11, "100": 4 },
+    "keyRules": {
+      "body": "16px/400/24px",
+      "h1h2": "40px/500/48px mb8 (visually hidden)",
+      "h3": "14px/400/24px mt10 mb8 minH46",
+      "p": "13px/400/26px justify rgb(110,119,133)",
+      "productTitle": "13px/500/21.6px maxH46",
+      "amazingTitle": "14px/400/24px",
+      "singleTitle": "14px/400/24px maxH55 centered",
+      "smartTitle": "15px/700/22.5px",
+      "storyTitle": "13px/400/15px",
+      "button": "14px/700/21px ls-.5",
+      "footerLink": "14px/400/21px",
+      "searchInput": "16px/500/24px ls-.5"
+    },
+    "letterSpacing": { "lts-05": "-0.5px", "lts-1": "-0.5px", "lts-2": "-2px" }
+  },
+  "spacing": {
+    "containerPaddingDesktopMobile": 12, "containerPaddingTablet": 27.2,
+    "containerMaxWidth": 1450, "desktopMarginAt1920": 235, "footerInner": 1426,
+    "sectionMargins": { "default": 25, "heroBottom": 25, "banner2thBottom": 20, "smart": [20, 20], "timed": [20, 35], "blog": [20, 20], "brands": [20, 25] },
+    "footer": { "marginTop": 30, "marginBottom": 15, "linkGap": 16 },
+    "productCard": { "marginTop": 10, "marginBottom": 30 },
+    "sliderGaps": { "categories": 15, "smart": 18, "related580757": 3, "related672837": 15, "related487291": 22, "blog": 17, "amazing": 0, "brands": 0 }
+  },
+  "radii": { "search": 15, "button": 14, "amazingCard": 20, "amazingBadge": "12px 12px 12px 4px", "singleCard": 30, "singleBadge": "0 25px 25px", "storyCard": 10, "smListImage": 20, "smartImage": 15, "relatedImage": 15, "columnImage": 15, "dropdownMobile": 18, "amazingController": 18, "badge": 7, "more": 10, "bottomNavLi": 17, "bottomNavActive": 8, "footerLink": 22, "swiperController": 8 },
+  "shadows": { "shadow1": "0 3px 5px rgba(0,0,0,0.03)", "bottomNav": "0 8px 32px #1f29370f, 0 2px 8px #ffffff59, inset 0 1px #ffffffe6", "activeLabel": "0 5px 5px rgba(var(--primary-rgb),.4)", "bootstrap": "0 .5rem 1rem rgba(0,0,0,.15)" },
+  "zIndex": { "sliderContainer": 1, "header": 10, "dropdown": 1000, "bottomNav": 1000, "floatingSupport": 9999, "storyOverlay": 10000 },
+  "animations": { "floatingSupport": ["supportPulse 2.8s infinite ease-out", "supportGlow 3s infinite ease-in-out", "pulseRing 2s infinite ease-out", "iconGentle 3s infinite ease-in-out"], "circleLoop": "0.7s ease-in-out infinite", "transitions": { "search": "box-shadow 0.3s", "button": "0.2s ease-in-out", "more": "all .3s ease" } }
+}

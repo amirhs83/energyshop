@@ -1,0 +1,20 @@
+{
+  "$schema-note": "مانیفست معماری فاز ۲ — فهرست کامل خروجی‌ها",
+  "phase": "02 — Engineering Architecture & Implementation Blueprint",
+  "generatedAt": "2026-11-30",
+  "sourceExtraction": { "path": "vimashop-extraction/", "files": 305, "integrity": "read-only — هیچ فایلی تغییر نکرد" },
+  "project": "VimaShop Homepage Pixel-Perfect Reconstruction",
+  "techStack": { "framework": "Next.js 16 App Router + TypeScript 5", "styling": "Tailwind CSS 4 tokens", "slider": "Swiper 11", "icons": "RemixIcon (font files)", "font": "IRANYekanX (300/400/500/700/900)" },
+  "outputs": {
+    "root": ["README.md", "ARCHITECTURE_REPORT.md", "EXTRACTION_AUDIT.md", "TECH_STACK_DECISION.md", "HOMEPAGE_ARCHITECTURE.md", "COMPONENT_ARCHITECTURE.md", "DESIGN_SYSTEM_ARCHITECTURE.md", "PRODUCT_CARD_ARCHITECTURE.md", "HEADER_ARCHITECTURE.md", "SLIDER_ARCHITECTURE.md", "RESPONSIVE_ARCHITECTURE.md", "ASSET_ARCHITECTURE.md", "DATA_ARCHITECTURE.md", "INTERACTION_ARCHITECTURE.md", "SEO_ARCHITECTURE.md", "PERFORMANCE_ARCHITECTURE.md", "TESTING_STRATEGY.md", "VISUAL_REGRESSION_PLAN.md", "IMPLEMENTATION_BLUEPRINT.md", "RISK_REGISTER.md", "LIMITATIONS.md", "VALIDATION_REPORT.md", "IMPLEMENTATION_HANDOFF.md", "architecture-manifest.json"],
+    "componentContracts": ["component-map.json (C01-C20)", "section-map.json (20 blocks + y/h)", "dependency-map.json", "product-card-variants.json (V1-V7)"],
+    "configuration": ["design-tokens.json", "breakpoints.json", "responsive-matrix.json (13 VP)", "slider-configurations.json (17 instances)", "homepage-layout.json"],
+    "dataContracts": ["product.schema.json", "category.schema.json", "banner.schema.json", "brand.schema.json", "navigation.schema.json", "homepage.schema.json"],
+    "traceability": ["evidence-map.json (24 REQ)", "screenshot-map.json (49 generated)", "measurement-map.json (26 files generated)", "asset-map.json (88 generated)"],
+    "testing": ["visual-test-matrix.json (21 comparisons)", "responsive-test-matrix.json (13 VP + 30 overflow widths)", "interaction-test-matrix.json (I01-I08)", "acceptance-criteria.json"],
+    "supplementalExtraction": ["stories-dedup.json (14 unique)", "slider-viewport-matrix.json (17x22 effective SPV)", "product-placement-map.json (30 products)", "README.md (derivation policy)"]
+  },
+  "nonGeneratedFiles": { "reason": "بدون فایل خالی/ساختگی — همه فایل‌های جدول MASTER PROMPT §29 با محتوای واقعی تولید شدند؛ فایل حذف‌شده: هیچ" },
+  "readiness": "READY WITH DOCUMENTED LIMITATIONS",
+  "keyFacts": { "sections": 20, "components": 20, "sliders": 17, "cardVariants": 7, "uniqueProducts": 30, "uniqueStories": 14, "assets": 88, "fonts": 22, "screenshots": 49, "viewports": 13, "breakpointSwitch": 768, "pageHeight1920": 6725, "pageHeight390": 10035 }
+}

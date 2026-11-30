@@ -1,0 +1,34 @@
+{
+  "$schema-note": "ترتیب کامل سکشن‌های صفحه اصلی — منبع: measurements/desktop/desktop-1920x1080-measurements.json + top-level-structure.json",
+  "referenceViewport": "1920x1080",
+  "pageHeight": 6725,
+  "shell": [
+    { "id": "HEADER-01", "component": "C01", "order": 1, "y": 0, "height": 66.7, "referenceClass": ".top-banner-section" },
+    { "id": "HEADER-02", "component": "C02", "order": 2, "y": 66.7, "height": 121, "referenceClass": ".page-header" },
+    { "id": "FOOTER", "component": "C18", "order": 20, "y": 6180.6, "height": 529.8, "referenceClass": "footer.ft-footer", "margins": { "top": 30, "bottom": 15 } }
+  ],
+  "sections": [
+    { "id": "S00", "order": 0, "name": "استوری‌ها", "component": "C04", "y": 211.7, "height": 125.5, "marginTop": 0, "marginBottom": 0, "container": "1450/12", "mobileHeight390": 108 },
+    { "id": "S01", "order": 1, "name": "بنر اصلی و پیشنهادات لحظه‌ای", "component": "C05", "y": 353.2, "height": 301.7, "marginTop": 0, "marginBottom": 25, "container": "1450/12", "mobileHeight390": 430.2 },
+    { "id": "S02", "order": 2, "name": "دو بنر میانی", "component": "C07", "y": 679.8, "height": 232.8, "marginTop": 0, "marginBottom": 20, "container": "1450/12", "mobileHeight390": 247 },
+    { "id": "S03", "order": 3, "name": "پیشنهاد شگفت‌انگیز اول", "component": "C09", "y": 932.6, "height": 358, "marginTop": 0, "marginBottom": 25, "container": "full-bleed-wrapper", "mobileHeight390": 412, "instanceId": "component-938815" },
+    { "id": "S04", "order": 4, "name": "دسته‌بندی لوازم مصرفی خودرو", "component": "C08", "y": 1315.6, "height": 201.1, "marginTop": 0, "marginBottom": 25, "container": "1450/12", "mobileHeight390": 146.4 },
+    { "id": "S05", "order": 5, "name": "گرید محصولات ساده اول", "component": "C11", "y": 1541.7, "height": 386.5, "marginTop": 0, "marginBottom": 25, "container": "1450/12", "mobileHeight390": 397, "instanceTitle": "روغن موتور" },
+    { "id": "S06", "order": 6, "name": "بنر میانی تک", "component": "C12", "y": 1953.2, "height": 98.7, "marginTop": 0, "marginBottom": 25, "container": "1450/12", "mobileHeight390": 80.4 },
+    { "id": "S07", "order": 7, "name": "محصولات هوشمند", "component": "C13", "y": 2076.9, "height": 549.7, "marginTop": 20, "marginBottom": 20, "container": "full-bleed-wrapper", "mobileHeight390": 533.7, "instanceId": "component-588972" },
+    { "id": "S08", "order": 8, "name": "پیشنهادات لحظه‌ای تایمردار", "component": "C06", "y": 2646.5, "height": 287.1, "marginTop": 20, "marginBottom": 35, "container": "1450/12", "mobileHeight390": 241.1, "instanceId": "component-487291" },
+    { "id": "S09", "order": 9, "name": "ستون‌های محصول اول", "component": "C15", "y": 2968.7, "height": 464, "marginTop": 0, "marginBottom": 25, "container": "1450/12", "mobileHeight390": 1653, "instanceId": "component-402538", "instanceTitle": "محبوب ترین محصولات" },
+    { "id": "S10", "order": 10, "name": "پیشنهاد شگفت‌انگیز دوم", "component": "C09", "y": 3457.7, "height": 358, "marginTop": 0, "marginBottom": 25, "container": "full-bleed-wrapper", "mobileHeight390": 412, "instanceId": "component-439282" },
+    { "id": "S11", "order": 11, "name": "اسلایدر تک‌محصولی", "component": "C14", "y": 3840.7, "height": 451, "marginTop": 0, "marginBottom": 25, "container": "1450/12", "mobileHeight390": 392, "instanceTitle": "لوازم مکانیکی" },
+    { "id": "S12", "order": 12, "name": "ستون‌های محصول دوم", "component": "C15", "y": 4316.7, "height": 464, "marginTop": 0, "marginBottom": 25, "container": "1450/12", "mobileHeight390": 1653, "instanceId": "component-673187", "instanceTitle": "پربازدید ترین محصولات" },
+    { "id": "S13", "order": 13, "name": "پیشنهاد شگفت‌انگیز سوم", "component": "C09", "y": 4805.7, "height": 358, "marginTop": 0, "marginBottom": 25, "container": "full-bleed-wrapper", "mobileHeight390": 412, "instanceId": "component-515656" },
+    { "id": "S14", "order": 14, "name": "گرید محصولات ساده دوم", "component": "C11", "y": 5188.7, "height": 386.5, "marginTop": 0, "marginBottom": 25, "container": "1450/12", "mobileHeight390": 397, "instanceTitle": "هدلایت" },
+    { "id": "S15", "order": 15, "name": "مقالات وبلاگ", "component": "C16", "y": 5600.2, "height": 283.5, "marginTop": 20, "marginBottom": 20, "container": "full-bleed-wrapper", "mobileHeight390": 283.5 },
+    { "id": "S16", "order": 16, "name": "برندها", "component": "C17", "y": 5903.7, "height": 222, "marginTop": 20, "marginBottom": 25, "container": "1450/12", "mobileHeight390": 222 }
+  ],
+  "floating": [
+    { "id": "FLOAT-SUPPORT", "component": "C20", "fixed": true, "zIndex": 9999 },
+    { "id": "BOTTOM-NAV", "component": "C19", "fixed": "bottom", "zIndex": 1000, "visibleMaxWidth": 767 }
+  ],
+  "viewportHeights": { "360x800": 9926, "375x812": 9948, "390x844": 10035, "414x896": 10062, "430x932": 10091, "440x956": 10114, "768x1024": 8077, "834x1194": 8091, "1024x768": 6572, "1280x800": 6618, "1366x768": 6658, "1440x900": 6692, "1920x1080": 6725 }
+}

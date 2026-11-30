@@ -1,0 +1,11 @@
+{
+  "$schema-note": "معیارهای نهایی پذیرش مرحله پیاده‌سازی",
+  "geometry": { "fixedElementsTolerance": 1, "secondaryElementsTolerance": 2, "unit": "CSS px" },
+  "exact": ["رنگ‌های ثابت", "font-family", "font-weight", "font-size", "تعداد ستون‌ها", "تعداد اسلایدها", "ترتیب ۲۰ بلوک صفحه", "visibility per breakpoint", "تصاویر (منبع اصلی یکسان)"],
+  "zero": ["اسکرول افقی ناخواسته", "خطای کنسول", "خطای hydration"],
+  "counts": { "products": 30, "categories": 10, "banners": 6, "brands": 12, "stories": 14, "blogs": 9, "sliders": 17, "sections": 20, "cardVariants": 7, "assets": 88, "fonts": 22 },
+  "keyDims": { "containerAt1920": "1450x(padding 12, margin 235)", "headerRootDesktop": 187.7, "headerRootMobile390": 142.8, "footerHeight": 529.8, "bottomNav": 71.5, "floatingDesktop": "58x58", "floatingMobile": "55x55", "pageHeight1920": 6725, "pageHeight390": 10035 },
+  "performance": { "CLS": "<0.1 (هدف؛ بدون حذف محتوا)", "console": "صفر", "lazyImages": "مطابق مرجع" },
+  "dataIntegrity": ["قیمت‌ها عیناً snapshot (لاتین+کاما)", "«استعلام موجودی» حفظ", "بدون داده ساختگی", "validate script pass"],
+  "handoffGate": "IMPLEMENTATION_HANDOFF.md §۶ چک‌لیست کامل باید PASS شود"
+}

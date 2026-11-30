@@ -1,0 +1,14 @@
+{
+  "$schema-note": "ماتریس تست تعاملات — منبع behavior/interactions.json I01–I08",
+  "interactions": [
+    { "id": "INT-01", "name": "منوی موبایل", "trigger": "click hamburger 40x40", "steps": ["click", "assert dropdown 160x257.5 r18 translateY(42) زیر دکمه", "assert بدون overlay و بدون scroll-lock", "click outside → close", "Escape → close"], "viewport": "390", "evidence": "mobile-navigation-panel.json + screenshots/interactions/mobile-390x844-navigation-open.png" },
+    { "id": "INT-02", "name": "hover کارت", "trigger": "hover .related-product-container .card", "steps": ["hover", "assert title color → #3ecaf6", "assert سایه (مقایسه چشمی با screenshot)", "assert بدون تغییر geometry"], "viewport": "1920", "evidence": "screenshots/components/desktop-product-card-hover.png" },
+    { "id": "INT-03", "name": "autoplay اسلایدرها", "trigger": "mount", "steps": ["freeze-free wait", "assert advance per delay (3000 stories/7000 hero/8000/10000/15000)", "assert disableOnInteraction=false: کلیک روی اسلاید autoplay ادامه"], "viewport": "1920", "evidence": "sliders.json" },
+    { "id": "INT-04", "name": "آرشیو محصولات", "trigger": "click دکمه", "steps": ["click", "assert navigation (نه dropdown) به مسیر آرشیو"], "viewport": "1920", "evidence": "interactions.json#I04 + archive-products-button.json" },
+    { "id": "INT-05", "name": "اسکرول", "trigger": "scroll 900", "steps": ["scroll", "assert header y=-900 (static)", "assert floating support still visible"], "viewport": "1920", "evidence": "sticky-step900.json" },
+    { "id": "INT-06", "name": "آیکون تم", "trigger": "click ri-moon-line", "steps": ["assert آیکون حاضر", "assert بدنه light (بدون سوییچ پالت dark — Unverified)"], "viewport": "1920", "evidence": "interactions.json#I06" },
+    { "id": "INT-07", "name": "drag/swipe", "trigger": "pointer drag روی اسلایدرها", "steps": ["assert drag در loop=true instanceها", "assert grabCursor فقط SLD-10", "assert RTL direction (راست→چپ)"], "viewport": "390+1920", "evidence": "rtl-analysis.json firstCardX=1874.2" },
+    { "id": "INT-08", "name": "تایمرها", "trigger": "mount", "steps": ["assert ۴ خانه با اعداد لاتین", "assert decrement 1s", "assert مقایسه با mask"], "viewport": "1920", "evidence": "interactions.json#I08 + DOM countdown-timer" }
+  ],
+  "forbiddenImplementations": ["story modal", "sticky header", "drawer", "autocomplete", "dark palette"]
+}

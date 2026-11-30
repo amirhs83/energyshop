@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "homepage.schema.json",
+  "title": "HomepageDocument — سند تجمیعی provider صفحه اصلی",
+  "type": "object",
+  "required": ["products", "categories", "banners", "brands", "stories", "blogs", "nav", "footerLinks", "sections", "sliders", "footer"],
+  "properties": {
+    "products": { "type": "array", "minItems": 30, "maxItems": 30, "$ref": "product.schema.json", "description": "۳۰ محصول یکتا" },
+    "categories": { "type": "array", "minItems": 10, "maxItems": 10, "$ref": "category.schema.json" },
+    "banners": { "type": "array", "minItems": 6, "maxItems": 6, "$ref": "banner.schema.json" },
+    "brands": { "type": "array", "minItems": 12, "maxItems": 12, "$ref": "brand.schema.json" },
+    "stories": { "type": "array", "minItems": 14, "maxItems": 14, "description": "Dedupe‌شده از ۲۸ رکورد snapshot (۱۴ یکتا)" },
+    "blogs": { "type": "array", "minItems": 9, "maxItems": 9 },
+    "nav": { "$ref": "navigation.schema.json", "description": "از behavior/navigation.json + DOM (snapshot.nav خالی بود)" },
+    "footerLinks": { "type": "array", "minItems": 15, "items": { "type": "object", "required": ["text", "href"], "properties": { "text": { "type": "string" }, "href": { "type": "string" } } }, "x-actualSamples": [{ "text": "0211234567", "href": "tel:0211234567" }, { "text": "صفحه نخست", "href": "/" }, { "text": "مجله", "href": "/blog" }, { "text": "فروشنده شوید", "href": "/auth/seller/register" }, { "text": "قوانین و شرایط", "href": "/page/terms" }, { "text": "راهنمای فروشندگان", "href": "/page/seller-guide" }, { "text": "پنل فروشندگان", "href": "/seller/dashboard" }, { "text": "تماس با ما", "href": "/form/contact-us" }, { "text": "راهنمای خرید فروشگاه", "href": "/salam" }] },
+    "sections": { "type": "array", "minItems": 20, "description": "H01+H02+S00..S16+FOOTER — match component-contracts/section-map.json" },
+    "sliders": { "type": "array", "minItems": 17, "maxItems": 17, "$ref": "slider-configurations.json#instances" },
+    "footer": { "type": "object", "required": ["columns", "newsletter", "trustBadges", "social", "copyright"], "properties": { "columns": { "const": 5 }, "newsletter": { "type": "object", "properties": { "inputName": { "const": "email_or_phone" }, "placeholder": { "const": "ایمیل یا شماره همراه" }, "submitLabel": { "const": "عضویت" }, "icon": { "const": "ri-arrow-left-s-line" } } }, "trustBadges": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "string", "enum": ["/img/temp/01.png", "/img/temp/02.png", "/img/temp/03.png"] }, "note": "alt «نماد مجوز»، 70x70" }, "social": { "type": "array", "minItems": 4, "maxItems": 4, "items": { "type": "object", "required": ["icon", "href"], "properties": { "icon": { "type": "string" }, "href": { "type": "string" }, "target": { "const": "_blank" }, "rel": { "const": "noopener" } } }, "x-actual": [{ "icon": "ri-instagram-line", "href": "https://instagram.com/vimashop" }, { "icon": "ri-send-plane-2-line", "href": "https://telegram.org/vimashop" }, { "icon": "ri-twitter-x-line", "href": "https://x.com/vimashop" }, { "icon": "ri-facebook-line", "href": "https://facebook.com/vimashop" }] }, "copyright": { "const": "تمامی حقوق برای ویماشاپ محفوظ است - توسعه توسط ویماشاپ" }, "address": { "const": "ارومیه خیابان رسالت مجتمع عرشیا واحد 119 اداری" }, "hours": { "const": "روز های شنبه تا چهارشنبه از ساعت 8 الی 17 و روز پنجشنبه ساعت 8 الی 12" } } }
+  },
+  "x-counts": { "products": 30, "categories": 10, "banners": 6, "brands": 12, "stories": 14, "blogs": 9, "footerLinks": 15, "sections": 20, "sliders": 17 },
+  "x-source": ["vimashop-extraction/data/homepage-snapshot.json", "vimashop-extraction/data/homepage-inventory.json", "vimashop-extraction/behavior/sliders.json"]
+}

@@ -1,0 +1,51 @@
+{
+  "project": "VimaShop Reconstruction — Stage 3 Complete Front-End Implementation",
+  "generatedAt": "2026-11-30",
+  "reference": "https://car.vimascript.ir/",
+  "stack": {
+    "nextjs": "16.1.1",
+    "react": "19",
+    "typescript": "5 strict",
+    "tailwind": "4 (theme+utilities only, no preflight)",
+    "swiper": "11.2.10",
+    "remixicon": "4.9.1 (local font)",
+    "font": "IRANYekanX local woff2/woff"
+  },
+  "routes": {
+    "/": "homepage (single user-visible route)"
+  },
+  "counts": {
+    "sections": 17,
+    "cardVariants": 7,
+    "sliderInstances": "13 visible + 2 in search dropdown (SLD-03 skipped, documented)",
+    "uniqueStories": 14,
+    "categories": 10,
+    "brands": 12,
+    "blogArticles": 12,
+    "dataFiles": [
+      "src/data/reference-data.json",
+      "src/data/homepage.ts"
+    ]
+  },
+  "evidenceChain": {
+    "extraction": "vimashop-extraction/ (read-only, untouched)",
+    "architecture": "vimashop-architecture/ (read-only, untouched)",
+    "implementation": "vimashop-implementation/",
+    "sourceOfData": "src/data/reference-data.json ← scripts/extract-data.ts ← vimashop-extraction/source/dom-sections/*.html"
+  },
+  "reports": [
+    "IMPLEMENTATION_REPORT.md",
+    "IMPLEMENTATION_COVERAGE.json",
+    "COMPONENT_STATUS.json",
+    "BUILD_REPORT.md",
+    "VISUAL_VALIDATION.md",
+    "RESPONSIVE_VALIDATION.md",
+    "INTERACTION_VALIDATION.md",
+    "ASSET_VALIDATION.json",
+    "KNOWN_LIMITATIONS.md",
+    "REMAINING_ISSUES.md",
+    "NEXT_PHASE_HANDOFF.md"
+  ],
+  "screenshots": "screenshots/{desktop,mobile,tablet,first-fold,interactions}",
+  "finalStatus": "IMPLEMENTATION COMPLETE WITH DOCUMENTED LIMITATIONS — READY FOR ADVANCED VISUAL QA (Phase 4)"
+}

@@ -1,0 +1,834 @@
+{
+  "$schema-note": "ماتریس slidesPerView مؤثر هر اسلایدر در هر عرض — derived از behavior/sliders.json#libraryParams.breakpoints",
+  "derivedFrom": "vimashop-extraction/behavior/sliders.json",
+  "viewports": [
+    360,
+    375,
+    390,
+    414,
+    430,
+    440,
+    500,
+    576,
+    600,
+    700,
+    768,
+    834,
+    900,
+    992,
+    1024,
+    1100,
+    1200,
+    1280,
+    1366,
+    1440,
+    1600,
+    1920
+  ],
+  "sliders": [
+    {
+      "index": 0,
+      "ref": "swiper swiper-history-product-list swiper-initialized swiper",
+      "slides": 6,
+      "breakpoints": null,
+      "effectiveSpv": {
+        "360": null,
+        "375": null,
+        "390": null,
+        "414": null,
+        "430": null,
+        "440": null,
+        "500": null,
+        "576": null,
+        "600": null,
+        "700": null,
+        "768": null,
+        "834": null,
+        "900": null,
+        "992": null,
+        "1024": null,
+        "1100": null,
+        "1200": null,
+        "1280": null,
+        "1366": null,
+        "1440": null,
+        "1600": null,
+        "1920": null
+      }
+    },
+    {
+      "index": 1,
+      "ref": "swiper swiper-history-product-list swiper-initialized swiper",
+      "slides": 6,
+      "breakpoints": null,
+      "effectiveSpv": {
+        "360": null,
+        "375": null,
+        "390": null,
+        "414": null,
+        "430": null,
+        "440": null,
+        "500": null,
+        "576": null,
+        "600": null,
+        "700": null,
+        "768": null,
+        "834": null,
+        "900": null,
+        "992": null,
+        "1024": null,
+        "1100": null,
+        "1200": null,
+        "1280": null,
+        "1366": null,
+        "1440": null,
+        "1600": null,
+        "1920": null
+      }
+    },
+    {
+      "index": 2,
+      "ref": "swiper swiper-stories-slider swiper-stories-slider-JxSgQp1Qt",
+      "slides": 14,
+      "breakpoints": {
+        "120": {
+          "slidesPerView": 3,
+          "spaceBetween": 0
+        },
+        "350": {
+          "slidesPerView": 4,
+          "spaceBetween": 0
+        },
+        "480": {
+          "slidesPerView": 5,
+          "spaceBetween": 0
+        },
+        "610": {
+          "slidesPerView": 6,
+          "spaceBetween": 0
+        },
+        "768": {
+          "slidesPerView": 7,
+          "spaceBetween": 0
+        },
+        "992": {
+          "slidesPerView": 9,
+          "spaceBetween": 0
+        },
+        "1100": {
+          "slidesPerView": 11,
+          "spaceBetween": 0
+        },
+        "1200": {
+          "slidesPerView": 12,
+          "spaceBetween": 0
+        },
+        "1300": {
+          "slidesPerView": 13,
+          "spaceBetween": 0
+        }
+      },
+      "effectiveSpv": {
+        "360": 4,
+        "375": 4,
+        "390": 4,
+        "414": 4,
+        "430": 4,
+        "440": 4,
+        "500": 5,
+        "576": 5,
+        "600": 5,
+        "700": 6,
+        "768": 7,
+        "834": 7,
+        "900": 7,
+        "992": 9,
+        "1024": 9,
+        "1100": 11,
+        "1200": 12,
+        "1280": 12,
+        "1366": 13,
+        "1440": 13,
+        "1600": 13,
+        "1920": 13
+      }
+    },
+    {
+      "index": 3,
+      "ref": "swiper swiper-stories-slider swiper-story-slider-JxSgQp1Qt8 ",
+      "slides": 14,
+      "breakpoints": null,
+      "effectiveSpv": {
+        "360": null,
+        "375": null,
+        "390": null,
+        "414": null,
+        "430": null,
+        "440": null,
+        "500": null,
+        "576": null,
+        "600": null,
+        "700": null,
+        "768": null,
+        "834": null,
+        "900": null,
+        "992": null,
+        "1024": null,
+        "1100": null,
+        "1200": null,
+        "1280": null,
+        "1366": null,
+        "1440": null,
+        "1600": null,
+        "1920": null
+      }
+    },
+    {
+      "index": 4,
+      "ref": "col-lg-8 swiper-container mb-3 mb-lg-0",
+      "slides": 3,
+      "breakpoints": null,
+      "effectiveSpv": {
+        "360": null,
+        "375": null,
+        "390": null,
+        "414": null,
+        "430": null,
+        "440": null,
+        "500": null,
+        "576": null,
+        "600": null,
+        "700": null,
+        "768": null,
+        "834": null,
+        "900": null,
+        "992": null,
+        "1024": null,
+        "1100": null,
+        "1200": null,
+        "1280": null,
+        "1366": null,
+        "1440": null,
+        "1600": null,
+        "1920": null
+      }
+    },
+    {
+      "index": 5,
+      "ref": "swiper swiper-main-slider swiper-main-slider-type-3 swiper-m",
+      "slides": 3,
+      "breakpoints": null,
+      "effectiveSpv": {
+        "360": null,
+        "375": null,
+        "390": null,
+        "414": null,
+        "430": null,
+        "440": null,
+        "500": null,
+        "576": null,
+        "600": null,
+        "700": null,
+        "768": null,
+        "834": null,
+        "900": null,
+        "992": null,
+        "1024": null,
+        "1100": null,
+        "1200": null,
+        "1280": null,
+        "1366": null,
+        "1440": null,
+        "1600": null,
+        "1920": null
+      }
+    },
+    {
+      "index": 6,
+      "ref": "swiper swiper-amazing-product-slider swiper-amazing-product-",
+      "slides": 10,
+      "breakpoints": {
+        "120": {
+          "slidesPerView": 1,
+          "spaceBetween": 0
+        },
+        "360": {
+          "slidesPerView": 2,
+          "spaceBetween": 0
+        },
+        "530": {
+          "slidesPerView": 3,
+          "spaceBetween": 0
+        },
+        "768": {
+          "slidesPerView": 4,
+          "spaceBetween": 0
+        },
+        "992": {
+          "slidesPerView": 5,
+          "spaceBetween": 0
+        },
+        "1250": {
+          "slidesPerView": 6,
+          "spaceBetween": 0
+        }
+      },
+      "effectiveSpv": {
+        "360": 2,
+        "375": 2,
+        "390": 2,
+        "414": 2,
+        "430": 2,
+        "440": 2,
+        "500": 2,
+        "576": 3,
+        "600": 3,
+        "700": 3,
+        "768": 4,
+        "834": 4,
+        "900": 4,
+        "992": 5,
+        "1024": 5,
+        "1100": 5,
+        "1200": 5,
+        "1280": 6,
+        "1366": 6,
+        "1440": 6,
+        "1600": 6,
+        "1920": 6
+      }
+    },
+    {
+      "index": 7,
+      "ref": "swiper swiper-categories-slider swiper-categories-slider-710",
+      "slides": 10,
+      "breakpoints": {
+        "120": {
+          "slidesPerView": 2,
+          "spaceBetween": 5
+        },
+        "320": {
+          "slidesPerView": 4,
+          "spaceBetween": 8
+        },
+        "540": {
+          "slidesPerView": 5,
+          "spaceBetween": 10
+        },
+        "768": {
+          "slidesPerView": 6,
+          "spaceBetween": 10
+        },
+        "992": {
+          "slidesPerView": 7,
+          "spaceBetween": 15
+        },
+        "1200": {
+          "slidesPerView": 9,
+          "spaceBetween": 15
+        },
+        "1250": {
+          "slidesPerView": 10,
+          "spaceBetween": 15
+        }
+      },
+      "effectiveSpv": {
+        "360": 4,
+        "375": 4,
+        "390": 4,
+        "414": 4,
+        "430": 4,
+        "440": 4,
+        "500": 4,
+        "576": 5,
+        "600": 5,
+        "700": 5,
+        "768": 6,
+        "834": 6,
+        "900": 6,
+        "992": 7,
+        "1024": 7,
+        "1100": 7,
+        "1200": 9,
+        "1280": 10,
+        "1366": 10,
+        "1440": 10,
+        "1600": 10,
+        "1920": 10
+      }
+    },
+    {
+      "index": 8,
+      "ref": "swiper swiper-related-product-slider swiper-related-product-",
+      "slides": 8,
+      "breakpoints": {
+        "120": {
+          "slidesPerView": 1,
+          "spaceBetween": 1
+        },
+        "360": {
+          "slidesPerView": 2,
+          "spaceBetween": 3
+        },
+        "600": {
+          "slidesPerView": 3,
+          "spaceBetween": 3
+        },
+        "768": {
+          "slidesPerView": 4,
+          "spaceBetween": 3
+        },
+        "992": {
+          "slidesPerView": 5,
+          "spaceBetween": 3
+        },
+        "1205": {
+          "slidesPerView": 6,
+          "spaceBetween": 3
+        }
+      },
+      "effectiveSpv": {
+        "360": 2,
+        "375": 2,
+        "390": 2,
+        "414": 2,
+        "430": 2,
+        "440": 2,
+        "500": 2,
+        "576": 2,
+        "600": 3,
+        "700": 3,
+        "768": 4,
+        "834": 4,
+        "900": 4,
+        "992": 5,
+        "1024": 5,
+        "1100": 5,
+        "1200": 5,
+        "1280": 6,
+        "1366": 6,
+        "1440": 6,
+        "1600": 6,
+        "1920": 6
+      }
+    },
+    {
+      "index": 9,
+      "ref": "swiper swiper-smart-product-slider swiper-smart-product-slid",
+      "slides": 4,
+      "breakpoints": {
+        "120": {
+          "slidesPerView": 1,
+          "spaceBetween": 15
+        },
+        "600": {
+          "slidesPerView": 1,
+          "spaceBetween": 15
+        },
+        "768": {
+          "slidesPerView": 2,
+          "spaceBetween": 15
+        },
+        "992": {
+          "slidesPerView": 3,
+          "spaceBetween": 18
+        }
+      },
+      "effectiveSpv": {
+        "360": 1,
+        "375": 1,
+        "390": 1,
+        "414": 1,
+        "430": 1,
+        "440": 1,
+        "500": 1,
+        "576": 1,
+        "600": 1,
+        "700": 1,
+        "768": 2,
+        "834": 2,
+        "900": 2,
+        "992": 3,
+        "1024": 3,
+        "1100": 3,
+        "1200": 3,
+        "1280": 3,
+        "1366": 3,
+        "1440": 3,
+        "1600": 3,
+        "1920": 3
+      }
+    },
+    {
+      "index": 10,
+      "ref": "swiper swiper-related-product-slider-487291 swiper-initializ",
+      "slides": 12,
+      "breakpoints": {
+        "120": {
+          "slidesPerView": 2.5,
+          "spaceBetween": 8
+        },
+        "340": {
+          "slidesPerView": 3.5,
+          "spaceBetween": 8
+        },
+        "576": {
+          "slidesPerView": 4.5,
+          "spaceBetween": 12
+        },
+        "768": {
+          "slidesPerView": 5.5,
+          "spaceBetween": 16
+        },
+        "992": {
+          "slidesPerView": 7.5,
+          "spaceBetween": 18
+        },
+        "1200": {
+          "slidesPerView": 9.5,
+          "spaceBetween": 22
+        }
+      },
+      "effectiveSpv": {
+        "360": 3.5,
+        "375": 3.5,
+        "390": 3.5,
+        "414": 3.5,
+        "430": 3.5,
+        "440": 3.5,
+        "500": 3.5,
+        "576": 4.5,
+        "600": 4.5,
+        "700": 4.5,
+        "768": 5.5,
+        "834": 5.5,
+        "900": 5.5,
+        "992": 7.5,
+        "1024": 7.5,
+        "1100": 7.5,
+        "1200": 9.5,
+        "1280": 9.5,
+        "1366": 9.5,
+        "1440": 9.5,
+        "1600": 9.5,
+        "1920": 9.5
+      }
+    },
+    {
+      "index": 11,
+      "ref": "swiper swiper-amazing-product-slider swiper-amazing-product-",
+      "slides": 8,
+      "breakpoints": {
+        "120": {
+          "slidesPerView": 1,
+          "spaceBetween": 0
+        },
+        "360": {
+          "slidesPerView": 2,
+          "spaceBetween": 0
+        },
+        "530": {
+          "slidesPerView": 3,
+          "spaceBetween": 0
+        },
+        "768": {
+          "slidesPerView": 4,
+          "spaceBetween": 0
+        },
+        "992": {
+          "slidesPerView": 5,
+          "spaceBetween": 0
+        },
+        "1250": {
+          "slidesPerView": 6,
+          "spaceBetween": 0
+        }
+      },
+      "effectiveSpv": {
+        "360": 2,
+        "375": 2,
+        "390": 2,
+        "414": 2,
+        "430": 2,
+        "440": 2,
+        "500": 2,
+        "576": 3,
+        "600": 3,
+        "700": 3,
+        "768": 4,
+        "834": 4,
+        "900": 4,
+        "992": 5,
+        "1024": 5,
+        "1100": 5,
+        "1200": 5,
+        "1280": 6,
+        "1366": 6,
+        "1440": 6,
+        "1600": 6,
+        "1920": 6
+      }
+    },
+    {
+      "index": 12,
+      "ref": "swiper swiper-related-product-slider swiper-related-product-",
+      "slides": 9,
+      "breakpoints": {
+        "120": {
+          "slidesPerView": 1,
+          "spaceBetween": 1
+        },
+        "350": {
+          "slidesPerView": 2,
+          "spaceBetween": 5
+        },
+        "550": {
+          "slidesPerView": 2,
+          "spaceBetween": 5
+        },
+        "768": {
+          "slidesPerView": 3,
+          "spaceBetween": 5
+        },
+        "992": {
+          "slidesPerView": 4,
+          "spaceBetween": 10
+        },
+        "1205": {
+          "slidesPerView": 5,
+          "spaceBetween": 15
+        }
+      },
+      "effectiveSpv": {
+        "360": 2,
+        "375": 2,
+        "390": 2,
+        "414": 2,
+        "430": 2,
+        "440": 2,
+        "500": 2,
+        "576": 2,
+        "600": 2,
+        "700": 2,
+        "768": 3,
+        "834": 3,
+        "900": 3,
+        "992": 4,
+        "1024": 4,
+        "1100": 4,
+        "1200": 4,
+        "1280": 5,
+        "1366": 5,
+        "1440": 5,
+        "1600": 5,
+        "1920": 5
+      }
+    },
+    {
+      "index": 13,
+      "ref": "swiper swiper-amazing-product-slider swiper-amazing-product-",
+      "slides": 10,
+      "breakpoints": {
+        "120": {
+          "slidesPerView": 1,
+          "spaceBetween": 0
+        },
+        "360": {
+          "slidesPerView": 2,
+          "spaceBetween": 0
+        },
+        "530": {
+          "slidesPerView": 3,
+          "spaceBetween": 0
+        },
+        "768": {
+          "slidesPerView": 4,
+          "spaceBetween": 0
+        },
+        "992": {
+          "slidesPerView": 5,
+          "spaceBetween": 0
+        },
+        "1250": {
+          "slidesPerView": 6,
+          "spaceBetween": 0
+        }
+      },
+      "effectiveSpv": {
+        "360": 2,
+        "375": 2,
+        "390": 2,
+        "414": 2,
+        "430": 2,
+        "440": 2,
+        "500": 2,
+        "576": 3,
+        "600": 3,
+        "700": 3,
+        "768": 4,
+        "834": 4,
+        "900": 4,
+        "992": 5,
+        "1024": 5,
+        "1100": 5,
+        "1200": 5,
+        "1280": 6,
+        "1366": 6,
+        "1440": 6,
+        "1600": 6,
+        "1920": 6
+      }
+    },
+    {
+      "index": 14,
+      "ref": "swiper swiper-related-product-slider swiper-related-product-",
+      "slides": 7,
+      "breakpoints": {
+        "120": {
+          "slidesPerView": 1,
+          "spaceBetween": 1
+        },
+        "360": {
+          "slidesPerView": 2,
+          "spaceBetween": 3
+        },
+        "600": {
+          "slidesPerView": 3,
+          "spaceBetween": 3
+        },
+        "768": {
+          "slidesPerView": 4,
+          "spaceBetween": 3
+        },
+        "992": {
+          "slidesPerView": 5,
+          "spaceBetween": 3
+        },
+        "1205": {
+          "slidesPerView": 6,
+          "spaceBetween": 3
+        }
+      },
+      "effectiveSpv": {
+        "360": 2,
+        "375": 2,
+        "390": 2,
+        "414": 2,
+        "430": 2,
+        "440": 2,
+        "500": 2,
+        "576": 2,
+        "600": 3,
+        "700": 3,
+        "768": 4,
+        "834": 4,
+        "900": 4,
+        "992": 5,
+        "1024": 5,
+        "1100": 5,
+        "1200": 5,
+        "1280": 6,
+        "1366": 6,
+        "1440": 6,
+        "1600": 6,
+        "1920": 6
+      }
+    },
+    {
+      "index": 15,
+      "ref": "swiper swiper-normal-article-slider-819899 swiper-initialize",
+      "slides": 12,
+      "breakpoints": {
+        "120": {
+          "slidesPerView": 1,
+          "spaceBetween": 15
+        },
+        "600": {
+          "slidesPerView": 2,
+          "spaceBetween": 15
+        },
+        "768": {
+          "slidesPerView": 3,
+          "spaceBetween": 16
+        },
+        "992": {
+          "slidesPerView": 4,
+          "spaceBetween": 17
+        }
+      },
+      "effectiveSpv": {
+        "360": 1,
+        "375": 1,
+        "390": 1,
+        "414": 1,
+        "430": 1,
+        "440": 1,
+        "500": 1,
+        "576": 1,
+        "600": 2,
+        "700": 2,
+        "768": 3,
+        "834": 3,
+        "900": 3,
+        "992": 4,
+        "1024": 4,
+        "1100": 4,
+        "1200": 4,
+        "1280": 4,
+        "1366": 4,
+        "1440": 4,
+        "1600": 4,
+        "1920": 4
+      }
+    },
+    {
+      "index": 16,
+      "ref": "swiper swiper-brands-slider swiper-brands-slider-202563 swip",
+      "slides": 12,
+      "breakpoints": {
+        "120": {
+          "slidesPerView": 2
+        },
+        "320": {
+          "slidesPerView": 3
+        },
+        "540": {
+          "slidesPerView": 4
+        },
+        "768": {
+          "slidesPerView": 5
+        },
+        "992": {
+          "slidesPerView": 6
+        },
+        "1200": {
+          "slidesPerView": 7
+        }
+      },
+      "effectiveSpv": {
+        "360": 3,
+        "375": 3,
+        "390": 3,
+        "414": 3,
+        "430": 3,
+        "440": 3,
+        "500": 3,
+        "576": 4,
+        "600": 4,
+        "700": 4,
+        "768": 5,
+        "834": 5,
+        "900": 5,
+        "992": 6,
+        "1024": 6,
+        "1100": 6,
+        "1200": 7,
+        "1280": 7,
+        "1366": 7,
+        "1440": 7,
+        "1600": 7,
+        "1920": 7
+      }
+    }
+  ]
+}
