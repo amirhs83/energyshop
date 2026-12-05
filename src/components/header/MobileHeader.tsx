@@ -8,7 +8,7 @@
  */
 
 import { useEffect, useRef, useState } from "react";
-import { homepage } from "@/data/homepage";
+import LogoLockup from "@/components/common/LogoLockup";
 import SearchBox from "./SearchBox";
 
 export default function MobileHeader() {
@@ -69,8 +69,8 @@ export default function MobileHeader() {
               </ul>
             ) : null}
           </div>
-          <a className="logo" href="/" aria-label="فروشگاه تجهیزات انرژی">
-            <img src={homepage.logo} alt="فروشگاه تجهیزات انرژی" />
+          <a className="logo" href="/" aria-label="جنرال انرژی">
+            <LogoLockup />
           </a>
         </div>
         <div className="d-flex user-helpers">

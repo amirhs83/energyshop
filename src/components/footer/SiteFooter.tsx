@@ -6,6 +6,7 @@
  */
 
 import { homepage } from "@/data/homepage";
+import LogoLockup from "@/components/common/LogoLockup";
 
 export default function SiteFooter() {
   const { about, address, slogan, phone, columns, badges, socials } = homepage.footer;
@@ -29,8 +30,8 @@ export default function SiteFooter() {
           <div className="ft-head">
             <span className="ft-halo" />
             <div className="ft-brand">
-              <a className="ft-logo" href="/">
-                <img src={homepage.logo} alt="فروشگاه تجهیزات انرژی" />
+              <a className="ft-logo" href="/" aria-label="جنرال انرژی">
+                <LogoLockup />
               </a>
               <span className="divider" />
               <span className="ft-slogan">{slogan}</span>
@@ -43,7 +44,7 @@ export default function SiteFooter() {
             <div className="col-12 col-lg-3">
               <div className="ft-title">
                 <i className="ri-information-line" />
-                <span>فروشگاه تجهیزات انرژی</span>
+                <span>جنرال انرژی</span>
               </div>
               <p className="ft-about ft-about--clamp">{about}</p>
               <button type="button" className="ft-toggle">
@@ -113,7 +114,7 @@ export default function SiteFooter() {
 
           <div className="ft-bottom">
             <span className="copyright ft-copy lts-05">
-              تمامی حقوق برای فروشگاه تجهیزات انرژی محفوظ است - توسعه
+              تمامی حقوق برای جنرال انرژی محفوظ است - توسعه
             </span>
             <ul className="ft-social">
               {socials.map((s) => (

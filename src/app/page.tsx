@@ -38,7 +38,7 @@ export default function HomePage() {
         <SiteHeader />
 
         <div className="page-content">
-          <h1 className="d-none">خرید تجهیزات انرژی از فروشگاه تجهیزات انرژی</h1>
+          <h1 className="d-none">خرید تجهیزات انرژی از جنرال انرژی | General Energy</h1>
 
           {/* S00 */}
           <StoriesCarousel />

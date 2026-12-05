@@ -117,5 +117,87 @@ img {
   border: 0;
 }
 
+/* =====================================================================
+   General Energy logo lockup — transparent mark + bilingual wordmark.
+   The mark PNG has no background so it takes the header background
+   color in both light and dark modes. Selectors outrank the vendor
+   `.logo span` rule (0-1-1) by using two classes.
+   ===================================================================== */
+/* Two-class selectors outrank vendor `.logo{display:block}` (0-1-0) */
+.logo-container .logo,
+.page-header-responsive .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo .ge-lockup,
+.ft-logo .ge-lockup {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 3px;
+  line-height: 1;
+  user-select: none;
+}
+
+.logo .ge-lockup__fa,
+.ft-logo .ge-lockup__fa {
+  font-size: 21px;
+  font-weight: 800;
+  color: var(--primary);
+  white-space: nowrap;
+}
+
+.logo .ge-lockup__en,
+.ft-logo .ge-lockup__en {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  color: var(--secondary);
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  white-space: nowrap;
+}
+
+/* Mobile header — tighter lockup for narrow viewports */
+.page-header-responsive .logo {
+  gap: 7px;
+}
+
+.page-header-responsive .logo .ge-lockup__fa {
+  font-size: 15px;
+}
+
+.page-header-responsive .logo .ge-lockup__en {
+  font-size: 8.5px;
+  letter-spacing: 0.16em;
+}
+
+/* Footer lockup — mark renders 40px there */
+.ft-head .ft-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ft-logo .ge-lockup__fa {
+  font-size: 19px;
+}
+
+.ft-logo .ge-lockup__en {
+  font-size: 9px;
+}
+
+/* Dark mode: invert wordmark colors for contrast (mark stays brand navy) */
+#dark .logo .ge-lockup__fa,
+#dark .ft-logo .ge-lockup__fa {
+  color: #fff;
+}
+
+#dark .logo .ge-lockup__en,
+#dark .ft-logo .ge-lockup__en {
+  color: #9fd0dd;
+}
+
 /* Support message pill: styles come from the extracted main-layout.css
    (.support-message with --sm-bg variables) — no local overrides needed. */

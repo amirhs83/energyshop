@@ -2,9 +2,9 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "فروشگاه تجهیزات انرژی",
+  title: "جنرال انرژی | General Energy",
   description:
-    "خرید تجهیزات خورشیدی، برق اضطراری، گرمایش و سرمایش، پمپ و ابزار دقیق برای کاربرد خانگی، تجاری و صنعتی از فروشگاه تجهیزات انرژی",
+    "خرید تجهیزات خورشیدی، برق اضطراری، گرمایش و سرمایش، پمپ و ابزار دقیق برای کاربرد خانگی، تجاری و صنعتی از جنرال انرژی (General Energy)",
   robots: { index: false, follow: false },
   icons: {
     icon: [
