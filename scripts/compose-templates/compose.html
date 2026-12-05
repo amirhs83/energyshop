@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: "IRANYekanX"; src: url("/fonts/IRANYekanX-Bold-B3EUfDkF.woff2") format("woff2"); font-weight: 700; }
+  @font-face { font-family: "IRANYekanX"; src: url("/fonts/IRANYekanX-Medium-sNcE5o7O.woff2") format("woff2"); font-weight: 500; }
+  @font-face { font-family: remixicon; src: url("/fonts/remixicon-BVOYbT3K.woff2") format("woff2"); font-display: swap; }
+  [class^="ri-"] { font-family: remixicon !important; font-style: normal; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: "IRANYekanX", tahoma; background: #fff; overflow: hidden; }
+  #stage { position: relative; overflow: hidden; }
+
+  /* logo: 660x200 (2x of 330x100 frame) */
+  .c-logo { width: 660px; height: 200px; background: #fff; display: flex; align-items: center; justify-content: center; gap: 22px; direction: rtl; }
+  .c-logo img { width: 150px; height: 150px; }
+  .c-logo .t { color: #293A65; line-height: 1.25; }
+  .c-logo .t b { display: block; font-size: 52px; font-weight: 700; letter-spacing: 0; }
+  .c-logo .t span { display: block; font-size: 30px; font-weight: 500; color: #3F6687; letter-spacing: 1px; }
+
+  /* campaign desktop strip 1440x50 */
+  .c-cd { width: 1440px; height: 50px; background: linear-gradient(270deg, #0B3335, #173841 55%, #1d4652); display: flex; align-items: center; justify-content: center; gap: 10px; color: #fff; direction: rtl; }
+  .c-cd b { font-size: 23px; font-weight: 700; }
+  .c-cd .ri-arrow-left-circle-line { font-size: 22px; color: #A7D1DD; }
+
+  /* campaign mobile strip 1440x103 */
+  .c-cm { width: 1440px; height: 103px; background: linear-gradient(270deg, #0B3335, #173841 55%, #1d4652); display: flex; align-items: center; justify-content: center; gap: 14px; color: #fff; direction: rtl; }
+  .c-cm b { font-size: 44px; font-weight: 700; }
+  .c-cm .ri-arrow-left-circle-line { font-size: 38px; color: #A7D1DD; }
+
+  /* single banner desktop 1440x99 — line-art style, title right, art left */
+  .c-sd { width: 1440px; height: 99px; background: linear-gradient(270deg, #FFFFFF 30%, #EAF1F6); display: flex; align-items: center; direction: rtl; position: relative; }
+  .c-sd .txt { position: absolute; right: 56px; top: 50%; transform: translateY(-50%); color: #293A65; }
+  .c-sd .txt b { font-size: 38px; font-weight: 700; display: block; }
+  .c-sd .txt span { font-size: 20px; font-weight: 500; color: #3F6687; }
+  .c-sd svg { position: absolute; left: 30px; bottom: 0; height: 99px; }
+
+  /* single banner mobile 1200x258 (ratio 800:172) */
+  .c-sm { width: 1200px; height: 258px; background: linear-gradient(270deg, #FFFFFF 26%, #EAF1F6); direction: rtl; position: relative; }
+  .c-sm .txt { position: absolute; right: 40px; top: 40px; color: #293A65; }
+  .c-sm .txt b { font-size: 56px; font-weight: 700; display: block; }
+  .c-sm .txt span { font-size: 30px; font-weight: 500; color: #3F6687; }
+  .c-sm svg { position: absolute; left: 20px; bottom: 0; height: 230px; }
+
+  /* controller mini-banners 520x280 (2x of 260x140) */
+  .c-ctl { width: 520px; height: 280px; background: linear-gradient(215deg, #293A65 0%, #3F6687 78%, #4d7ba1 100%); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; direction: rtl; position: relative; }
+  .c-ctl b { font-size: 44px; font-weight: 700; text-align: center; padding: 0 24px; }
+  .c-ctl span { font-size: 22px; font-weight: 500; color: #A7D1DD; letter-spacing: 1px; }
+  .c-ctl .ri-flashlight-fill { position: absolute; top: 18px; right: 20px; font-size: 26px; color: rgba(167,209,221,.55); }
+  .c-ctl::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 10px; background: rgba(167,209,221,.28); }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script>
+  const params = new URLSearchParams(location.search);
+  const c = params.get("c") || "logo";
+  const stage = document.getElementById("stage");
+
+  const lineArt = `
+  <svg viewBox="0 0 560 99" fill="none">
+    <g stroke="#3F6687" stroke-width="2" opacity="0.5">
+      <rect x="150" y="22" width="118" height="52" rx="3"/>
+      <path d="M150 35 H268 M150 48 H268 M150 61 H268 M150 74 H268"/>
+      <path d="M168 22 V74 M186 22 V74 M204 22 V74 M222 22 V74 M240 22 V74"/>
+      <rect x="20" y="78" width="520" height="6" rx="3"/>
+      <path d="M40 78 V56 M64 78 V56"/>
+      <rect x="30" y="50" width="44" height="10" rx="5"/>
+      <path d="M300 40 h120 M300 40 l-10 -8 M300 40 l-10 8" stroke-width="2.4"/>
+      <circle cx="436" cy="40" r="9"/>
+      <path d="M436 49 V60 M436 60 h56 a8 8 0 0 1 8 8 v10" stroke-width="2.4"/>
+      <rect x="330" y="84" width="30" height="15" rx="3"/>
+    </g>
+    <g stroke="#293A65" stroke-width="2" opacity="0.75">
+      <path d="M497 30 l14 24 h-10 l8 16 -20 -26 h10 z" fill="#3F6687" stroke="none"/>
+    </g>
+  </svg>`;
+
+  const map = {
+    logo: { cls: "c-logo", html: `
+      <img src="/assets/energy/ge-mark.svg" alt="">
+      <div class="t"><b>فروشگاه تجهیزات</b><b>انرژی</b><span>EnergyShop</span></div>` },
+    cd: { cls: "c-cd", html: `<b>تجهیزات برق اضطراری را ببینید</b><i class="ri-arrow-left-circle-line"></i>` },
+    cm: { cls: "c-cm", html: `<b>تجهیزات برق اضطراری را ببینید</b><i class="ri-arrow-left-circle-line"></i>` },
+    sd: { cls: "c-sd", html: `<div class="txt"><b>تجهیزات نصب خورشیدی</b><span>از ریل و کلمپ تا کابل و کانکتور</span></div>${lineArt}` },
+    sm: { cls: "c-sm", html: `<div class="txt"><b>تجهیزات نصب خورشیدی</b><span>از ریل و کلمپ تا کابل و کانکتور</span></div>${lineArt}` },
+    ctl1: { cls: "c-ctl", html: `<i class="ri-flashlight-fill"></i><b>منتخب‌های خورشیدی</b><span>از پنل تا تجهیزات نصب</span>` },
+    ctl2: { cls: "c-ctl", html: `<i class="ri-flashlight-fill"></i><b>گرمایش و سرمایش</b><span>هیت‌پمپ و فن‌کویل</span>` },
+    ctl3: { cls: "c-ctl", html: `<i class="ri-flashlight-fill"></i><b>پمپ و آبرسانی</b><span>سطحی، شناور و کنترل فشار</span>` },
+  };
+
+  const item = map[c];
+  stage.className = item.cls;
+  stage.innerHTML = item.html;
+</script>
+</body>
+</html>

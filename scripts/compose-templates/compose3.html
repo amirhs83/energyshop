@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: "IRANYekanX"; src: url("/fonts/IRANYekanX-Bold-B3EUfDkF.woff2") format("woff2"); font-weight: 700; }
+  @font-face { font-family: "IRANYekanX"; src: url("/fonts/IRANYekanX-Medium-sNcE5o7O.woff2") format("woff2"); font-weight: 500; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: "IRANYekanX", tahoma; overflow: hidden; }
+  /* hero composition 1440x300 — subject crop placed inside the bg-cover safe
+     zone (x 262..1178 desktop / 178..1262 mobile), title in the right half. */
+  .c-hero { width: 1440px; height: 300px; position: relative; direction: rtl; background: linear-gradient(105deg, #21345e 0%, #293A65 40%, #12224b 100%); }
+  .c-hero .subject { position: absolute; left: 310px; top: 50%; transform: translateY(-50%); height: 288px; width: auto; }
+  .c-hero .blend { position: absolute; left: 560px; top: 0; width: 380px; height: 100%; background: linear-gradient(90deg, rgba(18,34,75,0) 0%, rgba(18,34,75,.55) 45%, rgba(18,34,75,1) 100%); }
+  .c-hero .txt { position: absolute; right: 190px; top: 50%; transform: translateY(-50%); text-align: center; color: #fff; width: 480px; }
+  .c-hero .txt b { display: block; font-size: 52px; font-weight: 700; text-shadow: 0 2px 14px rgba(5,12,30,.6); }
+  .c-hero .txt span { display: block; font-size: 24px; font-weight: 500; margin-top: 7px; color: #DCEAF4; text-shadow: 0 1px 8px rgba(5,12,30,.5); }
+  .c-hero .txt .cta { display: inline-block; margin-top: 15px; background: #fff; color: #293A65; font-size: 21px; font-weight: 700; padding: 7px 24px; border-radius: 999px; }
+</style>
+</head>
+<body>
+<div id="stage" class="c-hero"></div>
+<script>
+  const params = new URLSearchParams(location.search);
+  const c = params.get("c") || "hero1";
+  const src = {
+    hero1: "/assets/_post/plate-hero1-solar-left.png",
+    hero2: "/assets/_post/plate-hero2-backup-left.png",
+    hero3: "/assets/_post/plate-hero3-climate-left.png",
+  };
+  const copy = {
+    hero1: { t: "تجهیزات برق خورشیدی", s: "از پنل و اینورتر تا تجهیزات نصب", cta: "مشاهده محصولات" },
+    hero2: { t: "برق پشتیبان", s: "از موتور برق و UPS تا دیزل‌ژنراتور", cta: "مشاهده محصولات" },
+    hero3: { t: "گرمایش و سرمایش", s: "از هیت‌پمپ تا فن‌کویل", cta: "مشاهده محصولات" },
+  };
+  const cc = copy[c];
+  document.getElementById("stage").innerHTML = `
+    <img class="subject" src="${src[c]}" alt="">
+    <div class="blend"></div>
+    <div class="txt"><b>${cc.t}</b><span>${cc.s}</span><span class="cta">${cc.cta}</span></div>`;
+</script>
+</body>
+</html>

@@ -2,10 +2,16 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "فروشگاه اینترنتی ویماشاپ",
+  title: "فروشگاه تجهیزات انرژی",
   description:
-    "خرید انواع لوازم یدکی، لوازم مصرفی و لوازم جانبی خودرو با بهترین قیمت از فروشگاه اینترنتی ویماشاپ",
+    "خرید تجهیزات خورشیدی، برق اضطراری، گرمایش و سرمایش، پمپ و ابزار دقیق برای کاربرد خانگی، تجاری و صنعتی از فروشگاه تجهیزات انرژی",
   robots: { index: false, follow: false },
+  icons: {
+    icon: [
+      { url: "/assets/energy/ge-mark.svg", type: "image/svg+xml" },
+      { url: "/assets/energy/favicon-32.png", sizes: "32x32", type: "image/png" },
+    ],
+  },
 };
 
 export const viewport: Viewport = {

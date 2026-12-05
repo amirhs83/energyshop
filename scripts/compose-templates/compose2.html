@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: "IRANYekanX"; src: url("/fonts/IRANYekanX-Bold-B3EUfDkF.woff2") format("woff2"); font-weight: 700; }
+  @font-face { font-family: "IRANYekanX"; src: url("/fonts/IRANYekanX-Medium-sNcE5o7O.woff2") format("woff2"); font-weight: 500; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: "IRANYekanX", tahoma; overflow: hidden; }
+  #stage { position: relative; overflow: hidden; direction: rtl; }
+
+  /* hero composition 1440x300 (reference slide file ratio 2880x600) */
+  .c-hero { width: 1440px; height: 300px; }
+  .c-hero .bg { position: absolute; inset: 0; background-size: cover; background-position: 50% 50%; }
+  .c-hero .ovl { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(16,33,71,.18) 0%, rgba(16,33,71,0) 45%, rgba(16,33,71,.42) 100%); }
+  .c-hero .txt { position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); text-align: center; color: #fff; width: 760px; }
+  .c-hero .txt b { display: block; font-size: 54px; font-weight: 700; text-shadow: 0 2px 14px rgba(16,33,71,.55); }
+  .c-hero .txt span { display: block; font-size: 25px; font-weight: 500; margin-top: 8px; color: #DCEAF4; text-shadow: 0 1px 8px rgba(16,33,71,.5); }
+  .c-hero .txt .cta { display: inline-block; margin-top: 16px; background: #fff; color: #293A65; font-size: 22px; font-weight: 700; padding: 8px 26px; border-radius: 999px; }
+
+  /* double banner composition 1024x340 (reference 1024x340) */
+  .c-double { width: 1024px; height: 340px; }
+  .c-double .bg { position: absolute; inset: 0; background-size: cover; background-position: 50% 50%; }
+  .c-double .ovl { position: absolute; inset: 0; background: linear-gradient(270deg, rgba(16,33,71,.38) 0%, rgba(16,33,71,0) 55%); }
+  .c-double .txt { position: absolute; right: 44px; top: 64px; text-align: right; color: #fff; }
+  .c-double .txt b { display: block; font-size: 56px; font-weight: 700; text-shadow: 0 2px 14px rgba(16,33,71,.55); }
+  .c-double .txt .cta { display: inline-block; margin-top: 14px; background: #fff; color: #293A65; font-size: 24px; font-weight: 700; padding: 9px 28px; border-radius: 999px; }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script>
+  const params = new URLSearchParams(location.search);
+  const c = params.get("c") || "hero1";
+  const stage = document.getElementById("stage");
+  const src = {
+    hero1: "/assets/_post/banner-hero1-solar.png",
+    hero2: "/assets/_post/banner-hero2-backup.png",
+    hero3: "/assets/_post/banner-hero3-climate.png",
+    double1: "/assets/_post/banner-double1-generator-v2.png",
+    double2: "/assets/_post/banner-double2-pump.png",
+  };
+  const copy = {
+    hero1: { t: "تجهیزات برق خورشیدی", s: "از پنل و اینورتر تا تجهیزات نصب", cta: "مشاهده محصولات" },
+    hero2: { t: "برق پشتیبان", s: "از موتور برق و UPS تا دیزل‌ژنراتور", cta: "مشاهده محصولات" },
+    hero3: { t: "گرمایش و سرمایش", s: "از هیت‌پمپ تا فن‌کویل", cta: "مشاهده محصولات" },
+    double1: { t: "برق اضطراری", s: "", cta: "مشاهده تجهیزات" },
+    double2: { t: "پمپاژ خورشیدی", s: "", cta: "مشاهده تجهیزات" },
+  };
+  const kind = c.startsWith("hero") ? "hero" : "double";
+  const cc = copy[c];
+  stage.className = "c-" + kind;
+  stage.innerHTML = `
+    <div class="bg" style="background-image:url('${src[c]}')"></div>
+    <div class="ovl"></div>
+    <div class="txt"><b>${cc.t}</b>${cc.s ? `<span>${cc.s}</span>` : ""}<span class="cta">${cc.cta}</span></div>`;
+</script>
+</body>
+</html>

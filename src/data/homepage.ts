@@ -1,15 +1,19 @@
 /**
- * VimaShop homepage data provider.
+ * EnergyShop homepage data provider.
  *
  * Data flow (per DATA_ARCHITECTURE):
- *   Snapshot (reference-data.json — extracted from Stage-1 DOM evidence)
+ *   Energy dataset (energy-data.json — rebrand content, same contract)
  *     → this provider (normalized typed models)
  *     → UI components
+ *
+ * The original Stage-1 snapshot stays untouched at reference-data.json
+ * (archival). Rerunning data extraction only rewrites the snapshot and
+ * never the energy dataset.
  *
  * Future backend swap point: replace these static imports with an
  * API adapter returning the same typed models.
  */
-import reference from "./reference-data.json";
+import reference from "./energy-data.json";
 import type {
   AmazingOffersData,
   Banner,

@@ -1,0 +1,3912 @@
+{
+  "campaign": {
+    "desktop": {
+      "image": "/assets/energy/campaign-desktop.webp",
+      "alt": "نوار کمپین: تجهیزات برق اضطراری را ببینید",
+      "href": "#component-402538"
+    },
+    "mobile": {
+      "image": "/assets/energy/campaign-mobile.webp",
+      "alt": "نوار کمپین موبایل: تجهیزات برق اضطراری را ببینید",
+      "href": "#component-402538"
+    }
+  },
+  "logo": "/assets/energy/logo.webp",
+  "stories": [
+    {
+      "text": "پنل خورشیدی",
+      "image": "/assets/energy/story-panel.webp",
+      "href": null
+    },
+    {
+      "text": "اینورتر خورشیدی",
+      "image": "/assets/energy/story-inverter.webp",
+      "href": null
+    },
+    {
+      "text": "باتری ذخیره‌ساز",
+      "image": "/assets/energy/story-battery.webp",
+      "href": null
+    },
+    {
+      "text": "UPS و برق اضطراری",
+      "image": "/assets/energy/story-ups.webp",
+      "href": null
+    },
+    {
+      "text": "موتور برق",
+      "image": "/assets/energy/story-portable-generator.webp",
+      "href": null
+    },
+    {
+      "text": "دیزل‌ژنراتور",
+      "image": "/assets/energy/story-diesel-genset.webp",
+      "href": null
+    },
+    {
+      "text": "پمپ آب",
+      "image": "/assets/energy/story-water-pump.webp",
+      "href": null
+    },
+    {
+      "text": "هیت‌پمپ",
+      "image": "/assets/energy/story-heat-pump.webp",
+      "href": null
+    },
+    {
+      "text": "تهویه صنعتی",
+      "image": "/assets/energy/story-ventilation.webp",
+      "href": null
+    },
+    {
+      "text": "پایش مصرف",
+      "image": "/assets/energy/story-energy-monitor.webp",
+      "href": null
+    },
+    {
+      "text": "برق صنعتی",
+      "image": "/assets/energy/story-industrial-power.webp",
+      "href": null
+    },
+    {
+      "text": "نفت و گاز",
+      "image": "/assets/energy/story-oil-gas.webp",
+      "href": null
+    },
+    {
+      "text": "توربین بادی",
+      "image": "/assets/energy/story-wind-turbine.webp",
+      "href": null
+    },
+    {
+      "text": "متعلقات نصب",
+      "image": "/assets/energy/story-install-kit.webp",
+      "href": null
+    }
+  ],
+  "heroSlides": [
+    {
+      "image": "/assets/energy/banner-hero1-solar.webp",
+      "alt": "بنر تجهیزات برق خورشیدی",
+      "href": "#component-938815"
+    },
+    {
+      "image": "/assets/energy/banner-hero2-backup.webp",
+      "alt": "بنر برق پشتیبان و تجهیزات اضطراری",
+      "href": "#component-402538"
+    },
+    {
+      "image": "/assets/energy/banner-hero3-climate.webp",
+      "alt": "بنر گرمایش و سرمایش",
+      "href": "#component-439282"
+    }
+  ],
+  "instantOffers": [
+    {
+      "title": "کانکتور MC4 بسته دو عددی",
+      "url": null,
+      "image": "/assets/energy/p-connector-mc4.webp",
+      "prices": [
+        {
+          "cls": "product-price-now lts-05",
+          "text": "850,000"
+        }
+      ],
+      "discountText": null,
+      "discountCls": null,
+      "rating": null,
+      "colors": [],
+      "specialBadge": false,
+      "countdown": false,
+      "variant": "V6"
+    },
+    {
+      "title": "کلمپ میان‌کلمپ پنل آلومینیومی",
+      "url": null,
+      "image": "/assets/energy/p-mounting-rail.webp",
+      "prices": [],
+      "discountText": null,
+      "discountCls": null,
+      "rating": null,
+      "colors": [],
+      "specialBadge": false,
+      "countdown": false,
+      "variant": "V6"
+    },
+    {
+      "title": "فیوز DC استوانه‌ای 15 آمپر 1000 ولت",
+      "url": null,
+      "image": "/assets/energy/p-fuse-cartridge.webp",
+      "prices": [],
+      "discountText": null,
+      "discountCls": null,
+      "rating": null,
+      "colors": [],
+      "specialBadge": false,
+      "countdown": false,
+      "variant": "V6"
+    },
+    {
+      "title": "کابل خورشیدی DC سطح مقطع 6 میلی‌متر",
+      "url": null,
+      "image": "/assets/energy/p-cable-solar-6mm.webp",
+      "prices": [],
+      "discountText": null,
+      "discountCls": null,
+      "rating": null,
+      "colors": [],
+      "specialBadge": false,
+      "countdown": false,
+      "variant": "V6"
+    },
+    {
+      "title": "کنتور انرژی تک‌فاز ریل DIN",
+      "url": null,
+      "image": "/assets/energy/p-meter-1ph.webp",
+      "prices": [],
+      "discountText": null,
+      "discountCls": null,
+      "rating": null,
+      "colors": [],
+      "specialBadge": false,
+      "countdown": false,
+      "variant": "V6"
+    }
+  ],
+  "instantOffersHeader": {
+    "title": "پیشنهادات لحظه‌ای",
+    "subtitle": "لوازم کوچک نصب و اندازه‌گیری",
+    "moreHref": "#component-487291"
+  },
+  "doubleBanners": [
+    {
+      "image": "/assets/energy/banner-double1-generator.webp",
+      "alt": "بنر برق اضطراری",
+      "href": "#component-402538"
+    },
+    {
+      "image": "/assets/energy/banner-double2-pump.webp",
+      "alt": "بنر پمپاژ خورشیدی",
+      "href": "#component-515656"
+    }
+  ],
+  "amazing1": {
+    "sectionId": "S03",
+    "containerId": "component-938815",
+    "sliderRef": "938815",
+    "controllerImage": "/assets/energy/controller-1.webp",
+    "controllerAlt": "بنر منتخب‌های خورشیدی",
+    "label": "منتخب‌های خورشیدی",
+    "viewAllHref": null,
+    "bg": "rgb(230,234,242)",
+    "products": [
+      {
+        "title": "پنل خورشیدی مونوکریستال 550 واتی",
+        "url": null,
+        "image": "/assets/energy/p-panel-550w.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "32,500,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "28,500,000"
+          }
+        ],
+        "discountText": "11",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "اینورتر متصل به شبکه 5 کیلووات تک‌فاز",
+        "url": null,
+        "image": "/assets/energy/p-inverter-ongrid-5kw.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "62,000,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "58,000,000"
+          }
+        ],
+        "discountText": "8",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "اینورتر هیبرید 8 کیلووات",
+        "url": null,
+        "image": "/assets/energy/p-inverter-hybrid-8kw.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "117,000,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "112,000,000"
+          }
+        ],
+        "discountText": "5",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "شارژکنترلر MPPT 60 آمپر",
+        "url": null,
+        "image": "/assets/energy/p-mppt-60a.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "19,800,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "18,500,000"
+          }
+        ],
+        "discountText": "6",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "جعبه ترکیب DC چهار ورودی",
+        "url": null,
+        "image": "/assets/energy/p-combiner-box.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "8,400,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "6,800,000"
+          }
+        ],
+        "discountText": "19",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "کلید قطع DC 32 آمپر 600 ولت",
+        "url": null,
+        "image": "/assets/energy/p-dc-disconnect.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "4,500,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "4,200,000"
+          }
+        ],
+        "discountText": "7",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4.6",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "کابل خورشیدی DC سطح مقطع 6 میلی‌متر",
+        "url": null,
+        "image": "/assets/energy/p-cable-solar-6mm.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "3,400,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "2,900,000"
+          }
+        ],
+        "discountText": "16",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "کانکتور MC4 بسته دو عددی",
+        "url": null,
+        "image": "/assets/energy/p-connector-mc4.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "950,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "850,000"
+          }
+        ],
+        "discountText": "11",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "ریل نصب پنل آلومینیومی طول 2 متر",
+        "url": null,
+        "image": "/assets/energy/p-mounting-rail.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "4,400,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "3,600,000"
+          }
+        ],
+        "discountText": "18",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "بست کابل بسته 100 عددی",
+        "url": null,
+        "image": "/assets/energy/p-cable-tie.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "400,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "380,000"
+          }
+        ],
+        "discountText": "5",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      }
+    ],
+    "slides": 10
+  },
+  "amazing2": {
+    "sectionId": "S10",
+    "containerId": "component-439282",
+    "sliderRef": "439282",
+    "controllerImage": "/assets/energy/controller-2.webp",
+    "controllerAlt": "بنر گرمایش و سرمایش",
+    "label": "گرمایش و سرمایش",
+    "viewAllHref": null,
+    "bg": "rgb(228,242,246)",
+    "products": [
+      {
+        "title": "هیت‌پمپ هوایی آب 12 کیلووات",
+        "url": null,
+        "image": "/assets/energy/p-heatpump-12kw.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "289,000,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V1"
+      },
+      {
+        "title": "فن‌کویل سقفی توکار 400 CFM",
+        "url": null,
+        "image": "/assets/energy/p-fancoil-ceiling.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "42,000,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "38,500,000"
+          }
+        ],
+        "discountText": "3",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "3",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "ترموستات هوشمند دیواری",
+        "url": null,
+        "image": "/assets/energy/p-thermostat-smart.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "8,900,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          },
+          {
+            "value": "rgb(63,102,135)",
+            "title": "آبی فولادی"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V1"
+      },
+      {
+        "title": "پمپ سیرکولاتور خطی سه‌سرعته",
+        "url": null,
+        "image": "/assets/energy/p-pump-circulator.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "10,200,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V1"
+      },
+      {
+        "title": "یونیت داخلی اسپلیت 24000 BTU",
+        "url": null,
+        "image": "/assets/energy/p-indoor-unit-split.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "36,000,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V1"
+      },
+      {
+        "title": "پمپ درین کن‌دن‌سات",
+        "url": null,
+        "image": "/assets/energy/p-drain-pump.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "4,300,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "3,900,000"
+          }
+        ],
+        "discountText": "9",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "لوله مسی اینسوله‌دار شاخه 3 متری",
+        "url": null,
+        "image": "/assets/energy/p-copper-pipe.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "5,600,000"
+          }
+        ],
+        "discountText": "4",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4.5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "کویل حرارتی دو جداره",
+        "url": null,
+        "image": "/assets/energy/p-coil-double.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "24,800,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4.5",
+        "colors": [],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V1"
+      }
+    ],
+    "slides": 8
+  },
+  "amazing3": {
+    "sectionId": "S13",
+    "containerId": "component-515656",
+    "sliderRef": "515656",
+    "controllerImage": "/assets/energy/controller-3.webp",
+    "controllerAlt": "بنر پمپ و آبرسانی",
+    "label": "پمپ و آبرسانی",
+    "viewAllHref": null,
+    "bg": "rgb(233,239,244)",
+    "products": [
+      {
+        "title": "پمپ جت خودمکش 1.5 کیلووات",
+        "url": null,
+        "image": "/assets/energy/p-pump-jet.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "23,400,000"
+          }
+        ],
+        "discountText": "11",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "پمپ شناور 4 اینچ استیل",
+        "url": null,
+        "image": "/assets/energy/p-pump-submersible-4.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "30,500,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V1"
+      },
+      {
+        "title": "پمپ سیرکولاتور خطی سه‌سرعته",
+        "url": null,
+        "image": "/assets/energy/p-pump-circulator.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "10,200,000"
+          }
+        ],
+        "discountText": "6",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "پمپ خودمکش استیل بدنه یک‌پارچه",
+        "url": null,
+        "image": "/assets/energy/p-pump-self-priming.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "25,000,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(160,166,171)",
+            "title": "خاکستری"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V1"
+      },
+      {
+        "title": "کنترلر فشار الکترونیکی پمپ",
+        "url": null,
+        "image": "/assets/energy/p-pressure-controller.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "8,600,000"
+          }
+        ],
+        "discountText": "4",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4.5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "کلید شناور مخزن سه‌سیمه",
+        "url": null,
+        "image": "/assets/energy/p-float-switch.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "690,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          },
+          {
+            "value": "rgb(63,102,135)",
+            "title": "آبی فولادی"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V1"
+      },
+      {
+        "title": "پمپ کف‌کش پلاستیکی 750 وات",
+        "url": null,
+        "image": "/assets/energy/p-pump-sump.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "9,800,000"
+          }
+        ],
+        "discountText": "9",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "پمپ بوستر با مخزن دیافراگمی",
+        "url": null,
+        "image": "/assets/energy/p-pump-booster.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "61,000,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "55,500,000"
+          }
+        ],
+        "discountText": "5",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "مخزن انبساط 24 لیتر",
+        "url": null,
+        "image": "/assets/energy/p-tank-expansion.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "6,200,000"
+          }
+        ],
+        "discountText": "8",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4.5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": true,
+        "variant": "V1"
+      },
+      {
+        "title": "شیلنگ مکش برج‌دار با مهره برنجی",
+        "url": null,
+        "image": "/assets/energy/p-hose-suction.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "4,400,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V1"
+      }
+    ],
+    "slides": 10
+  },
+  "categories": [
+    {
+      "text": "تجهیزات خورشیدی",
+      "image": "/assets/energy/cat-solar.webp",
+      "href": null
+    },
+    {
+      "text": "ذخیره انرژی و UPS",
+      "image": "/assets/energy/cat-storage-ups.webp",
+      "href": null
+    },
+    {
+      "text": "موتور برق",
+      "image": "/assets/energy/cat-portable-generator.webp",
+      "href": null
+    },
+    {
+      "text": "دیزل‌ژنراتور",
+      "image": "/assets/energy/cat-diesel-genset.webp",
+      "href": null
+    },
+    {
+      "text": "گرمایش و سرمایش",
+      "image": "/assets/energy/cat-climate.webp",
+      "href": null
+    },
+    {
+      "text": "پمپ و آبرسانی",
+      "image": "/assets/energy/cat-pump.webp",
+      "href": null
+    },
+    {
+      "text": "برق صنعتی",
+      "image": "/assets/energy/cat-industrial-power.webp",
+      "href": null
+    },
+    {
+      "text": "نفت و گاز",
+      "image": "/assets/energy/cat-oil-gas.webp",
+      "href": null
+    },
+    {
+      "text": "انرژی بادی",
+      "image": "/assets/energy/cat-wind.webp",
+      "href": null
+    },
+    {
+      "text": "پایش و مدیریت مصرف",
+      "image": "/assets/energy/cat-monitoring.webp",
+      "href": null
+    }
+  ],
+  "categoriesHeader": "دسته‌بندی های اصلی",
+  "relatedGrid1": {
+    "sectionId": "S05",
+    "containerId": "component-580757",
+    "title": "اینورتر و ذخیره انرژی",
+    "moreHref": null,
+    "products": [
+      {
+        "title": "اینورتر آف‌گرید 3 کیلووات تک‌فاز",
+        "url": null,
+        "image": "/assets/energy/p-inverter-offgrid-3kw.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "44,000,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "39,000,000"
+          }
+        ],
+        "discountText": "19",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      },
+      {
+        "title": "UPS آنلاین 6 کیلوولت‌آمپر",
+        "url": null,
+        "image": "/assets/energy/p-ups-online-6kva.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "126,000,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      },
+      {
+        "title": "اینورتر هیبرید 8 کیلووات",
+        "url": null,
+        "image": "/assets/energy/p-inverter-hybrid-8kw.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "119,000,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "112,000,000"
+          }
+        ],
+        "discountText": "6",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      },
+      {
+        "title": "باتری لیتیوم LiFePO4 100 آمپرساعت 48 ولت",
+        "url": null,
+        "image": "/assets/energy/p-battery-lifepo4-100ah.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "97,000,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "84,000,000"
+          }
+        ],
+        "discountText": "13",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      },
+      {
+        "title": "اینورتر آف‌گرید 3 کیلووات تک‌فاز",
+        "url": null,
+        "image": "/assets/energy/p-inverter-offgrid-3kw.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "39,000,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      },
+      {
+        "title": "باتری ژل عمق‌دیس 200 آمپرساعت 12 ولت",
+        "url": null,
+        "image": "/assets/energy/p-battery-gel-200ah.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "35,500,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "31,000,000"
+          }
+        ],
+        "discountText": "20",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      },
+      {
+        "title": "UPS خطی-تعاملی 1 کیلوولت‌آمپر",
+        "url": null,
+        "image": "/assets/energy/p-ups-line-1kva.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "18,500,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      },
+      {
+        "title": "کابل باتری جفت سر مسی",
+        "url": null,
+        "image": "/assets/energy/p-battery-cable.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "1,250,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      }
+    ],
+    "sliderRef": "580757",
+    "count": 8
+  },
+  "relatedGrid2": {
+    "sectionId": "S14",
+    "containerId": "component-118662",
+    "title": "پایش و اندازه‌گیری",
+    "moreHref": null,
+    "products": [
+      {
+        "title": "کنتور انرژی تک‌فاز ریل DIN",
+        "url": null,
+        "image": "/assets/energy/p-meter-1ph.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "5,400,000"
+          }
+        ],
+        "discountText": "8",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4.5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      },
+      {
+        "title": "پاورمتر پنلی سه‌فاز",
+        "url": null,
+        "image": "/assets/energy/p-powermeter.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "12,600,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "11,200,000"
+          }
+        ],
+        "discountText": "5",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      },
+      {
+        "title": "کلمپ‌متر دیجیتال 600 آمپر",
+        "url": null,
+        "image": "/assets/energy/p-clamp-meter.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "8,900,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      },
+      {
+        "title": "دیتالاگر صنعتی چهار کاناله",
+        "url": null,
+        "image": "/assets/energy/p-datalogger.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "17,000,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(160,166,171)",
+            "title": "خاکستری"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      },
+      {
+        "title": "ترانس جریان بازشو نسبت 100/5",
+        "url": null,
+        "image": "/assets/energy/p-ct-transformer.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "2,400,000"
+          }
+        ],
+        "discountText": "9",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      },
+      {
+        "title": "مولتی‌متر دیجیتال حرفه‌ای",
+        "url": null,
+        "image": "/assets/energy/p-multimeter.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "6,700,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "6,000,000"
+          }
+        ],
+        "discountText": "3",
+        "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+        "rating": "3",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      },
+      {
+        "title": "شنت آمپرمتر 60 میلی‌ولت",
+        "url": null,
+        "image": "/assets/energy/p-shunt-resistor.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "1,180,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3"
+      }
+    ],
+    "sliderRef": "118662",
+    "count": 7
+  },
+  "singleBanner": {
+    "desktop": {
+      "image": "/assets/energy/banner-single-desktop.webp",
+      "alt": "بنر تجهیزات نصب خورشیدی"
+    },
+    "mobile": {
+      "image": "/assets/energy/banner-single-mobile.webp",
+      "alt": "بنر تجهیزات نصب خورشیدی - موبایل"
+    },
+    "href": "#component-487291"
+  },
+  "smartGroups": [
+    {
+      "title": "پایش مصرف",
+      "description": "کنتور، پاورمتر و ابزار رصد مصرف برق",
+      "moreHref": null,
+      "products": [
+        {
+          "title": "کنتور انرژی سه‌فاز دیجیتال",
+          "url": null,
+          "image": "/assets/energy/p-meter-3ph.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "9,800,000"
+            }
+          ],
+          "discountText": null,
+          "discountCls": null,
+          "rating": "4",
+          "colors": [
+            {
+              "value": "rgb(35,38,41)",
+              "title": "مشکی"
+            },
+            {
+              "value": "rgb(240,241,242)",
+              "title": "سفید"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        },
+        {
+          "title": "پاورمتر پنلی سه‌فاز",
+          "url": null,
+          "image": "/assets/energy/p-powermeter.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "11,200,000"
+            }
+          ],
+          "discountText": null,
+          "discountCls": null,
+          "rating": "5",
+          "colors": [
+            {
+              "value": "rgb(35,38,41)",
+              "title": "مشکی"
+            },
+            {
+              "value": "rgb(240,241,242)",
+              "title": "سفید"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        },
+        {
+          "title": "ترانس جریان بازشو نسبت 100/5",
+          "url": null,
+          "image": "/assets/energy/p-ct-transformer.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "2,400,000"
+            }
+          ],
+          "discountText": "8",
+          "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+          "rating": "5",
+          "colors": [
+            {
+              "value": "rgb(35,38,41)",
+              "title": "مشکی"
+            },
+            {
+              "value": "rgb(240,241,242)",
+              "title": "سفید"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        },
+        {
+          "title": "دیتالاگر صنعتی چهار کاناله",
+          "url": null,
+          "image": "/assets/energy/p-datalogger.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "17,000,000"
+            }
+          ],
+          "discountText": "11",
+          "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+          "rating": "4",
+          "colors": [
+            {
+              "value": "rgb(35,38,41)",
+              "title": "مشکی"
+            },
+            {
+              "value": "rgb(240,241,242)",
+              "title": "سفید"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        }
+      ]
+    },
+    {
+      "title": "پمپ و کنترل فشار",
+      "description": "پمپ‌های خانگی و کشاورزی با کنترلر فشار",
+      "moreHref": null,
+      "products": [
+        {
+          "title": "پمپ شناور 4 اینچ استیل",
+          "url": null,
+          "image": "/assets/energy/p-pump-submersible-4.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "30,500,000"
+            }
+          ],
+          "discountText": null,
+          "discountCls": null,
+          "rating": "5",
+          "colors": [
+            {
+              "value": "rgb(160,166,171)",
+              "title": "خاکستری"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        },
+        {
+          "title": "پمپ سطحی سانتریفیوژ 1.5 کیلووات",
+          "url": null,
+          "image": "/assets/energy/p-pump-surface.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "16,800,000"
+            }
+          ],
+          "discountText": "7",
+          "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+          "rating": "4.6",
+          "colors": [
+            {
+              "value": "rgb(35,38,41)",
+              "title": "مشکی"
+            },
+            {
+              "value": "rgb(240,241,242)",
+              "title": "سفید"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        },
+        {
+          "title": "کنترلر فشار الکترونیکی پمپ",
+          "url": null,
+          "image": "/assets/energy/p-pressure-controller.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "8,600,000"
+            }
+          ],
+          "discountText": "16",
+          "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+          "rating": "4",
+          "colors": [
+            {
+              "value": "rgb(35,38,41)",
+              "title": "مشکی"
+            },
+            {
+              "value": "rgb(240,241,242)",
+              "title": "سفید"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        },
+        {
+          "title": "کلید شناور مخزن سه‌سیمه",
+          "url": null,
+          "image": "/assets/energy/p-float-switch.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "690,000"
+            }
+          ],
+          "discountText": null,
+          "discountCls": null,
+          "rating": "4",
+          "colors": [
+            {
+              "value": "rgb(35,38,41)",
+              "title": "مشکی"
+            },
+            {
+              "value": "rgb(240,241,242)",
+              "title": "سفید"
+            },
+            {
+              "value": "rgb(63,102,135)",
+              "title": "آبی فولادی"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        }
+      ]
+    },
+    {
+      "title": "تجهیزات تابلو برق",
+      "description": "کلیدها، کنتاکتور و حفاظت تابلو",
+      "moreHref": null,
+      "products": [
+        {
+          "title": "کلید مینیاتوری 32 آمپر تک‌پل",
+          "url": null,
+          "image": "/assets/energy/p-mcb-32a.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "1,180,000"
+            }
+          ],
+          "discountText": "13",
+          "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+          "rating": "5",
+          "colors": [
+            {
+              "value": "rgb(35,38,41)",
+              "title": "مشکی"
+            },
+            {
+              "value": "rgb(240,241,242)",
+              "title": "سفید"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        },
+        {
+          "title": "کنتاکتور سه‌فاز 40 آمپر",
+          "url": null,
+          "image": "/assets/energy/p-contactor-40a.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "5,700,000"
+            }
+          ],
+          "discountText": null,
+          "discountCls": null,
+          "rating": "5",
+          "colors": [
+            {
+              "value": "rgb(35,38,41)",
+              "title": "مشکی"
+            },
+            {
+              "value": "rgb(240,241,242)",
+              "title": "سفید"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        },
+        {
+          "title": "رله صنعتی با پایه بستنی",
+          "url": null,
+          "image": "/assets/energy/p-relay-module.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "2,150,000"
+            }
+          ],
+          "discountText": "20",
+          "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+          "rating": "4",
+          "colors": [
+            {
+              "value": "rgb(35,38,41)",
+              "title": "مشکی"
+            },
+            {
+              "value": "rgb(240,241,242)",
+              "title": "سفید"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        },
+        {
+          "title": "فیوز استوانه‌ای سرامیکی 32 آمپر",
+          "url": null,
+          "image": "/assets/energy/p-fuse-cartridge.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "1,150,000"
+            }
+          ],
+          "discountText": "19",
+          "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+          "rating": "5",
+          "colors": [
+            {
+              "value": "rgb(35,38,41)",
+              "title": "مشکی"
+            },
+            {
+              "value": "rgb(240,241,242)",
+              "title": "سفید"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        }
+      ]
+    },
+    {
+      "title": "ابزار دقیق",
+      "description": "فشارسنج، دماسنج و ترانسمیترها",
+      "moreHref": null,
+      "products": [
+        {
+          "title": "فشارسنج عقربه‌ای 10 بار",
+          "url": null,
+          "image": "/assets/energy/p-pressure-gauge.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "1,850,000"
+            }
+          ],
+          "discountText": null,
+          "discountCls": null,
+          "rating": "4",
+          "colors": [
+            {
+              "value": "rgb(160,166,171)",
+              "title": "خاکستری"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        },
+        {
+          "title": "کلمپ‌متر دیجیتال 600 آمپر",
+          "url": null,
+          "image": "/assets/energy/p-clamp-meter.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "8,900,000"
+            }
+          ],
+          "discountText": null,
+          "discountCls": null,
+          "rating": "4",
+          "colors": [
+            {
+              "value": "rgb(35,38,41)",
+              "title": "مشکی"
+            },
+            {
+              "value": "rgb(240,241,242)",
+              "title": "سفید"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        },
+        {
+          "title": "ترانسمیتر فشار 0 تا 16 بار",
+          "url": null,
+          "image": "/assets/energy/p-pressure-transmitter.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "14,200,000"
+            }
+          ],
+          "discountText": "5",
+          "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+          "rating": "5",
+          "colors": [
+            {
+              "value": "rgb(35,38,41)",
+              "title": "مشکی"
+            },
+            {
+              "value": "rgb(240,241,242)",
+              "title": "سفید"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        },
+        {
+          "title": "دماسنج عقربه‌ای صنعتی زاویه‌دار",
+          "url": null,
+          "image": "/assets/energy/p-industrial-thermometer.webp",
+          "prices": [
+            {
+              "cls": "product-price-now lts-05",
+              "text": "2,800,000"
+            }
+          ],
+          "discountText": "9",
+          "discountCls": "discount-percent bg-secondary shadow-secondary shadow-1",
+          "rating": "4",
+          "colors": [
+            {
+              "value": "rgb(35,38,41)",
+              "title": "مشکی"
+            },
+            {
+              "value": "rgb(240,241,242)",
+              "title": "سفید"
+            }
+          ],
+          "specialBadge": false,
+          "countdown": false,
+          "variant": "V2"
+        }
+      ]
+    }
+  ],
+  "timedOffers": {
+    "sectionId": "S08",
+    "containerId": "component-487291",
+    "title": "منتخب‌های نصب",
+    "moreHref": null,
+    "products": [
+      {
+        "title": "ریل نصب پنل آلومینیومی طول 2 متر",
+        "url": null,
+        "image": "/assets/energy/p-mounting-rail.webp",
+        "prices": [
+          {
+            "cls": "rp-price-old fs-9 lts-05",
+            "text": "4,400,000"
+          },
+          {
+            "cls": "rp-price-now lts-05",
+            "text": "3,600,000"
+          }
+        ],
+        "discountText": "11",
+        "discountCls": "rp-discount",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3-rp"
+      },
+      {
+        "title": "بست کابل بسته 100 عددی",
+        "url": null,
+        "image": "/assets/energy/p-cable-tie.webp",
+        "prices": [
+          {
+            "cls": "rp-price-old fs-9 lts-05"
+          },
+          {
+            "cls": "rp-price-now lts-05",
+            "text": "380,000"
+          }
+        ],
+        "discountText": "6",
+        "discountCls": "rp-discount",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3-rp"
+      },
+      {
+        "title": "کانکتور MC4 بسته دو عددی",
+        "url": null,
+        "image": "/assets/energy/p-connector-mc4.webp",
+        "prices": [
+          {
+            "cls": "rp-price-now lts-05",
+            "text": "850,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3-rp"
+      },
+      {
+        "title": "فیوز DC استوانه‌ای 15 آمپر 1000 ولت",
+        "url": null,
+        "image": "/assets/energy/p-fuse-cartridge.webp",
+        "prices": [
+          {
+            "cls": "rp-price-old fs-9 lts-05"
+          },
+          {
+            "cls": "rp-price-now lts-05",
+            "text": "780,000"
+          }
+        ],
+        "discountText": "11",
+        "discountCls": "rp-discount",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3-rp"
+      },
+      {
+        "title": "کلید قطع DC 32 آمپر 600 ولت",
+        "url": null,
+        "image": "/assets/energy/p-dc-disconnect.webp",
+        "prices": [],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(160,166,171)",
+            "title": "خاکستری"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3-rp"
+      },
+      {
+        "title": "جعبه ترکیب DC چهار ورودی",
+        "url": null,
+        "image": "/assets/energy/p-combiner-box.webp",
+        "prices": [
+          {
+            "cls": "rp-price-old fs-9 lts-05"
+          },
+          {
+            "cls": "rp-price-now lts-05",
+            "text": "6,800,000"
+          }
+        ],
+        "discountText": "9",
+        "discountCls": "rp-discount",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3-rp"
+      },
+      {
+        "title": "کابل خورشیدی DC سطح مقطع 6 میلی‌متر",
+        "url": null,
+        "image": "/assets/energy/p-cable-solar-6mm.webp",
+        "prices": [
+          {
+            "cls": "rp-price-now lts-05",
+            "text": "2,900,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3-rp"
+      },
+      {
+        "title": "ترمینال بلاک ریل DIN بسته 10 عددی",
+        "url": null,
+        "image": "/assets/energy/p-terminal-block.webp",
+        "prices": [
+          {
+            "cls": "rp-price-old fs-9 lts-05",
+            "text": "1,900,000"
+          },
+          {
+            "cls": "rp-price-now lts-05",
+            "text": "1,650,000"
+          }
+        ],
+        "discountText": "8",
+        "discountCls": "rp-discount",
+        "rating": "4.5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3-rp"
+      },
+      {
+        "title": "شین برق مسی 12 پین",
+        "url": null,
+        "image": "/assets/energy/p-busbar.webp",
+        "prices": [
+          {
+            "cls": "rp-price-old fs-9 lts-05"
+          },
+          {
+            "cls": "rp-price-now lts-05",
+            "text": "940,000"
+          }
+        ],
+        "discountText": "13",
+        "discountCls": "rp-discount",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3-rp"
+      },
+      {
+        "title": "فیش و سوکت صنعتی 16 آمپر",
+        "url": null,
+        "image": "/assets/energy/p-plug-socket.webp",
+        "prices": [
+          {
+            "cls": "rp-price-now lts-05",
+            "text": "2,950,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3-rp"
+      },
+      {
+        "title": "جعبه تقسیم IP65 شش ورودی",
+        "url": null,
+        "image": "/assets/energy/p-junction-box.webp",
+        "prices": [
+          {
+            "cls": "rp-price-now lts-05",
+            "text": "1,720,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          },
+          {
+            "value": "rgb(63,102,135)",
+            "title": "آبی فولادی"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3-rp"
+      },
+      {
+        "title": "کیف ابزار برق‌کار حرفه‌ای",
+        "url": null,
+        "image": "/assets/energy/p-tool-belt.webp",
+        "prices": [
+          {
+            "cls": "rp-price-old fs-9 lts-05",
+            "text": "5,800,000"
+          },
+          {
+            "cls": "rp-price-now lts-05",
+            "text": "5,200,000"
+          }
+        ],
+        "discountText": "4",
+        "discountCls": "rp-discount",
+        "rating": "4.5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V3-rp"
+      }
+    ],
+    "count": 12
+  },
+  "columns1": {
+    "sectionId": "S09",
+    "containerId": "component-402538",
+    "title": "تجهیزات برق پشتیبان",
+    "subtitle": "موتور برق، UPS، شارژر و متعلقات",
+    "moreHref": null,
+    "headerIcon": "ri-instance-line",
+    "products": [
+      {
+        "title": "موتور برق بنزینی 3 کیلوولت‌آمپر",
+        "url": null,
+        "image": "/assets/energy/p-portable-gen-3kva.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "58,000,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "موتور برق بنزینی 5 کیلوولت‌آمپر",
+        "url": null,
+        "image": "/assets/energy/p-portable-gen-5kva.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "76,500,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "دیزل‌ژنراتور 10 کیلوولت‌آمپر کانوپی‌دار",
+        "url": null,
+        "image": "/assets/energy/p-genset-10kva.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "215,000,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "UPS آنلاین 10 کیلوولت‌آمپر",
+        "url": null,
+        "image": "/assets/energy/p-ups-online-10kva.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "184,000,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "UPS خطی-تعاملی 3 کیلوولت‌آمپر",
+        "url": null,
+        "image": "/assets/energy/p-ups-line-1kva.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "31,500,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "شارژر باتری صنعتی 12/24 ولت",
+        "url": null,
+        "image": "/assets/energy/p-battery-charger.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "11,400,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "باتری استارتی 12 ولت 100 آمپرساعت",
+        "url": null,
+        "image": "/assets/energy/p-starter-battery.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "18,900,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(160,166,171)",
+            "title": "خاکستری"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "کلید تبدیل اضطراری ATS چهار پل",
+        "url": null,
+        "image": "/assets/energy/p-ats-panel.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "43,500,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "تابلوی انتقال دستی دو مسیره",
+        "url": null,
+        "image": "/assets/energy/p-transfer-board.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "36,800,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "استابلایزر 5 کیلوولت‌آمپر",
+        "url": null,
+        "image": "/assets/energy/p-stabilizer-5kva.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "22,900,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "کیت اگزوز و سیلنسر ژنراتور",
+        "url": null,
+        "image": "/assets/energy/p-exhaust-kit.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "7,300,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4.6",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "باتری ژل عمق‌دیس 200 آمپرساعت 12 ولت",
+        "url": null,
+        "image": "/assets/energy/p-battery-gel-200ah.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "31,000,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4.5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      }
+    ],
+    "count": 12
+  },
+  "columns2": {
+    "sectionId": "S12",
+    "containerId": "component-673187",
+    "title": "تجهیزات نفت و گاز",
+    "subtitle": "شیرها، فشارسنج، ترانسمیتر و فلومتر",
+    "moreHref": null,
+    "headerIcon": "ri-instance-line",
+    "products": [
+      {
+        "title": "شیر صنعتی گلوب فلنجی کلاس 150",
+        "url": null,
+        "image": "/assets/energy/p-valve-globe.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "87,000,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4.6",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "شیر توپی صنعتی استیل سایز 2 اینچ",
+        "url": null,
+        "image": "/assets/energy/p-valve-ball.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "31,200,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4.5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "فلومتر دیجیتال الکترومغناطیسی",
+        "url": null,
+        "image": "/assets/energy/p-flowmeter.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "168,000,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "اتصالات فلنجی فولادی بسته 4 عددی",
+        "url": null,
+        "image": "/assets/energy/p-flange-fittings.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "17,800,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "شیر یک‌طرفه برنجی 1.5 اینچ",
+        "url": null,
+        "image": "/assets/energy/p-valve-check.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "8,700,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "مانیفولد ابزار دقیق سه‌راهه",
+        "url": null,
+        "image": "/assets/energy/p-manifold-kit.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "23,400,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "شیر سولنوئیدی برنجی 220 ولت",
+        "url": null,
+        "image": "/assets/energy/p-valve-solenoid.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "14,600,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          },
+          {
+            "value": "rgb(63,102,135)",
+            "title": "آبی فولادی"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "کلید فشار صنعتی تنظیم‌شو",
+        "url": null,
+        "image": "/assets/energy/p-pressure-switch.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "10,100,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "فیلتر خطی صنعتی با کاسه تخلیه",
+        "url": null,
+        "image": "/assets/energy/p-industrial-filter.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "39,000,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "فشارسنج گلیسیرینی 25 بار",
+        "url": null,
+        "image": "/assets/energy/p-pressure-gauge.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "3,050,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "ترانسمیتر فشار خروجی 4 تا 20 میلی‌آمپر",
+        "url": null,
+        "image": "/assets/energy/p-pressure-transmitter.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "14,200,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4.5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      },
+      {
+        "title": "دماسنج عقربه‌ای صنعتی محور خلفی",
+        "url": null,
+        "image": "/assets/energy/p-industrial-thermometer.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "2,800,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V7"
+      }
+    ],
+    "count": 12
+  },
+  "singleProductSlider": {
+    "sectionId": "S11",
+    "title": "تجهیزات تأمین برق",
+    "moreHref": null,
+    "products": [
+      {
+        "title": "ژنراتور 50 کیلوولت‌آمپر کانوپی‌دار",
+        "url": null,
+        "image": "/assets/energy/p-genset-50kva.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "620,000,000"
+          }
+        ],
+        "discountText": "18",
+        "discountCls": "discount-percent bg-secondary shadow-1 me-2",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V4"
+      },
+      {
+        "title": "ژنراتور 100 کیلوولت‌آمپر کانوپی‌دار",
+        "url": null,
+        "image": "/assets/energy/p-genset-100kva.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "1,180,000,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "1,120,000,000"
+          }
+        ],
+        "discountText": "16",
+        "discountCls": "discount-percent bg-secondary shadow-1 me-2",
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V4"
+      },
+      {
+        "title": "تابلوی انتقال اتوماتیک ATS 100 آمپر",
+        "url": null,
+        "image": "/assets/energy/p-ats-panel.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "96,000,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "4",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          },
+          {
+            "value": "rgb(63,102,135)",
+            "title": "آبی فولادی"
+          }
+        ],
+        "specialBadge": true,
+        "countdown": false,
+        "variant": "V4"
+      },
+      {
+        "title": "کنترلر ژنراتور دیجیتال",
+        "url": null,
+        "image": "/assets/energy/p-genset-controller.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "38,000,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "34,500,000"
+          }
+        ],
+        "discountText": "9",
+        "discountCls": "discount-percent bg-secondary shadow-1 me-2",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": true,
+        "countdown": false,
+        "variant": "V4"
+      },
+      {
+        "title": "تابلوی توزیع صنعتی 12 خروجی",
+        "url": null,
+        "image": "/assets/energy/p-distribution-board.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "78,000,000"
+          }
+        ],
+        "discountText": "7",
+        "discountCls": "discount-percent bg-secondary shadow-1 me-2",
+        "rating": "4.6",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V4"
+      },
+      {
+        "title": "جعبه فیوز صنعتی سه‌فاز",
+        "url": null,
+        "image": "/assets/energy/p-industrial-fusebox.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "19,800,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(160,166,171)",
+            "title": "خاکستری"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V4"
+      },
+      {
+        "title": "ترانس ایزوله 15 کیلوولت‌آمپر",
+        "url": null,
+        "image": "/assets/energy/p-isolation-transformer.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "142,000,000"
+          }
+        ],
+        "discountText": "4",
+        "discountCls": "discount-percent bg-secondary shadow-1 me-2",
+        "rating": "4.5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": true,
+        "countdown": false,
+        "variant": "V4"
+      },
+      {
+        "title": "UPS صنعتی کابینتی 20 کیلوولت‌آمپر",
+        "url": null,
+        "image": "/assets/energy/p-industrial-ups.webp",
+        "prices": [
+          {
+            "cls": "product-price-old fs-9 lts-05",
+            "text": "410,000,000"
+          },
+          {
+            "cls": "product-price-now lts-05",
+            "text": "385,000,000"
+          }
+        ],
+        "discountText": "5",
+        "discountCls": "discount-percent bg-secondary shadow-1 me-2",
+        "rating": "5",
+        "colors": [
+          {
+            "value": "rgb(35,38,41)",
+            "title": "مشکی"
+          },
+          {
+            "value": "rgb(240,241,242)",
+            "title": "سفید"
+          }
+        ],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V4"
+      },
+      {
+        "title": "تابلوی فرمان موتورخانه",
+        "url": null,
+        "image": "/assets/energy/p-transfer-board.webp",
+        "prices": [
+          {
+            "cls": "product-price-now lts-05",
+            "text": "52,000,000"
+          }
+        ],
+        "discountText": null,
+        "discountCls": null,
+        "rating": "5",
+        "colors": [],
+        "specialBadge": false,
+        "countdown": false,
+        "variant": "V4"
+      }
+    ],
+    "sliderRef": "672837",
+    "count": 9
+  },
+  "blog": {
+    "headerTitle": "مقالات انرژی",
+    "moreHref": null,
+    "articles": [
+      {
+        "title": "هنگام خرید اینورتر چه مشخصاتی را بخوانیم؟",
+        "image": "/assets/energy/blog-inverter-specs.webp",
+        "href": null,
+        "authorName": "تحریریه فروشگاه تجهیزات انرژی",
+        "authorAvatar": "/assets/energy/avatar-editorial.svg",
+        "authorHref": null,
+        "date": "۱۰ آذر ۱۴۰۴",
+        "categoryText": "تجهیزات خورشیدی",
+        "categoryHref": null
+      },
+      {
+        "title": "تفاوت توان دائم و اضطراری ژنراتور",
+        "image": "/assets/energy/blog-generator-power.webp",
+        "href": null,
+        "authorName": "تحریریه فروشگاه تجهیزات انرژی",
+        "authorAvatar": "/assets/energy/avatar-editorial.svg",
+        "authorHref": null,
+        "date": "۱۲ آذر ۱۴۰۴",
+        "categoryText": "برق اضطراری",
+        "categoryHref": null
+      },
+      {
+        "title": "برای انتخاب پمپ، دبی و هد را از کجا بخوانیم؟",
+        "image": "/assets/energy/blog-pump-flow.webp",
+        "href": null,
+        "authorName": "تحریریه فروشگاه تجهیزات انرژی",
+        "authorAvatar": "/assets/energy/avatar-editorial.svg",
+        "authorHref": null,
+        "date": "۱۴ آذر ۱۴۰۴",
+        "categoryText": "پمپ و آبرسانی",
+        "categoryHref": null
+      },
+      {
+        "title": "راهنمای انتخاب باتری LiFePO4 برای ذخیره خورشیدی",
+        "image": "/assets/energy/blog-lifepo4.webp",
+        "href": null,
+        "authorName": "تحریریه فروشگاه تجهیزات انرژی",
+        "authorAvatar": "/assets/energy/avatar-editorial.svg",
+        "authorHref": null,
+        "date": "۱۶ آذر ۱۴۰۴",
+        "categoryText": "ذخیره انرژی",
+        "categoryHref": null
+      },
+      {
+        "title": "آنچه باید درباره پنل مونوکریستال بدانید",
+        "image": "/assets/energy/blog-mono-panel.webp",
+        "href": null,
+        "authorName": "تحریریه فروشگاه تجهیزات انرژی",
+        "authorAvatar": "/assets/energy/avatar-editorial.svg",
+        "authorHref": null,
+        "date": "۱۸ آذر ۱۴۰۴",
+        "categoryText": "تجهیزات خورشیدی",
+        "categoryHref": null
+      },
+      {
+        "title": "چگونه یک تابلوی برق سالم انتخاب کنیم؟",
+        "image": "/assets/energy/blog-panel-board.webp",
+        "href": null,
+        "authorName": "تحریریه فروشگاه تجهیزات انرژی",
+        "authorAvatar": "/assets/energy/avatar-editorial.svg",
+        "authorHref": null,
+        "date": "۲۰ آذر ۱۴۰۴",
+        "categoryText": "برق صنعتی",
+        "categoryHref": null
+      },
+      {
+        "title": "هیت‌پمپ یا کولر گازی؛ کدام برای اقليم شما؟",
+        "image": "/assets/energy/blog-heatpump-vs-ac.webp",
+        "href": null,
+        "authorName": "تحریریه فروشگاه تجهیزات انرژی",
+        "authorAvatar": "/assets/energy/avatar-editorial.svg",
+        "authorHref": null,
+        "date": "۲۲ آذر ۱۴۰۴",
+        "categoryText": "گرمایش و سرمایش",
+        "categoryHref": null
+      },
+      {
+        "title": "نکات نصب سالم پنل روی سقف شیروانی",
+        "image": "/assets/energy/blog-roof-install.webp",
+        "href": null,
+        "authorName": "تحریریه فروشگاه تجهیزات انرژی",
+        "authorAvatar": "/assets/energy/avatar-editorial.svg",
+        "authorHref": null,
+        "date": "۲۴ آذر ۱۴۰۴",
+        "categoryText": "نصب و راه‌اندازی",
+        "categoryHref": null
+      },
+      {
+        "title": "کابل‌کشی خورشیدی: سطح مقطع درست را چطور بگیریم؟",
+        "image": "/assets/energy/blog-solar-cable.webp",
+        "href": null,
+        "authorName": "تحریریه فروشگاه تجهیزات انرژی",
+        "authorAvatar": "/assets/energy/avatar-editorial.svg",
+        "authorHref": null,
+        "date": "۲۶ آذر ۱۴۰۴",
+        "categoryText": "نصب و راه‌اندازی",
+        "categoryHref": null
+      },
+      {
+        "title": "چرا کنتور انرژی هوشمند برای پایش مصرف لازم است؟",
+        "image": "/assets/energy/blog-smart-meter.webp",
+        "href": null,
+        "authorName": "تحریریه فروشگاه تجهیزات انرژی",
+        "authorAvatar": "/assets/energy/avatar-editorial.svg",
+        "authorHref": null,
+        "date": "۲۸ آذر ۱۴۰۴",
+        "categoryText": "پایش مصرف",
+        "categoryHref": null
+      },
+      {
+        "title": "نگهداری دوره‌ای دیزل‌ژنراتور در فصل سرما",
+        "image": "/assets/energy/blog-genset-service.webp",
+        "href": null,
+        "authorName": "تحریریه فروشگاه تجهیزات انرژی",
+        "authorAvatar": "/assets/energy/avatar-editorial.svg",
+        "authorHref": null,
+        "date": "۳۰ آذر ۱۴۰۴",
+        "categoryText": "برق اضطراری",
+        "categoryHref": null
+      },
+      {
+        "title": "طراحی برق اضطراری امن برای خانه",
+        "image": "/assets/energy/blog-home-backup.webp",
+        "href": null,
+        "authorName": "تحریریه فروشگاه تجهیزات انرژی",
+        "authorAvatar": "/assets/energy/avatar-editorial.svg",
+        "authorHref": null,
+        "date": "۲ دی ۱۴۰۴",
+        "categoryText": "برق اضطراری",
+        "categoryHref": null
+      }
+    ]
+  },
+  "brands": {
+    "headerTitle": "برند ها",
+    "subtitle": "Our Brands",
+    "brands": [
+      {
+        "name": "نیروپارت",
+        "image": "/assets/energy/brand-01.svg",
+        "href": null
+      },
+      {
+        "name": "آفتاب‌نیرو",
+        "image": "/assets/energy/brand-02.svg",
+        "href": null
+      },
+      {
+        "name": "ژن‌بلند",
+        "image": "/assets/energy/brand-03.svg",
+        "href": null
+      },
+      {
+        "name": "ولت‌استار",
+        "image": "/assets/energy/brand-04.svg",
+        "href": null
+      },
+      {
+        "name": "توربین‌را",
+        "image": "/assets/energy/brand-05.svg",
+        "href": null
+      },
+      {
+        "name": "پمپاژن",
+        "image": "/assets/energy/brand-06.svg",
+        "href": null
+      },
+      {
+        "name": "گازپویا",
+        "image": "/assets/energy/brand-07.svg",
+        "href": null
+      },
+      {
+        "name": "صنعت‌سنج",
+        "image": "/assets/energy/brand-08.svg",
+        "href": null
+      },
+      {
+        "name": "کابل‌بین",
+        "image": "/assets/energy/brand-09.svg",
+        "href": null
+      },
+      {
+        "name": "برق‌تاب",
+        "image": "/assets/energy/brand-10.svg",
+        "href": null
+      },
+      {
+        "name": "باتری‌بین",
+        "image": "/assets/energy/brand-11.svg",
+        "href": null
+      },
+      {
+        "name": "کنترل‌زا",
+        "image": "/assets/energy/brand-12.svg",
+        "href": null
+      }
+    ]
+  },
+  "navigation": {
+    "verticalItems": [
+      {
+        "text": "تجهیزات خورشیدی",
+        "href": null,
+        "children": [
+          {
+            "text": "پنل خورشیدی",
+            "href": null,
+            "children": []
+          },
+          {
+            "text": "اینورتر شبکه‌ای",
+            "href": null,
+            "children": []
+          },
+          {
+            "text": "اینورتر هیبرید",
+            "href": null,
+            "children": []
+          },
+          {
+            "text": "اینورتر آف‌گرید",
+            "href": null,
+            "children": []
+          },
+          {
+            "text": "شارژکنترلر",
+            "href": null,
+            "children": []
+          },
+          {
+            "text": "جعبه ترکیب و کلید DC",
+            "href": null,
+            "children": []
+          },
+          {
+            "text": "کابل و کانکتور",
+            "href": null,
+            "children": []
+          },
+          {
+            "text": "ریل و سازه نصب",
+            "href": null,
+            "children": []
+          },
+          {
+            "text": "باتری خورشیدی",
+            "href": null,
+            "children": []
+          },
+          {
+            "text": "پایه و کلمپ",
+            "href": null,
+            "children": []
+          },
+          {
+            "text": "تجهیزات نظارت خورشیدی",
+            "href": null,
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "ذخیره انرژی و UPS",
+        "href": null,
+        "children": [
+          {
+            "text": "UPS آنلاین",
+            "href": null,
+            "children": []
+          },
+          {
+            "text": "UPS خطی-تعاملی",
+            "href": null,
+            "children": []
+          },
+          {
+            "text": "باتری LiFePO4",
+            "href": null,
+            "children": []
+          },
+          {
+            "text": "باتری ژل",
+            "href": null,
+            "children": []
+          },
+          {
+            "text": "رک و شاسی باتری",
+            "href": null,
+            "children": []
+          },
+          {
+            "text": "شارژر باتری",
+            "href": null,
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "موتور برق",
+        "href": null,
+        "children": [
+          {
+            "text": "بنزینی",
+            "href": null,
+            "children": []
+          },
+          {
+            "text": "دیزلی",
+            "href": null,
+            "children": []
+          },
+          {
+            "text": "اینورتری",
+            "href": null,
+            "children": []
+          }
+        ]
+      },
+      {
+        "text": "دیزل‌ژنراتور",
+        "href": null,
+        "children": []
+      },
+      {
+        "text": "گرمایش و سرمایش",
+        "href": null,
+        "children": []
+      },
+      {
+        "text": "پمپ و آبرسانی",
+        "href": null,
+        "children": []
+      },
+      {
+        "text": "برق صنعتی",
+        "href": null,
+        "children": []
+      },
+      {
+        "text": "نفت و گاز",
+        "href": null,
+        "children": []
+      },
+      {
+        "text": "انرژی بادی",
+        "href": null,
+        "children": []
+      },
+      {
+        "text": "پایش و مدیریت مصرف",
+        "href": null,
+        "children": []
+      }
+    ],
+    "mainNav": [
+      {
+        "text": "صفحه نخست",
+        "href": "/"
+      },
+      {
+        "text": "مجله",
+        "href": "/blog"
+      },
+      {
+        "text": "فروشنده شوید",
+        "href": "/auth/seller/register"
+      },
+      {
+        "text": "پرسش های متداول",
+        "href": "/faq"
+      },
+      {
+        "text": "تماس با ما",
+        "href": "/form/contact-us"
+      }
+    ],
+    "popularSearches": [
+      {
+        "text": "اینورتر خورشیدی",
+        "href": null
+      },
+      {
+        "text": "پمپ شناور",
+        "href": null
+      },
+      {
+        "text": "موتور برق",
+        "href": null
+      },
+      {
+        "text": "باتری LiFePO4",
+        "href": null
+      },
+      {
+        "text": "دیزل‌ژنراتور",
+        "href": null
+      },
+      {
+        "text": "کلید قطع DC",
+        "href": null
+      },
+      {
+        "text": "اینورتر خورشیدی",
+        "href": null
+      },
+      {
+        "text": "پمپ شناور",
+        "href": null
+      },
+      {
+        "text": "موتور برق",
+        "href": null
+      },
+      {
+        "text": "باتری LiFePO4",
+        "href": null
+      },
+      {
+        "text": "دیزل‌ژنراتور",
+        "href": null
+      },
+      {
+        "text": "کلید قطع DC",
+        "href": null
+      }
+    ],
+    "historyProducts": [
+      {
+        "title": "موتور برق بنزینی 3 کیلوولت‌آمپر",
+        "image": "/assets/energy/p-portable-gen-3kva.webp",
+        "price": "58,000,000",
+        "href": null
+      },
+      {
+        "title": "پمپ شناور 4 اینچ استیل",
+        "image": "/assets/energy/p-pump-submersible-4.webp",
+        "price": "30,500,000",
+        "href": null
+      },
+      {
+        "title": "کانکتور MC4 بسته دو عددی",
+        "image": "/assets/energy/p-connector-mc4.webp",
+        "price": "850,000",
+        "href": null
+      },
+      {
+        "title": "کلید مینیاتوری 32 آمپر تک‌پل",
+        "image": "/assets/energy/p-mcb-32a.webp",
+        "price": "1,180,000",
+        "href": null
+      },
+      {
+        "title": "فشارسنج عقربه‌ای 10 بار",
+        "image": "/assets/energy/p-pressure-gauge.webp",
+        "price": "1,850,000",
+        "href": null
+      },
+      {
+        "title": "کلید قطع DC 32 آمپر 600 ولت",
+        "image": "/assets/energy/p-dc-disconnect.webp",
+        "price": "4,200,000",
+        "href": null
+      },
+      {
+        "title": "کنتور انرژی تک‌فاز ریل DIN",
+        "image": "/assets/energy/p-meter-1ph.webp",
+        "price": "5,400,000",
+        "href": null
+      },
+      {
+        "title": "شارژکنترلر MPPT 60 آمپر",
+        "image": "/assets/energy/p-mppt-60a.webp",
+        "price": "18,500,000",
+        "href": null
+      },
+      {
+        "title": "باتری ژل عمق‌دیس 200 آمپرساعت",
+        "image": "/assets/energy/p-battery-gel-200ah.webp",
+        "price": "31,000,000",
+        "href": null
+      },
+      {
+        "title": "ترمینال بلاک ریل DIN",
+        "image": "/assets/energy/p-terminal-block.webp",
+        "price": "1,650,000",
+        "href": null
+      },
+      {
+        "title": "پمپ سیرکولاتور خطی",
+        "image": "/assets/energy/p-pump-circulator.webp",
+        "price": "10,200,000",
+        "href": null
+      },
+      {
+        "title": "ترموستات هوشمند دیواری",
+        "image": "/assets/energy/p-thermostat-smart.webp",
+        "price": "8,900,000",
+        "href": null
+      }
+    ]
+  },
+  "footer": {
+    "about": "فروشگاه تجهیزات انرژی مرجع خرید تجهیزات خورشیدی، ذخیره انرژی و UPS، برق پشتیبان، گرمایش و سرمایش، پمپ و آبرسانی، ابزار دقیق و تجهیزات نفت و گاز برای کاربرد خانگی، تجاری و صنعتی است؛ این مجموعه با پنل اختصاصی فروشندگان، نمایش قیمت روز فروشندگان و استعلام پکیج از مسیر پشتیبانی فعالیت می‌کند. خریداران می‌توانند پیش از انتخاب اینورتر، ژنراتور یا پمپ، راهنمای خرید هر گروه را در بخش مقالات بخوانند و برای کالای ناموجود، وضعیت استعلام را بدون ثبت قیمت صفر ببینند؛ راهنما کنار است.",
+    "address": "نشانی: پس از ثبت اطلاعات مالک تکمیل می‌شود (مکان‌نما)",
+    "slogan": "پاسخگویی شنبه تا چهارشنبه از ساعت 8 الی 17 و روز پنجشنبه ساعت 8 الی 12",
+    "phone": "tel:0211234567",
+    "columns": [
+      {
+        "title": "فروشگاه تجهیزات انرژی",
+        "icon": "ri-menu-4-line",
+        "links": []
+      },
+      {
+        "title": "همراه با ما",
+        "icon": "ri-menu-4-line",
+        "links": [
+          {
+            "text": "صفحه نخست",
+            "href": "/"
+          },
+          {
+            "text": "مجله",
+            "href": "/blog"
+          },
+          {
+            "text": "فروشنده شوید",
+            "href": "/auth/seller/register"
+          },
+          {
+            "text": "قوانین و شرایط",
+            "href": "#"
+          },
+          {
+            "text": "راهنمای فروشندگان",
+            "href": "#"
+          }
+        ]
+      },
+      {
+        "title": "دسترسی سریع",
+        "icon": "ri-menu-4-line",
+        "links": [
+          {
+            "text": "فروشنده شوید",
+            "href": "/auth/seller/register"
+          },
+          {
+            "text": "پنل فروشندگان",
+            "href": "#"
+          },
+          {
+            "text": "استعلام پکیج",
+            "href": "#"
+          },
+          {
+            "text": "رهگیری سفارش",
+            "href": "#"
+          }
+        ]
+      },
+      {
+        "title": "راهنمای خرید",
+        "icon": "ri-menu-4-line",
+        "links": [
+          {
+            "text": "راهنمای خرید تجهیزات",
+            "href": "#"
+          },
+          {
+            "text": "راهنمای انتخاب اینورتر",
+            "href": "#"
+          },
+          {
+            "text": "راهنمای انتخاب ژنراتور",
+            "href": "#"
+          },
+          {
+            "text": "پرسش‌های متداول",
+            "href": "#"
+          }
+        ]
+      },
+      {
+        "title": "در خبرنامه عضو شوید",
+        "icon": "ri-menu-4-line",
+        "links": []
+      }
+    ],
+    "badges": [
+      {
+        "image": "/assets/energy/badge-1.svg",
+        "alt": "جایگاه نشان اعتماد (در انتظار نشان مالک)"
+      },
+      {
+        "image": "/assets/energy/badge-2.svg",
+        "alt": "جایگاه نشان اعتماد (در انتظار نشان مالک)"
+      },
+      {
+        "image": "/assets/energy/badge-3.svg",
+        "alt": "جایگاه نشان اعتماد (در انتظار نشان مالک)"
+      }
+    ],
+    "socials": [
+      {
+        "href": "#",
+        "icon": "ri-instagram-line"
+      },
+      {
+        "href": "#",
+        "icon": "ri-send-plane-2-line"
+      },
+      {
+        "href": "#",
+        "icon": "ri-twitter-x-line"
+      },
+      {
+        "href": "#",
+        "icon": "ri-facebook-line"
+      }
+    ]
+  }
+}

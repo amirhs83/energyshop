@@ -30,7 +30,7 @@ export default function SiteFooter() {
             <span className="ft-halo" />
             <div className="ft-brand">
               <a className="ft-logo" href="/">
-                <img src={homepage.logo} alt="فروشگاه اینترنتی ویماشاپ" />
+                <img src={homepage.logo} alt="فروشگاه تجهیزات انرژی" />
               </a>
               <span className="divider" />
               <span className="ft-slogan">{slogan}</span>
@@ -43,7 +43,7 @@ export default function SiteFooter() {
             <div className="col-12 col-lg-3">
               <div className="ft-title">
                 <i className="ri-information-line" />
-                <span>فروشگاه اینترنتی ویماشاپ</span>
+                <span>فروشگاه تجهیزات انرژی</span>
               </div>
               <p className="ft-about ft-about--clamp">{about}</p>
               <button type="button" className="ft-toggle">
@@ -113,10 +113,7 @@ export default function SiteFooter() {
 
           <div className="ft-bottom">
             <span className="copyright ft-copy lts-05">
-              تمامی حقوق برای ویماشاپ محفوظ است - توسعه توسط{" "}
-              <a className="link ft-copy__link" href="/">
-                ویماشاپ
-              </a>
+              تمامی حقوق برای فروشگاه تجهیزات انرژی محفوظ است - توسعه
             </span>
             <ul className="ft-social">
               {socials.map((s) => (

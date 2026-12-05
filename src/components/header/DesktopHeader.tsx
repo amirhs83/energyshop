@@ -16,8 +16,8 @@ export default function DesktopHeader() {
           <div className="row align-items-center justify-content-between">
             <div className="col-md-8 d-flex align-items-center">
               <div className="logo-container">
-                <a className="logo" href="/" aria-label="فروشگاه اینترنتی ویماشاپ">
-                  <img src={homepage.logo} alt="فروشگاه اینترنتی ویماشاپ" />
+                <a className="logo" href="/" aria-label="فروشگاه تجهیزات انرژی">
+                  <img src={homepage.logo} alt="فروشگاه تجهیزات انرژی" />
                 </a>
               </div>
               <div className="search-container flex-grow-1">

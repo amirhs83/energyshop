@@ -69,8 +69,8 @@ export default function MobileHeader() {
               </ul>
             ) : null}
           </div>
-          <a className="logo" href="/" aria-label="فروشگاه اینترنتی ویماشاپ">
-            <img src={homepage.logo} alt="فروشگاه اینترنتی ویماشاپ" />
+          <a className="logo" href="/" aria-label="فروشگاه تجهیزات انرژی">
+            <img src={homepage.logo} alt="فروشگاه تجهیزات انرژی" />
           </a>
         </div>
         <div className="d-flex user-helpers">

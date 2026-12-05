@@ -1,5 +1,6 @@
 /**
- * VimaShop homepage — assembled to mirror the reference DOM shell exactly:
+ * EnergyShop homepage — assembled to mirror the reference DOM shell exactly
+ * (car→energy rebrand; layout/geometry preserved 1:1):
  *
  *   body#light > #app > .page-wrapper (fs 14px base, flex column, min-h-100vh)
  *     ├── .header-two          (campaign banner + desktop + mobile headers)
@@ -37,7 +38,7 @@ export default function HomePage() {
         <SiteHeader />
 
         <div className="page-content">
-          <h1 className="d-none">خرید لوازم یدکی از ویماشاپ</h1>
+          <h1 className="d-none">خرید تجهیزات انرژی از فروشگاه تجهیزات انرژی</h1>
 
           {/* S00 */}
           <StoriesCarousel />

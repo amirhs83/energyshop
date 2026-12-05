@@ -26,19 +26,46 @@
    Base adjustments — computed-evidence values only
    ===================================================================== */
 
-/* Body: measured computed style (design-tokens.json#bodyBg = rgb(242,245,252)).
-   Uses body#light to match the reference selector specificity (body#light
-   in the extracted bundle resolves --main-background to a slightly
-   different value; the computed measurement is authoritative). */
+/* =====================================================================
+   EnergyShop rebrand — palette overrides (master prompt §4).
+   Scoped to :root so every var(--primary)/var(--secondary) consumer in
+   the extracted cascade (buttons, badges, shadows, sliders, bottom nav,
+   story rings, footer) switches at once. Geometry untouched.
+     primary   #293A65 (hover #102147)
+     secondary #3F6687 (links / interactive details)
+   ===================================================================== */
+:root {
+  --primary: rgb(41, 58, 101);
+  --primary-rgb: 41, 58, 101;
+  --secondary: rgb(63, 102, 135);
+  --secondary-rgb: 63, 102, 135;
+  --energy-hover-primary: rgb(16, 33, 71);
+}
+
+/* Primary CTA hover → navy #102147 (campaign-bar family) */
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--energy-hover-primary);
+  border-color: var(--energy-hover-primary);
+}
+
+/* Body: page background = white with a light tint of #A7D1DD (palette row
+   surfaces) — stays as light as the baseline tone; text → #010D1B. */
 body#light {
-  background-color: rgb(242, 245, 252);
-  color: rgb(33, 37, 41);
+  background-color: rgb(245, 249, 250);
+  color: rgb(1, 13, 27);
   font-family: IRANYekanX, tahoma;
   font-size: 16px;
   font-weight: 400;
   /* relative factor (Bootstrap reboot parity) — computed = 24px @16px,
      but descendants inherit 1.5 × their own size like the reference */
   line-height: 1.5;
+}
+
+/* Secondary text tint (#455564) for muted helper strings */
+.text-body-secondary,
+.text-secondary {
+  color: rgb(69, 85, 100) !important;
 }
 
 /* Persian digits inside latin-numbered price strings must stay latin —
