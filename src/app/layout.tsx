@@ -26,7 +26,16 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="fa" dir="rtl">
-      <body id="light">{children}</body>
+      <body id="light">
+        {/* Critical font preloads — first paint already uses the final
+            fonts instead of fallback squares (FOUC fix) */}
+        <link rel="preload" href="/fonts/IRANYekanX-Regular-DSgknM3V.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        <link rel="preload" href="/fonts/IRANYekanX-Medium-sNcE5o7O.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        <link rel="preload" href="/fonts/IRANYekanX-Bold-B3EUfDkF.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        <link rel="preload" href="/fonts/IRANYekanX-ExtraBold-fw30B3KT.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        <link rel="preload" href="/fonts/remixicon-BVOYbT3K.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        {children}
+      </body>
     </html>
   );
 }

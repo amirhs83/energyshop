@@ -199,5 +199,18 @@ img {
   color: #9fd0dd;
 }
 
+/* =====================================================================
+   Pre-hydration slide sizing — Swiper applies JS widths only after
+   hydration; these SSR rules mirror the final layout so the page does
+   not visually jump when sliders initialize. Swiper's own inline
+   widths win once initialized (inline > stylesheet).
+   ===================================================================== */
+.swiper[data-ssr-sizes] > .swiper-wrapper > .swiper-slide {
+  flex-shrink: 0;
+  width: calc(
+    (100% - (var(--ssr-gap, 0px) * (var(--ssr-spv) - 1))) / var(--ssr-spv)
+  );
+}
+
 /* Support message pill: styles come from the extracted main-layout.css
    (.support-message with --sm-bg variables) — no local overrides needed. */

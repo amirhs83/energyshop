@@ -86,7 +86,24 @@ export default function SwiperSlider({
   }, []);
 
   return (
-    <div className={`swiper ${className ?? ""}`} ref={containerRef}>
+    <div
+      className={`swiper ${className ?? ""}`}
+      ref={containerRef}
+      data-ssr-sizes=""
+      style={
+        {
+          /* Pre-hydration slide sizing (mirrors Swiper's JS layout —
+             prevents the stacked/squeezed FOUC before init). Numeric
+             slidesPerView only; "auto" leaves slides at natural width. */
+          ...(typeof config.slidesPerView === "number"
+            ? {
+                "--ssr-spv": config.slidesPerView,
+                "--ssr-gap": `${config.spaceBetween ?? 0}px`,
+              }
+            : {}),
+        } as React.CSSProperties
+      }
+    >
       <div className="swiper-wrapper">{children}</div>
       {!paginationEl && (config.pagination || false) ? <div className="swiper-pagination" /> : null}
       <span className="swiper-notification" aria-live="assertive" aria-atomic="true" />

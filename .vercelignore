@@ -1,0 +1,13 @@
+# Heavy working artifacts — not needed for the production build
+vimashop-extraction/
+vimashop-architecture/
+vimashop-implementation/
+upload/
+comparisons/
+tool-results/
+agent-ctx/
+db/
+dev.log
+server.log
+*.log
+.next/
